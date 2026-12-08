@@ -1,20 +1,36 @@
 id: ocd-person/6d4bfeac-75ba-47db-a6ff-af1f78dab850
-name: Jonathan L. Kinney
-given_name: Jonathan L.
+name: Jonathan Kinney
+given_name: Jonathan
 family_name: Kinney
+gender: Male
+email: jonathan.kinney@legislature.maine.gov
 party:
 - name: Republican
 roles:
-- end_date: '2018-12-31'
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '138'
+- end_date: 2018-12-31
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '22'
+links:
+- url: https://legislature.maine.gov/house/MemberProfiles/Details/95
+other_names:
+- name: J. Kinney
+- name: J.L. Kinney
+- name: Jonathan L. Kinney
+- name: Kinney, J.
 other_identifiers:
 - scheme: legacy_openstates
   identifier: MEL000253
 - scheme: legacy_openstates
   identifier: MEL000306
 sources:
-- url: http://www.maine.gov/legis/house/hsebios/kinnjl.htm
+- url: https://ballotpedia.org/Jonathan_Kinney
+- url: https://legislature.maine.gov/house/MemberProfiles/Details/95
+- url: https://www.linkedin.com/in/jon-kinney-39ba04136
+- url: https://www.maine.gov/legis/house/hsebios/kinnjl.htm
 extras:
   district_name: Limington
