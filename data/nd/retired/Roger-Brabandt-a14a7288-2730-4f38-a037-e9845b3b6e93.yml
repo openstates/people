@@ -2,15 +2,25 @@ id: ocd-person/a14a7288-2730-4f38-a037-e9845b3b6e93
 name: Roger Brabandt
 given_name: Roger
 family_name: Brabandt
+birth_date: 1946-12-03
+gender: Male
 party:
 - name: Republican
 roles:
-- end_date: '2018-12-31'
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '5'
+- end_date: 2018-12-31
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nd/government
   district: '5'
 links:
-- url: http://www.legis.nd.gov/assembly/65-2017/members/house/representative-roger-brabandt
+- url: https://ndlegis.gov/biography/roger-brabandt
+- url: https://www.legis.nd.gov/assembly/65-2017/members/house/representative-roger-brabandt
+other_names:
+- name: Brabandt, R.
+- name: R. Brabandt
 other_identifiers:
 - scheme: legacy_openstates
   identifier: NDL000058
@@ -19,4 +29,8 @@ other_identifiers:
 - scheme: legacy_openstates
   identifier: NDL000372
 sources:
-- url: http://www.legis.nd.gov/assembly/65-2017/members/house/representative-roger-brabandt
+- url: https://ballotpedia.org/Roger_Brabandt
+- url: https://en.wikipedia.org/wiki/Roger_Brabandt
+- url: https://justfacts.votesmart.org/candidate/biography/121232/roger-brabandt
+- url: https://ndlegis.gov/biography/roger-brabandt
+- url: https://www.legis.nd.gov/assembly/65-2017/members/house/representative-roger-brabandt
