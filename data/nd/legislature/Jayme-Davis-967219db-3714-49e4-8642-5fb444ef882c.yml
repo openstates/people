@@ -8,10 +8,15 @@ image: https://www.ndlegis.gov/sites/default/files/styles/member_list_photo/publ
 party:
 - name: Democratic
 roles:
+- start_date: 2026-12-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '9'
 - start_date: 2024-12-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nd/government
   district: '9'
+  end_date: 2026-11-30
 - start_date: 2022-12-01
   end_date: 2024-11-30
   type: lower
@@ -20,6 +25,9 @@ roles:
 offices:
 - classification: capitol
   address: State Capitol 600 E. Boulevard Ave., Bismarck, ND 58505
+- classification: district
+  address: Rolette, ND
+  voice: 701-202-8700
 links:
 - url: https://ndlegis.gov/biography/jayme-davis
 - url: https://www.ndlegis.gov/biography/jayme-davis
