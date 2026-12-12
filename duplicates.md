@@ -294,15 +294,9 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `linda` `chaney`
   - `data/fl/legislature/Linda-Chaney-7d59a4fe-d0f1-43a8-93b4-bcd3b7fe5b4e.yml`
   - `data/fl/retired/Linda-Chaney-02a076d1-b8da-4eb5-8fde-1dc0408cc36a.yml`
-- `mike` `beltran`
-  - `data/fl/retired/Mike-Beltran-4f45bda8-a133-43a3-aa11-6c80833a7521.yml`
-  - `data/fl/retired/Mike-Beltran-5cd475cc-449f-481e-9e65-97f3a2352556.yml`
 - `mike` `giallombardo`
   - `data/fl/legislature/Mike-Giallombardo-9a44c892-cd4a-452b-88cb-435e8ece8d82.yml`
   - `data/fl/retired/Mike-Giallombardo-4815dd20-5f86-4af4-a8a5-44878855e734.yml`
-- `randy` `fine`
-  - `data/fl/retired/Randy-Fine-24414448-9244-4c72-bf3f-1930103b746d.yml`
-  - `data/fl/retired/Randy-Fine-4f34e436-9669-41ba-8469-eff589b84943.yml`
 - `rick` `kriseman`
   - `data/fl/retired/Rick-Kriseman-18a7fdec-d2a6-42ff-9efa-dc5c98b698e9.yml`
   - `data/fl/retired/Rick-Kriseman-19812604-9a24-4f98-a697-07dc2bd5a885.yml`
@@ -657,9 +651,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `shenna` `bellows`
   - `data/me/executive/Shenna-Bellows-a641743d-e1c1-4bb6-bba0-ad1f143dbf20.yml`
   - `data/me/retired/Shenna-L-Bellows-57f42a08-7404-484b-8885-05d10679cab7.yml`
-- `troy` `jackson`
-  - `data/me/retired/Troy-D-Jackson-78ccbb5e-2908-43c7-b609-5ed18f8ff685.yml`
-  - `data/me/retired/Troy-Dale-Jackson-af7f267b-60b4-4e6f-8e33-7ad4e70e0979.yml`
 
 ## mi
 
@@ -1125,9 +1116,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `craig` `tieszen`
   - `data/sd/retired/Craig-Tieszen-5bf1fe4c-25a4-4a7a-b85b-54470c23fa88.yml`
   - `data/sd/retired/Tieszen-Craig-38c95291-8e01-4e5b-96be-a2977894c36a.yml`
-- `dan` `ahlers`
-  - `data/sd/retired/Dan-Ahlers-62f2fade-5ca5-461b-ad1f-e08d01af65d0.yml`
-  - `data/sd/retired/Dan-P-Ahlers-ddba83be-9a8b-4d24-a1db-62c7301d1c71.yml`
 - `david` `johnson`
   - `data/sd/retired/David-Johnson-5d7e12d0-3fe0-41ef-a32e-43767d99b97b.yml`
   - `data/sd/retired/David-L-Johnson-19b6f18f-5afe-411f-a791-ed81213eafd0.yml`
@@ -1409,3 +1397,12 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `nh` `fred` `doucette`: consolidated retired (b544733a) into retired (db4ec0a8), deleted the other retired file
 - `nh` `susan` `delemus`: consolidated both retired records (0d0e2536, 0e3a4612) into legislature `Sue-DeLemus` (62edd52b), deleted retired files
 - `nh` `victoria` `sullivan`: consolidated retired `Victoria-L-Sullivan` (0b69a6f5) into legislature (dbf39ca6), deleted retired file (not flagged: given names differed)
+
+### PR #4405
+
+- `fl` `randy` `fine`: consolidated retired (4f34e436) into retired (24414448), deleted the other retired file
+- `fl` `mike` `beltran`: consolidated retired (5cd475cc) into retired (4f45bda8), deleted the other retired file
+- `me` `troy` `jackson`: consolidated retired (af7f267b) into retired (78ccbb5e), deleted the other retired file
+- `sd` `dan` `ahlers`: consolidated retired (ddba83be) into retired (62f2fade), deleted the other retired file
+- `wi` `scott` `fitzgerald`: consolidated retired `Scott-Fitzgerald` (4df03201) into retired `Scott-L-Fitzgerald` (555ef03c), deleted retired file (not flagged: given names differed)
+- `pa` `paige` `cognetti`: consolidated retired `Paige-G-Cognetti` (734d6609) into municipalities (9bcf4db7), deleted retired file (not flagged: given names differed)
