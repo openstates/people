@@ -2,6 +2,7 @@ id: ocd-person/62f2fade-5ca5-461b-ad1f-e08d01af65d0
 name: Dan Ahlers
 given_name: Dan
 family_name: Ahlers
+middle_name: P
 image: https://sdlegislature.gov/inc/img/Legislators/Ahlers_2017.jpg
 party:
 - name: Democratic
@@ -10,12 +11,28 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:sd/government
   district: '25'
+- start_date: '2009-01-01'
+  end_date: '2010-12-31'
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '25'
 links:
 - url: https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1451&Session=2018s
 other_identifiers:
 - scheme: legacy_openstates
   identifier: SDL000279
+- scheme: legacy_openstates
+  identifier: SDL000003
+- scheme: openstates
+  identifier: ocd-person/ddba83be-9a8b-4d24-a1db-62c7301d1c71
 sources:
 - url: https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1451&Session=2018s
+- url: http://legis.state.sd.us/sessions/2010/MemberDetail.aspx?Member=75
+- url: https://mylrc.sdlegislature.gov/api/Documents/Journal/10417.html?Year=2010
+  note: Senate member for District 25
+- url: https://mylrc.sdlegislature.gov/api/Documents/Journal/46900.html?Year=2018
+  note: House member for District 25
 extras:
   occupation: Small Business Owner
+other_names:
+- name: Dan P Ahlers
