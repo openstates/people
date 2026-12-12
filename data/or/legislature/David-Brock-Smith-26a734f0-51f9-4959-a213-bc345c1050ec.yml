@@ -14,11 +14,7 @@ roles:
   jurisdiction: ocd-jurisdiction/country:us/state:or/government
   district: '1'
 - start_date: 2017-01-09
-  end_date: 2023-01-08
-  type: upper
-  jurisdiction: ocd-jurisdiction/country:us/state:or/government
-  district: '1'
-- end_date: 2023-01-01
+  end_date: 2023-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:or/government
   district: '1'
@@ -48,3 +44,5 @@ sources:
 - url: https://en.wikipedia.org/wiki/David_Brock_Smith
 - url: https://www.linkedin.com/in/david-brock-smith-793282ba
 - url: https://www.oregonlegislature.gov/smithd
+- url: https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2017R1')/Legislators
+  note: Representative, House District 1, 2017 session
