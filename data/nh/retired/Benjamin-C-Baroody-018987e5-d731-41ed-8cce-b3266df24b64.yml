@@ -2,12 +2,16 @@ id: ocd-person/018987e5-d731-41ed-8cce-b3266df24b64
 name: Benjamin Baroody
 given_name: Benjamin
 family_name: Baroody
-birth_date: '1946-08-16'
+birth_date: 1946-08-16
 gender: Male
-email: ben.baroody@leg.state.nh.us
+email: ben.baroody@gc.nh.gov
 party:
 - name: Democratic
 roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 16
 - start_date: 2022-12-07
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nh/government
@@ -17,13 +21,17 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nh/government
   district: Hillsborough 43
-offices: []
+offices:
+- classification: capitol
+  address: State House 107 N. Main St., Concord, NH 03301
+  voice: 603-271-3661
 links:
-- url: https://www.gencourt.state.nh.us/downloads/Members.txt
+- url: https://gc.nh.gov/house/members/member.aspx?pid=977
 - url: https://gencourt.state.nh.us/downloads/Members.txt
+- url: https://www.gencourt.state.nh.us/downloads/Members.txt
+- url: https://www.gencourt.state.nh.us/house/members/member.aspx?member=374801
 - url: https://www.gencourt.state.nh.us/house/members/member.aspx?pid=977
   note: member detail page
-- url: https://www.gencourt.state.nh.us/house/members/member.aspx?member=374801
 other_names:
 - name: B. Baroody
 - name: B.C. Baroody
@@ -35,6 +43,7 @@ other_identifiers:
 sources:
 - url: https://ballotpedia.org/Benjamin_Baroody
 - url: https://en.wikipedia.org/wiki/Benjamin_Baroody
+- url: https://gc.nh.gov/house/members/member.aspx?pid=977
 - url: https://gencourt.state.nh.us/downloads/Members.txt
 - url: https://gencourt.state.nh.us/downloads/members.txt
 - url: https://justfacts.votesmart.org/candidate/biography/4935/benjamin-baroody
