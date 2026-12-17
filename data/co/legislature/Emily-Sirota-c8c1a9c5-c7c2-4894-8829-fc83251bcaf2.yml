@@ -9,12 +9,20 @@ image: https://leg.colorado.gov/rails/active_storage/blobs/redirect/eyJfcmFpbHMi
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:co/government
+  district: '32'
 - start_date: 2019-01-09
+  end_date: 2027-01-11
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:co/government
   district: '9'
-  end_date: 2026-12-16
-offices: []
+offices:
+- classification: capitol
+  address: State Capitol Room 307, Colorado  Building 200 E. Colfax Ave., Denver,
+    CO 80203
+  voice: 303-866-2910
 links:
 - url: https://leg.colorado.gov/legislators/emily-sirota
   note: homepage
