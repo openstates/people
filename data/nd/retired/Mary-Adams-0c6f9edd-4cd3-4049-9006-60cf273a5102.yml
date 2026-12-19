@@ -2,27 +2,34 @@ id: ocd-person/0c6f9edd-4cd3-4049-9006-60cf273a5102
 name: Mary Adams
 given_name: Mary
 family_name: Adams
-email: mkadams@nd.gov
+birth_date: 1952-11-23
+gender: Female
+email: madams@ndlegis.gov
 party:
 - name: Democratic
 roles:
-- end_date: '2022-12-01'
+- start_date: 2026-12-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '43'
+- end_date: 2022-12-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nd/government
   district: '43'
-offices:
-- classification: district
-  address: 1942 Prairie Rose Court, Grand Forks, ND 58201-5896
 links:
-- url: http://www.legis.nd.gov/assembly/66-2019/members/house/representative-mary-adams
-- url: http://www.legis.nd.gov/assembly/67-2021/members/house/representative-mary-adams
+- url: https://ndlegis.gov/biography/mary-adams
+- url: https://www.legis.nd.gov/assembly/66-2019/members/house/representative-mary-adams
 - url: https://www.legis.nd.gov/assembly/67-2021/members/house/representative-mary-adams
-  note: homepage
+other_names:
+- name: Adams, M.
+- name: M. Adams
 sources:
-- url: http://www.legis.nd.gov/assembly/66-2019/members/house/representative-mary-adams
-- url: http://www.legis.nd.gov/assembly/67-2021/members/house/representative-mary-adams
-- url: https://www.legis.nd.gov/assembly/67-2021/members/members-by-district
+- url: https://ballotpedia.org/Mary_Adams_(North_Dakota)
+- url: https://en.wikipedia.org/wiki/Mary_Adams_(politician)
+- url: https://ndlegis.gov/biography/mary-adams
+- url: https://www.legis.nd.gov/assembly/66-2019/members/house/representative-mary-adams
 - url: https://www.legis.nd.gov/assembly/67-2021/members/house/representative-mary-adams
+- url: https://www.legis.nd.gov/assembly/67-2021/members/members-by-district
 extras:
   bio info: []
   Cell phone: 701-739-5520
