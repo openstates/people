@@ -8,12 +8,19 @@ image: https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=27023
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '21'
 - start_date: 2023-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ia/government
   district: '42'
-  end_date: 2026-12-16
-offices: []
+  end_date: 2027-01-01
+offices:
+- classification: capitol
+  address: State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319
+  voice: 515-281-3221
 links:
 - url: https://eepurl.com/ihfkwz
 - url: https://www.legis.iowa.gov/legislators/legislator?ga=90&personID=27023
