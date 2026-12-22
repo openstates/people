@@ -8,10 +8,15 @@ image: https://www.legis.iowa.gov/photo?action=getPhoto&ga=91&pid=33977
 party:
 - name: Republican
 roles:
+- start_date: 2027-01-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '19'
 - start_date: 2023-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ia/government
   district: '37'
+  end_date: 2027-01-01
 offices:
 - classification: capitol
   address: State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319
