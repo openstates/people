@@ -1409,3 +1409,11 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `nh` `fred` `doucette`: consolidated retired (b544733a) into retired (db4ec0a8), deleted the other retired file
 - `nh` `susan` `delemus`: consolidated both retired records (0d0e2536, 0e3a4612) into legislature `Sue-DeLemus` (62edd52b), deleted retired files
 - `nh` `victoria` `sullivan`: consolidated retired `Victoria-L-Sullivan` (0b69a6f5) into legislature (dbf39ca6), deleted retired file (not flagged: given names differed)
+
+### PR #4435
+
+Returning members the update had added as new people; consolidated into their existing retired records, moved to legislature:
+
+- `nh` `scott` `burns`: 94f08a27 into f887f906 (https://ballotpedia.org/Scott_Burns_(New_Hampshire))
+- `nh` `brian` `chirichiello`: 45bd95a0 into c5e0ac90 (https://ballotpedia.org/Brian_Chirichiello)
+- `nh` `timothy` `egan`: 803f5814 into 09523f28 (https://ballotpedia.org/Timothy_Egan)
