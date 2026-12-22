@@ -4,11 +4,15 @@ given_name: Sherrod
 family_name: Brown
 birth_date: 1952-11-09
 gender: Male
-email: https://www.brown.senate.gov/contact
 image: https://unitedstates.github.io/images/congress/450x550/B000944.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2026-12-15
+  end_date: 2029-01-03
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/government
+  district: Ohio
 - start_date: 2019-01-03
   end_date: 2025-01-02
   type: upper
@@ -59,6 +63,8 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/government
   district: OH-13
+links:
+- url: https://www.brown.senate.gov/
 other_names:
 - name: Brown, S.
 - name: S. Brown
@@ -70,45 +76,42 @@ ids:
 other_identifiers:
 - scheme: bioguide
   identifier: B000944
-- scheme: thomas
-  identifier: '00136'
-- scheme: lis
-  identifier: S307
-- scheme: govtrack
-  identifier: '400050'
-- scheme: opensecrets
-  identifier: N00003535
-- scheme: votesmart
-  identifier: '27018'
+- scheme: cspan
+  identifier: '5051'
 - scheme: fec
   identifier: H2OH13033
 - scheme: fec
   identifier: S6OH00163
-- scheme: cspan
-  identifier: '5051'
-- scheme: wikipedia
-  identifier: Sherrod Brown
-- scheme: house_history
-  identifier: '9996'
-- scheme: ballotpedia
-  identifier: Sherrod Brown
-- scheme: maplight
-  identifier: '168'
-- scheme: icpsr
-  identifier: '29389'
-- scheme: wikidata
-  identifier: Q381880
 - scheme: google_entity_id
   identifier: kg:/m/034s80
+- scheme: govtrack
+  identifier: '400050'
+- scheme: house_history
+  identifier: '9996'
+- scheme: icpsr
+  identifier: '29389'
+- scheme: lis
+  identifier: S307
+- scheme: maplight
+  identifier: '168'
+- scheme: opensecrets
+  identifier: N00003535
 - scheme: pictorial
   identifier: '13413'
+- scheme: thomas
+  identifier: '00136'
+- scheme: votesmart
+  identifier: '27018'
+- scheme: wikidata
+  identifier: Q381880
+- scheme: wikipedia
+  identifier: Sherrod Brown
 sources:
-- url: https://unitedstates.github.io/
 - url: https://ballotpedia.org/Sherrod_Brown
 - url: https://en.wikipedia.org/wiki/Sherrod_Brown
 - url: https://justfacts.votesmart.org/candidate/biography/27018/sherrod-brown
 - url: https://unitedstates.github.io
+- url: https://unitedstates.github.io/
 - url: https://www.brown.senate.gov
 - url: https://www.brown.senate.gov/biography
 - url: https://www.govtrack.us/congress/members/sherrod_brown/400050
-offices: []
