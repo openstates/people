@@ -9,17 +9,27 @@ image: https://housedems.com/wp-content/uploads/2023/02/Price-Headshot-300x350-1
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:mi/government
+  district: '10'
 - start_date: 2025-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:mi/government
   district: '6'
-  end_date: 2026-12-16
+  end_date: 2027-01-01
 - start_date: 2023-01-01
   end_date: 2024-12-31
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:mi/government
   district: '5'
-offices: []
+offices:
+- classification: capitol
+  address: Room S-685, Anderson House Office Building 124 N. Capitol Ave., Lansing,
+    MI 48933
+  voice: 517-373-0823
+- classification: capitol-mail
+  address: House Office Building P.O. Box 30014, Lansing, MI 48909
 links:
 - url: https://housedems.com/Natalie-Price/
 other_names:

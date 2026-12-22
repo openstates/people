@@ -8,12 +8,22 @@ image: https://www.house.mi.gov/media/Representatives/Prestin-108.jpg
 party:
 - name: Republican
 roles:
+- start_date: 2027-01-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:mi/government
+  district: '38'
 - start_date: 2023-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:mi/government
   district: '108'
-  end_date: 2026-12-16
-offices: []
+  end_date: 2027-01-01
+offices:
+- classification: capitol
+  address: Room S-1487, Anderson House Office Building 124 N. Capitol Ave., Lansing,
+    MI 48933
+  voice: 517-373-0156
+- classification: capitol-mail
+  address: House Office Building P.O. Box 30014, Lansing, MI 48909
 links:
 - url: https://gophouse.org/member/RepDavePrestin/posts
 other_names:

@@ -8,17 +8,27 @@ image: https://www.house.mi.gov/media/Representatives/Glanville-084.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:mi/government
+  district: '30'
 - start_date: 2023-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:mi/government
   district: '84'
-  end_date: 2026-12-16
+  end_date: 2027-01-01
 - start_date: 2022-05-09
   end_date: 2022-12-31
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:mi/government
   district: '74'
-offices: []
+offices:
+- classification: capitol
+  address: Room S-1188, Anderson House Office Building 124 N. Capitol Ave., Lansing,
+    MI 48933
+  voice: 517-373-0476
+- classification: capitol-mail
+  address: House Office Building P.O. Box 30014, Lansing, MI 48909
 links:
 - url: https://housedems.com/carol-glanville/
 other_names:
