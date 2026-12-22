@@ -1409,3 +1409,7 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `nh` `fred` `doucette`: consolidated retired (b544733a) into retired (db4ec0a8), deleted the other retired file
 - `nh` `susan` `delemus`: consolidated both retired records (0d0e2536, 0e3a4612) into legislature `Sue-DeLemus` (62edd52b), deleted retired files
 - `nh` `victoria` `sullivan`: consolidated retired `Victoria-L-Sullivan` (0b69a6f5) into legislature (dbf39ca6), deleted retired file (not flagged: given names differed)
+
+### PR #4454
+
+- `wv` `steve` `williams`: same person (Huntington mayor until 2024 -> WV House District 24 since 2026-12-01, https://en.wikipedia.org/wiki/Stephen_T._Williams); consolidated the new legislature record (ddce4490) into the mayor record (0487814b), moved to legislature
