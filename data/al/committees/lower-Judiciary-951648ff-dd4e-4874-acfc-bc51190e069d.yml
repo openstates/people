@@ -4,38 +4,46 @@ classification: committee
 name: Judiciary
 chamber: lower
 sources:
+- url: https://alaleg.gov/committees/house/judiciary
 - url: https://alison.legislature.state.al.us/committees-house-standing-current
 - url: https://gql.api.alison.legislature.state.al.us/graphql
   note: Committee list api call
 - url: https://www.legislature.state.al.us/aliswww/ISD/House/HouseCommittees.aspx
 - url: https://www.legislature.state.al.us/aliswww/ISD/HseCommittee.aspx?OID_ORGANIZATION=1795&COMMITTEE=Judiciary
 links:
+- url: https://alaleg.gov/committees/house/judiciary
 - url: https://alison.legislature.state.al.us/committees-house-standing-current
   note: homepage
 - url: https://www.legislature.state.al.us/aliswww/ISD/HseCommittee.aspx?OID_ORGANIZATION=1795&COMMITTEE=Judiciary
   note: homepage
 members:
-- name: Tim Wadsworth
+- name: David Faulkner
+  role: chair
+  person_id: ocd-person/9b9fd235-1045-4935-a097-bd5e51d2c592
+- name: Bryan Brinyark
   role: vice chair
-  person_id: ocd-person/04f7bd8e-094b-433c-9e91-7ebe64c75604
+  person_id: ocd-person/ed6f9cbb-3180-4e8e-b9c1-c56dd888ce38
 - name: Chris England
   role: ranking member
   person_id: ocd-person/b57cc6b9-3627-431f-8a01-4c3c7ba973d4
 - name: Ben Robbins
   role: member
   person_id: ocd-person/7da5c799-bd67-458a-b3b1-a0cdda8f474e
-- name: Bryan Brinyark
-  role: member
-  person_id: ocd-person/ed6f9cbb-3180-4e8e-b9c1-c56dd888ce38
 - name: Chad Robertson
   role: member
   person_id: ocd-person/60ec1e11-da78-43be-90e5-5d850bf3edc7
-- name: David Faulkner
-  role: member
-  person_id: ocd-person/9b9fd235-1045-4935-a097-bd5e51d2c592
 - name: Jerry Starnes
   role: member
   person_id: ocd-person/8394a967-dcf1-4901-a8d5-9ca120da382e
+- name: Lloyd Peeples
+  role: member
+  person_id: ocd-person/d6600e87-17cc-48b7-8426-4187ec386a08
+- name: Maurice McCaney
+  role: member
+  person_id: ocd-person/c513be59-f918-49b8-9705-37928af603c4
+- name: Norman Crow
+  role: member
+  person_id: ocd-person/3a86c192-f9b1-4b58-9f5b-2119d1fe4e0d
 - name: Ontario Tillman
   role: member
   person_id: ocd-person/a86c6f40-304e-49fd-a312-3aa30660fcdf
@@ -51,6 +59,9 @@ members:
 - name: Shane Stringer
   role: member
   person_id: ocd-person/6a24df4b-b8e2-449a-8f18-d12d15f2bc5b
+- name: Tim Wadsworth
+  role: member
+  person_id: ocd-person/04f7bd8e-094b-433c-9e91-7ebe64c75604
 other_names:
 - name: House Committee on Judiciary
 - name: House Judiciary
