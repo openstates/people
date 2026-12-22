@@ -50,7 +50,8 @@ neither one is a schema violation:
 
 7. Role missing `start_date`: e.g. GA's Brad Raffensperger (secretary of state) and
    AZ's Adrian Fontes (secretary of state) both had a role with an `end_date` but no
-   `start_date`, leaving the term's boundary undefined.
+   `start_date`, leaving the term's boundary undefined. Only a warning for a file in
+   `retired/` or a role that already ended: old roles often have no known start date.
 8. A person filed under `executive/` whose every role has already ended: e.g. DE's
    John Carney was still in `executive/` with his governor role's `end_date` in the
    past, well after Matt Meyer's inauguration - he belonged in `retired/`.
@@ -132,16 +133,21 @@ def check_role_integrity(record: dict) -> list[str]:
     return problems
 
 
-def check_missing_start_date(record: dict) -> list[str]:
-    """Flag roles that have an end_date but no start_date.
+def check_missing_start_date(record: dict) -> list[tuple[str, str]]:
+    """Flag roles that have an end_date but no start_date, with that end_date.
 
     A role's term boundary is undefined without a start_date, and this has
     shown up repeatedly across unrelated states' executive records (GA's
     Raffensperger, AZ's Fontes) rather than being a one-off typo.
     """
     return [
-        f"role has end_date {role['end_date']} but no start_date "
-        f"(district={role.get('district')!r}, type={role.get('type')!r})"
+        (
+            (
+                f"role has end_date {role['end_date']} but no start_date "
+                f"(district={role.get('district')!r}, type={role.get('type')!r})"
+            ),
+            str(role["end_date"]),
+        )
         for role in record.get("roles") or []
         if role.get("end_date") and not role.get("start_date")
     ]
@@ -486,12 +492,20 @@ def batch_findings(records: dict[Path, dict]) -> list[Finding]:
 def collect_findings(records: dict[Path, dict], batch: bool) -> list[Finding]:
     """Every finding in one revision of the files, as comparable Finding keys."""
     findings: list[Finding] = []
+    today = str(datetime.date.today())
     for path, record in sorted(records.items(), key=lambda kv: str(kv[0])):
-        problems = check_role_integrity(record) + check_missing_start_date(record)
         findings.extend(
             Finding(("role", str(path), problem), f"{path}: {problem}", True)
-            for problem in problems
+            for problem in check_role_integrity(record)
         )
+        for problem, end_date in check_missing_start_date(record):
+            # Old roles often have no known start date (e.g. OK's Chelsey Branham,
+            # lower-83 ending 2020), and moving such a file blocked unrelated PRs.
+            # So a file in retired/ or a role that already ended only warns; a role
+            # still running with no start_date (GA's Raffensperger) still fails.
+            is_old = "retired" in path.parts or end_date < today
+            message = f"warning: {path}: {problem}" if is_old else f"{path}: {problem}"
+            findings.append(Finding(("role", str(path), problem), message, not is_old))
     if batch:
         findings.extend(batch_findings(records))
     return findings
