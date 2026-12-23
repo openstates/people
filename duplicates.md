@@ -239,9 +239,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `anne` `gerwig`
   - `data/fl/legislature/Anne-Gerwig-ad877adf-e8f2-4f31-bdd2-38a6aaf74884.yml`
   - `data/fl/municipalities/Anne-Gerwig-4be11847-f457-4852-bcfd-bd6b2c62c448.yml`
-- `bobby` `powell`
-  - `data/fl/retired/Bobby-Powell-1f25e279-3bd4-423b-8d2d-c2d09154540d.yml`
-  - `data/fl/retired/Bobby-Powell-efe6dfff-38e5-4a7f-822e-8cb4cfba7e71.yml`
 - `bruce` `antone`
   - `data/fl/legislature/Bruce-Hadley-Antone-617888c1-3369-49cd-a264-18ab663d2e8a.yml`
   - `data/fl/retired/Bruce-Antone-46ab1d9a-c958-4fa8-b26d-512195838adb.yml`
@@ -257,19 +254,9 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `holly` `raschein`
   - `data/fl/retired/Holly-Merrill-Raschein-5e7307f2-2223-45f2-9ab2-f21bbe19ae4d.yml`
   - `data/fl/retired/Holly-Raschein-788fd221-0fed-4b4f-a646-da55bb57625d.yml`
-- `jason` `brodeur`
-  - `data/fl/legislature/Jason-Brodeur-b1525f57-c2db-407e-bca9-66675cc4d3ff.yml`
-  - `data/fl/retired/Jason-Brodeur-cd669d62-d957-4a41-b7e7-9fe2bd6a94ab.yml`
-  - `data/fl/retired/Jason-T-Brodeur-c82b28f1-75b1-44b4-b224-d85efe2bd3ec.yml`
-- `jay` `trumbull`
-  - `data/fl/legislature/Jay-Trumbull-29c38853-2773-45d3-bc17-0979def1ab54.yml`
-  - `data/fl/retired/Jay-Trumbull-423a0d95-471e-4da5-853c-3cd55a29498c.yml`
 - `jeff` `clemens`
   - `data/fl/retired/Clemens-Jeff-a5324bcf-40f6-4dac-af52-a9d37e666b5f.yml`
   - `data/fl/retired/Jeff-Clemens-89b85b1c-d734-4ecf-9d09-f61c5bece4d6.yml`
-- `jennifer` `bradley`
-  - `data/fl/legislature/Jennifer-Bradley-68e0a17f-338b-497b-ba07-1f74e9623f1d.yml`
-  - `data/fl/retired/Jennifer-Bradley-4fa3d065-c48d-46a7-9dca-ab85fad5c5f8.yml`
 - `joe` `negron`
   - `data/fl/retired/Joe-Negron-401f6e59-730d-45c5-900c-f4cc73468fb4.yml`
   - `data/fl/retired/Joe-Negron-826d9906-3894-49ea-a397-ebb7b8fb489e.yml`
@@ -282,9 +269,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `kaylee` `tuck`
   - `data/fl/legislature/Kaylee-Tuck-43356d29-3396-423e-9286-f7bd1e52ebde.yml`
   - `data/fl/retired/Kaylee-Tuck-7bf7d958-fabd-430b-9326-97586b0c0880.yml`
-- `kelly` `skidmore`
-  - `data/fl/legislature/Kelly-Skidmore-8eff1a19-557d-4a5d-8a3b-c77015a7babe.yml`
-  - `data/fl/retired/Kelly-Skidmore-232b7507-aca7-41d0-8efd-95276b13081a.yml`
 - `lawrence` `mcclure`
   - `data/fl/legislature/Lawrence-McClure-56263ea0-3c5c-45cb-998d-ac7cf8db5446.yml`
   - `data/fl/retired/Lawrence-McClure-879b8e36-473e-4e72-b1c2-f95be96f1cc0.yml`
@@ -309,15 +293,9 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `shelly` `petrolia`
   - `data/fl/municipalities/Shelly-Petrolia-b488f0f6-6eae-4692-ab6b-1174ba4db708.yml`
   - `data/fl/retired/Shelly-Petrolia-a1f473a5-5c79-45a4-9c92-cc0b58875c73.yml`
-- `thad` `altman`
-  - `data/fl/retired/Thad-Altman-24c94be4-a2b4-4efc-b3cd-4ef4b8bc4224.yml`
-  - `data/fl/retired/Thad-Altman-8ae6fdaf-d47d-46a8-b69c-118459f23ecd.yml`
 - `tim` `pospichal`
   - `data/fl/retired/Tim-Pospichal-1eb9840d-381f-4d8a-a519-b1f08db85cd8.yml`
   - `data/fl/retired/Tim-Pospichal-b1f95762-0dca-49e2-9c0c-269d7f77787c.yml`
-- `tracie` `davis`
-  - `data/fl/legislature/Tracie-Davis-03362949-948c-415d-a5b6-f99e8fbc6495.yml`
-  - `data/fl/retired/Tracie-Davis-f98f9fd7-e1e7-4c5b-aa2f-b6096c39cfd3.yml`
 - `tracy` `upchurch`
   - `data/fl/retired/Tracy-Upchurch-3cc073f5-b233-4818-bba4-47fc42aef4a9.yml`
   - `data/fl/retired/Tracy-Upchurch-6e94b96d-61e8-45ca-b615-21df0dfd0a27.yml`
@@ -624,9 +602,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 
 ## me
 
-- `anne-marie` `mastraccio`
-  - `data/me/legislature/Anne-Marie-Mastraccio-56960ccd-b154-42ae-9fb3-c323e07c23b1.yml`
-  - `data/me/retired/Anne-Marie-Mastraccio-d432631f-c2ec-40e2-afbb-3f55cf6a7b64.yml`
 - `david` `burns`
   - `data/me/retired/David-C-Burns-542ce5fc-9caf-4667-a1fb-0d988ed8d621.yml`
   - `data/me/retired/David-R-Burns-1cf9e55c-7fed-4903-a5b4-969866bfadff.yml`
@@ -1427,3 +1402,28 @@ Returning NH members added as new people; consolidated into their existing retir
 ### PR #4469
 
 - `fl` `daphne` `campbell`: consolidated retired (4197ba56) into legislature (d344349d), deleted retired file (https://en.wikipedia.org/wiki/Daphne_Campbell)
+
+### Follow-up to #4467
+
+Redistricting and chamber changes had left one record per seat; merged into the record with the latest service, older seats kept as past terms:
+
+- `fl` `jason` `brodeur`: cd669d62, c82b28f1 into b1525f57
+- `fl` `tina` `polsky`: f0abfae1 into 8c728fd0
+- `fl` `bobby` `powell`: efe6dfff into 1f25e279
+- `fl` `jason` `pizzo`: 882dc3ef into 42278250
+- `fl` `michele` `rayner`: fa91b661 into 9b6f17f5
+- `fl` `ana maria` `rodriguez`: c4c4b831 into afd55a58
+- `fl` `geraldine` `thompson`: a26db915, 996f4f51 into 86161c8c
+- `fl` `kelly` `skidmore`: 232b7507 into 8eff1a19
+- `fl` `tracie` `davis`: f98f9fd7 into 03362949
+- `fl` `jay` `trumbull`: 423a0d95 into 29c38853
+- `fl` `thad` `altman`: 8ae6fdaf into 24c94be4
+- `fl` `kristen` `arrington`: 1fbfb34c into e4a84025
+- `fl` `jennifer` `bradley`: 4fa3d065 into 68e0a17f
+- `fl` `melony` `bell`: 7ff2475d into 90758296
+- `fl` `tom` `leek`: 7d2d4694 into 04066eef
+- `me` `gregory` `swallow`: 24e3b62c into 90989c27
+- `me` `nathan` `wadsworth`: b1501164 into bed16528
+- `me` `robert` `foley`: f505499c into 8292a538
+- `me` `anne-marie` `mastraccio`: d432631f into 56960ccd
+- `me` `susan` `bernard`: a88e5460 into 2c0651f3
