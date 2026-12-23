@@ -1420,3 +1420,9 @@ Returning NH members added as new people; consolidated into their existing retir
 
 - `nh` `brian` `chirichiello`: 2f908e80 into c5e0ac90 (https://ballotpedia.org/Brian_Chirichiello)
 - `nh` `timothy` `egan`: 2a5e4fc7 into 09523f28 (https://ballotpedia.org/Timothy_Egan)
+
+### PR #4467
+
+- `me` `mike` `perkins`: consolidated the new legislature record (6eec16eb) into retired `Michael-D-Perkins` (03f4ca7f), moved to legislature (not flagged: given names differed)
+- `me` `doug` `thomas`: consolidated the new legislature record (63bad23d) into retired `Douglas-A-Thomas` (4467a002), moved to legislature (not flagged: given names differed)
+- `nv` `c.h.` `miller`: consolidated the new legislature record (53cb6c67) into retired `Cameron-CH-Miller` (d268d408), moved to legislature (not flagged: given names differed)
