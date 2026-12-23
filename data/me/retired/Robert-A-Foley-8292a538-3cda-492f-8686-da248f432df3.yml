@@ -4,21 +4,27 @@ given_name: Bob
 family_name: Foley
 gender: Male
 email: robert.foley@legislature.maine.gov
+image: https://legislature.maine.gov/uploads/visual_edit/folera.jpg
 party:
 - name: Republican
 roles:
 - start_date: 2024-12-03
-  type: lower
-  jurisdiction: ocd-jurisdiction/country:us/state:me/government
-  district: '145'
   end_date: 2026-12-01
-- start_date: 2018-12-05
-  end_date: 2020-12-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '145'
+- start_date: 2018-12-05
+  end_date: 2020-12-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '34'
+- start_date: 2016-12-07
+  end_date: 2018-12-05
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '7'
 - start_date: 2014-12-03
-  end_date: 2018-12-04
+  end_date: 2016-12-07
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '7'
@@ -33,9 +39,12 @@ other_names:
 - name: R.A. Foley
 - name: Robert A. Foley
 - name: Robert FOLEY
+- name: Robert Foley
 other_identifiers:
 - scheme: legacy_openstates
   identifier: MEL000298
+- scheme: openstates
+  identifier: ocd-person/f505499c-36f6-4e16-a667-a3179cb0a3c4
 sources:
 - url: https://ballotpedia.org/Robert_Foley
 - url: https://en.wikipedia.org/wiki/Robert_Foley_(American_politician)
@@ -44,5 +53,6 @@ sources:
 - url: https://mainehousegop.org/members/foley-robert
 - url: https://www.linkedin.com/in/robert-foley-64326732
 - url: https://www.maine.gov/legis/house/hsebios/folera.htm
+- url: https://legislature.maine.gov/District-34
 extras:
   district_name: Wells
