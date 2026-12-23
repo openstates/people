@@ -1413,3 +1413,10 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 ### PR #4454
 
 - `wv` `steve` `williams`: same person (Huntington mayor until 2024 -> WV House District 24 since 2026-12-01, https://en.wikipedia.org/wiki/Stephen_T._Williams); consolidated the new legislature record (ddce4490) into the mayor record (0487814b), moved to legislature
+
+### PR #4466
+
+Returning NH members added as new people; consolidated into their existing retired records, moved to legislature:
+
+- `nh` `brian` `chirichiello`: 2f908e80 into c5e0ac90 (https://ballotpedia.org/Brian_Chirichiello)
+- `nh` `timothy` `egan`: 2a5e4fc7 into 09523f28 (https://ballotpedia.org/Timothy_Egan)
