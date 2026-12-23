@@ -251,9 +251,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `cord` `byrd`
   - `data/fl/executive/Cord-Byrd-bf19e4db-85d0-4b4e-a980-e30d84905d8a.yml`
   - `data/fl/retired/Cord-Byrd-52b678b9-cb9c-4e65-bd81-32bc7c2bdf0c.yml`
-- `daphne` `campbell`
-  - `data/fl/retired/Daphne-Campbell-d344349d-157c-46cd-9b54-90ecdaf764e5.yml`
-  - `data/fl/retired/Daphne-D-Campbell-4197ba56-4123-411b-b9a8-5f6213511b06.yml`
 - `heather` `fitzenhagen`
   - `data/fl/retired/Heather-Dawes-Fitzenhagen-86feda61-2f70-4018-bc3a-2500807a3d64.yml`
   - `data/fl/retired/Heather-Fitzenhagen-737bedf7-ea9c-4177-bfd9-98e3b72af927.yml`
@@ -1426,3 +1423,7 @@ Returning NH members added as new people; consolidated into their existing retir
 - `me` `mike` `perkins`: consolidated the new legislature record (6eec16eb) into retired `Michael-D-Perkins` (03f4ca7f), moved to legislature (not flagged: given names differed)
 - `me` `doug` `thomas`: consolidated the new legislature record (63bad23d) into retired `Douglas-A-Thomas` (4467a002), moved to legislature (not flagged: given names differed)
 - `nv` `c.h.` `miller`: consolidated the new legislature record (53cb6c67) into retired `Cameron-CH-Miller` (d268d408), moved to legislature (not flagged: given names differed)
+
+### PR #4469
+
+- `fl` `daphne` `campbell`: consolidated retired (4197ba56) into legislature (d344349d), deleted retired file (https://en.wikipedia.org/wiki/Daphne_Campbell)
