@@ -11,8 +11,12 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ut/government
   district: '7'
-- start_date: '2021-01-04'
+- start_date: '2025-01-06'
   end_date: '2029-01-01'
+  type: lt_governor
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+- start_date: '2021-01-04'
+  end_date: '2025-01-06'
   type: lt_governor
   jurisdiction: ocd-jurisdiction/country:us/state:ut/government
 links:
@@ -24,6 +28,8 @@ other_identifiers:
 - scheme: legacy_openstates
   identifier: UTL000237
 sources:
+- url: https://le.utah.gov/xcode/ArticleVII/UC_AVII_1800010118000101.pdf
+- url: https://www.kuer.org/politics-government/2025-01-08/cox-highlights-the-power-of-utahs-families-and-communities-at-his-inauguration
 - url: http://le.utah.gov/data/legislators.json
 - url: https://ltgovernor.utah.gov/about-lt-governor-deidre-m-henderson/
 - url: https://ballotpedia.org/Deidre_Henderson
