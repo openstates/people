@@ -18,8 +18,18 @@ roles:
   end_date: '2022-12-01'
   type: mayor
   jurisdiction: ocd-jurisdiction/country:us/state:hi/county:kauai/government
-- start_date: '2011-01-01'
-  end_date: '2016-12-31'
+- start_date: '2014-11-04'
+  end_date: '2016-11-08'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:hi/government
+  district: '14'
+- start_date: '2012-11-06'
+  end_date: '2014-11-04'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:hi/government
+  district: '14'
+- start_date: '2011-04-06'
+  end_date: '2012-11-06'
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:hi/government
   district: '14'
@@ -38,6 +48,8 @@ other_identifiers:
 - scheme: openstates
   identifier: ocd-person/ff3fcb8b-c05c-44f6-95fd-454be5e05128
 sources:
+- url: https://thegardenisland.com/?p=123053
+- url: https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/05-Const/CONST_0003-0004.htm
 - url: https://ltgov.hawaii.gov/lg-kawakami/
 - url: https://ltgov.hawaii.gov/contact-us/
 - url: https://www.thegardenisland.com/2026/12/02/hawaii-news/mel-rapozo-sworn-in-as-county-of-kauai-mayor-tuesday/
