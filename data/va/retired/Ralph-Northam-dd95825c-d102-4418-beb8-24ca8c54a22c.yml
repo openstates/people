@@ -10,11 +10,25 @@ roles:
   end_date: '2022-01-15'
   type: governor
   jurisdiction: ocd-jurisdiction/country:us/state:va/government
+- start_date: '2010-01-01'
+  end_date: '2013-12-31'
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:va/government
+  district: '6'
 links:
 - url: https://www.governor.virginia.gov/
+- url: http://leg6.state.va.us/cgi-bin/legp604.exe?141+mbr+S75
+other_identifiers:
+- scheme: legacy_openstates
+  identifier: VAL000023
+- scheme: openstates
+  identifier: ocd-person/8214605b-76b4-4ee9-aed5-54e3347b3131
+other_names:
+- name: Ralph S Northam
 sources:
 - url: https://law.lis.virginia.gov/constitution/article5/section1
 - url: https://www.governor.virginia.gov/
+- url: http://leg6.state.va.us/cgi-bin/legp604.exe?141+mbr+S75
 offices:
 - voice: 804-786-2211
   fax: 804-371-6351
