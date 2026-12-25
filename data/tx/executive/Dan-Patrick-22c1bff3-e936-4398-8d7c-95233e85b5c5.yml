@@ -11,8 +11,16 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:tx/government
   district: '7'
-- start_date: '2015-01-20'
+- start_date: '2023-01-17'
   end_date: '2027-01-19'
+  type: lt_governor
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+- start_date: '2019-01-15'
+  end_date: '2023-01-17'
+  type: lt_governor
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+- start_date: '2015-01-20'
+  end_date: '2019-01-15'
   type: lt_governor
   jurisdiction: ocd-jurisdiction/country:us/state:tx/government
 links:
@@ -26,6 +34,8 @@ other_identifiers:
 - scheme: legacy_openstates
   identifier: TXL000513
 sources:
+- url: https://journals.senate.texas.gov/SJRNL/86R/HTML/86RSJ01-15-F.HTM
+- url: https://journals.senate.texas.gov/SJRNL/88R/HTML/88RSJ01-17-F.HTM
 - url: http://www.senate.state.tx.us/75r/LtGov/Ltgov.htm
 - url: https://www.ltgov.texas.gov/about/
 - url: https://ballotpedia.org/Dan_Patrick
