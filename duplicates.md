@@ -14,7 +14,7 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
   - `data/ak/retired/Kevin-Meyer-d3a387fa-c0b9-4022-a8b4-a26ebc9e7fa3.yml`
   - `data/ak/retired/Kevin-Meyer-ef900e86-8c72-426a-8a78-1d47e5122367.yml`
 - `mike` `dunleavy`
-  - `data/ak/executive/Mike-Dunleavy-80f0f5f8-976d-427b-b980-ce3a23a23e84.yml`
+  - `data/ak/retired/Mike-Dunleavy-80f0f5f8-976d-427b-b980-ce3a23a23e84.yml`
   - `data/ak/retired/Mike-Dunleavy-d4aca12d-41ed-411d-a25a-feb29b688c06.yml`
 
 ## al
