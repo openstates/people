@@ -1427,3 +1427,7 @@ Redistricting and chamber changes had left one record per seat; merged into the 
 - `me` `robert` `foley`: f505499c into 8292a538
 - `me` `anne-marie` `mastraccio`: d432631f into 56960ccd
 - `me` `susan` `bernard`: a88e5460 into 2c0651f3
+
+### HI executive update, December 2026
+
+- `hi` `derek` `kawakami`: consolidated the municipalities record (ff3fcb8b) into the retired House record (4cb3ef3c), moved to executive (not flagged: given names differed)
