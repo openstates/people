@@ -15,6 +15,10 @@ roles:
   end_date: '2026-12-07'
   type: governor
   jurisdiction: ocd-jurisdiction/country:us/state:hi/government
+- end_date: '2018-11-06'
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:hi/government
+  district: '3'
 offices:
 - classification: capitol
   address: Governor Josh Green; Executive Chambers; State Capitol; 415 South Beretania St.; Honolulu, HI 96813
@@ -24,8 +28,16 @@ links:
 - url: https://governor.hawaii.gov/
 - url: https://governor.hawaii.gov/contact-us/contact-the-governor/
   note: webform
+- url: http://capitol.hawaii.gov//memberpage.aspx?member=green&year=2018
 ids:
   twitter: govhawaii
+other_identifiers:
+- scheme: legacy_openstates
+  identifier: HIL000009
+- scheme: openstates
+  identifier: ocd-person/342ddd0b-d580-4790-8aa1-3ffceed3cecc
 sources:
 - url: https://www.hawaiinewsnow.com/2026/12/07/gov-josh-green-lt-gov-derek-kawakami-sworn-hawaii-state-capitol/
 - url: https://governor.hawaii.gov/
+- url: http://capitol.hawaii.gov/members/legislators.aspx?chamber=S
+- url: http://capitol.hawaii.gov//memberpage.aspx?member=green&year=2018

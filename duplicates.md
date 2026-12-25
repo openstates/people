@@ -329,9 +329,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `james kunane` `tokioka`
   - `data/hi/retired/James-Kunane-Tokioka-c2096cdc-d6cd-4d6a-98eb-4276e0389386.yml`
   - `data/hi/retired/James-Kunane-Tokioka-d9351eed-1650-4caf-b96f-3683f91c0633.yml`
-- `josh` `green`
-  - `data/hi/executive/Josh-Green-c7e5e0d4-7a5d-42dc-a3cc-d7b54b1dc51b.yml`
-  - `data/hi/retired/Josh-Green-342ddd0b-d580-4790-8aa1-3ffceed3cecc.yml`
 - `linda` `ichiyama`
   - `data/hi/legislature/Linda-Ichiyama-546ef7bf-9015-4a09-b8d3-f37fd87ed97f.yml`
   - `data/hi/retired/Linda-Ichiyama-f263427a-454f-46b6-ba94-2e05fe82e802.yml`
@@ -1431,3 +1428,4 @@ Redistricting and chamber changes had left one record per seat; merged into the 
 ### HI executive update, December 2026
 
 - `hi` `derek` `kawakami`: consolidated the municipalities record (ff3fcb8b) into the retired House record (4cb3ef3c), moved to executive (not flagged: given names differed)
+- `hi` `josh` `green`: consolidated the retired Senate record (342ddd0b) into executive (c7e5e0d4), deleted retired file
