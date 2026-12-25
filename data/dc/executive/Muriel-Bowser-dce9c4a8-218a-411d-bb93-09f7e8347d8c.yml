@@ -12,8 +12,12 @@ roles:
   type: legislature
   jurisdiction: ocd-jurisdiction/country:us/district:dc/government
   district: Ward 4
+- start_date: '2019-01-02'
+  end_date: '2023-01-02'
+  type: governor
+  jurisdiction: ocd-jurisdiction/country:us/district:dc/government
 - start_date: '2015-01-02'
-  end_date: '2023-01-01'
+  end_date: '2019-01-02'
   type: governor
   jurisdiction: ocd-jurisdiction/country:us/district:dc/government
 - start_date: '2023-01-02'
@@ -32,4 +36,5 @@ other_identifiers:
 - scheme: legacy_openstates
   identifier: DCL000011
 sources:
+- url: https://code.dccouncil.gov/us/dc/council/code/sections/1-204.21
 - url: https://mayor.dc.gov/
