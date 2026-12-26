@@ -4,12 +4,37 @@ given_name: Paul
 family_name: Voelker
 email: Paul.Voelker@cor.gov
 roles:
-- end_date: '2023-05-02'
+- start_date: 2021-05-10
+  end_date: 2023-05-15
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/place:richardson/government
+- start_date: 2019-05-13
+  end_date: 2021-05-10
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/place:richardson/government
+- start_date: 2017-05-15
+  end_date: 2019-05-13
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/place:richardson/government
+- start_date: 2015-05-18
+  end_date: 2017-05-15
   type: mayor
   jurisdiction: ocd-jurisdiction/country:us/state:tx/place:richardson/government
 offices:
 - classification: primary
   address: P.O. Box 830309;Richardson, TX 75083
   voice: 972-744-4100
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/bd4e8b87-ce6b-4ae4-aa36-e5f81bc207ff
 sources:
 - url: https://www.cor.net/government/city-council/who-are-our-city-council-members/paul-voelker
+- url: https://capitol.texas.gov/tlodocs/88R/billtext/html/HR00924F.htm
+- url: https://marksteger.com/2015/05/meet-mayor-paul-voelker.html
+- url: https://www.cor.net/home/showpublisheddocument/19016/636467846659270000
+- url: https://richardsontoday.com/city-council-members-take-oath-of-office-runoff-ballot-determined/
+- url: https://swagit-attachments.granicus.com/archive/agendas/186723/original/20210510CityCouncilMeeting.pdf
+- url: https://richardsontoday.com/may-6-election-votes-canvassed-new-mayor-council-sworn-in/
+extras:
+  previous primary address: 411 W. Arapaho Rd;Richardson, TX 75080-4551
+  previous primary voice: 972-744-4203
