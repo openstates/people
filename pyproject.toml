@@ -14,8 +14,20 @@ dev = [
     "yamllint>=1.38.0",
 ]
 
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+# `uv sync` installs these folders in editable mode, so the scripts in them can import
+# each other by name from anywhere. They can't be packages: `.github` and `data-review`
+# aren't valid Python names.
+[tool.hatch.build.targets.wheel]
+bypass-selection = true
+
+[tool.hatch.build]
+dev-mode-dirs = [".github/scripts", ".claude/skills/data-review"]
+
 [tool.uv]
-package = false
 # textract 1.6.5 (pulled in transitively by openstates<7) pins six~=1.12.0,
 # which breaks on Python 3.12+ (its lazy module loader predates exec_module
 # support, https://github.com/benjaminp/six/issues/517). Force a modern six.
@@ -50,6 +62,10 @@ select = [
     "W",    # pycodestyle (Warning)
     "PL",   # Pylint
 ]
+
+[tool.ruff.lint.per-file-ignores]
+# test_*.py files check with plain asserts
+".claude/skills/**" = ["S101"]
 
 [tool.ty.environment]
 python-version = "3.13"
