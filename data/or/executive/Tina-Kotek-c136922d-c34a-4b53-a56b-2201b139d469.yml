@@ -11,13 +11,68 @@ roles:
   end_date: 2027-01-11
   type: governor
   jurisdiction: ocd-jurisdiction/country:us/state:or/government
+- start_date: 2021-01-11
+  end_date: 2022-01-21
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '44'
+  end_reason: Resigned to focus on gubernatorial campaign
+- start_date: 2019-01-14
+  end_date: 2021-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '44'
+- start_date: 2017-01-09
+  end_date: 2019-01-14
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '44'
+- start_date: 2015-01-12
+  end_date: 2017-01-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '44'
+- start_date: 2013-01-14
+  end_date: 2015-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '44'
+- start_date: 2011-01-10
+  end_date: 2013-01-14
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '44'
+- start_date: 2009-01-12
+  end_date: 2011-01-10
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '44'
+- start_date: 2007-01-08
+  end_date: 2009-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '44'
 offices:
 - classification: capitol
-  address: Office of the Governor; State Capitol; 900 Court St. NE, Suite 254; Salem, OR 97301-4047
+  address: Office of the Governor; State Capitol; 900 Court St. NE, Suite 254; Salem,
+    OR 97301-4047
   voice: 503-378-4582
 links:
 - url: https://www.oregon.gov/gov/Pages/index.aspx
 - url: https://www.oregon.gov/gov/Pages/share-your-opinion.aspx
   note: webform
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/818b4cd1-9ced-461e-9c59-8b5e6ed858cf
+- scheme: legacy_openstates
+  identifier: ORL000066
+- scheme: legacy_openstates
+  identifier: ORL000157
+- scheme: legacy_openstates
+  identifier: ORL000300
 sources:
 - url: https://www.oregon.gov/gov/Pages/index.aspx
+- url: https://www.oregonlegislature.gov/kotek
+- url: https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2021R1')/Legislators
+- url: https://en.wikipedia.org/wiki/Tina_Kotek
+- url: https://dpo.org/news/press-releases/statement-on-the-process-to-fill-the-legislative-vacancy-in-oregon-house-district-44/
