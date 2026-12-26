@@ -4,16 +4,40 @@ given_name: Michael
 family_name: Willette
 middle_name: James
 party:
-- name: Republican
+- start_date: 2010-11
+  name: Republican
+- end_date: 2010-11
+  name: Democratic
 roles:
-- start_date: '2015-01-01'
-  end_date: '2018-12-31'
+- start_date: 2014-12-02
+  end_date: 2016-12-06
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '2'
+- start_date: 2010-11-30
+  end_date: 2012-12-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '5'
+- start_date: 2008-12-02
+  end_date: 2010-11-30
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '5'
+other_names:
+- name: Michael J. Willette
 other_identifiers:
 - scheme: legacy_openstates
   identifier: MEL000425
+- scheme: openstates
+  identifier: ocd-person/076750df-d16a-4e40-84b1-32203a1f4d87
+- scheme: legacy_openstates
+  identifier: MEL000040
 sources:
 - url: http://legisweb1.mainelegislature.org/wp/senate/wp-content/uploads/sites/2/2014/12/127th-Senate-Members2.xlsx
 - url: http://legisweb1.mainelegislature.org/wp/senate/senators/willette/
+- url: http://www.maine.gov/legis/house/dist_mem.htm
+- url: http://www.maine.gov/legis/house/hsebios/willmj.htm
+- url: http://www.maine.gov/legis/house_gop/_reps/rep.php?rep=willettem&story_title=Maine%20House%20GOP:%20Meet%20Rep.%20Michael%20Willette
+- url: https://history.mainelegislature.org/Presto/content/Detail.aspx?ctID=ODgyNDUwY2YtMzg1Ny00OWNhLWJhOTItYzE5YTYxNzIwZjdh&rID=MTI3MTU=
+- url: https://en.wikipedia.org/wiki/Michael_Willette
