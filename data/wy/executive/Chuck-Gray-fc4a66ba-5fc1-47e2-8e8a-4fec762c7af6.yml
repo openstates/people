@@ -3,13 +3,30 @@ name: Chuck Gray
 given_name: Chuck
 family_name: Gray
 email: secofstate@wyo.gov
+birth_date: 1990-02-03
 image: https://sos.wyo.gov/images/AboutUs_Team/Chuck_Gray.jpg
 party:
 - name: Republican
 roles:
-- end_date: '2027-01-04'
+- start_date: 2023-01-02
+  end_date: 2027-01-04
   type: secretary of state
   jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+- start_date: 2021-01-04
+  end_date: 2023-01-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '57'
+- start_date: 2019-01-07
+  end_date: 2021-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '57'
+- start_date: 2017-01-02
+  end_date: 2019-01-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '57'
 offices:
 - classification: capitol
   address: Herschler Bldg East; 122 West 25th St. Suite 100; Cheyenne, WY 82002-
@@ -19,5 +36,25 @@ links:
 - url: https://sos.wyo.gov
 ids:
   twitter: WyomingSOS
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/11bc0b6a-d71c-4d2f-83e2-8209be24e2d9
+- scheme: legacy_openstates
+  identifier: WYL000160
 sources:
 - url: https://sos.wyo.gov
+- url: http://wyoleg.gov/Legislators/2019/R/2046
+- url: http://wyoleg.gov/Legislators/2021/R/2046
+- url: https://wyoleg.gov/LsoService/api/legislator/2021/H
+- url: https://wyoleg.gov/LsoService/api/legislator/2046
+- url: https://web.wyoleg.gov/LsoService/api/legislator/2046
+- url: https://en.wikipedia.org/wiki/Chuck_Gray_(Wyoming_politician)
+- url: https://cowboystatedaily.com/2022/08/15/candidate-profile-secretary-of-state-candidate-chuck-gray/
+extras:
+  education:
+  - schoolName: Wharton School of Business, University of Pennsylvania
+    gradYear: '2012'
+    degree: BS
+  - schoolName: School of Arts and Sciences, University of Pennsylvania
+    gradYear: '2012'
+    degree: BA
