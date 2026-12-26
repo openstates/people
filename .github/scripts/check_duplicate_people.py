@@ -11,6 +11,7 @@ for the same reasoning applied to role dates.
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -19,6 +20,10 @@ import yaml
 from _git_base import read_at_base
 
 _PERSON_DIRS = ("executive", "legislature", "municipalities", "retired")
+_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+DOC = Path("duplicates.md")
+DIFFERENT = "\n## Different people\n"
+NAMED = re.compile(r"^- `(.*?)` `(.*?)` `(.*?)`: ", re.M)
 
 
 def normalize(value: object) -> str:
@@ -59,22 +64,42 @@ def person_file_state(data_dir: Path, path: Path) -> str | None:
     return parts[len(data_parts)]
 
 
+def different_people() -> set[tuple[str, str, str]]:
+    """(state, given name, family name) that duplicates.md shows to be two people."""
+    text = DOC.read_text() if DOC.exists() else ""
+    if DIFFERENT not in text:
+        return set()
+    return set(NAMED.findall(text.split(DIFFERENT, 1)[1].split("\n## ", 1)[0]))
+
+
+def group_by_name(
+    state: str, people: dict[Path, dict]
+) -> dict[tuple[str, str], list[Path]]:
+    """Groups of one state's records that share a normalized given and family name."""
+    groups: dict[tuple[str, str], list[Path]] = defaultdict(list)
+    for path, record in people.items():
+        key = normalize(record.get("given_name")), normalize(record.get("family_name"))
+        if all(key):
+            groups[key].append(path)
+    known = different_people()
+    return {
+        key: paths
+        for key, paths in sorted(groups.items())
+        if len(paths) > 1 and (state, *key) not in known
+    }
+
+
+def read_state(data_dir: Path, state: str) -> dict[Path, dict]:
+    """Every person record in one state."""
+    return {
+        path: yaml.load(path.read_bytes(), _LOADER) or {}  # noqa: S506 - a SafeLoader
+        for path in person_files(data_dir, state)
+    }
+
+
 def check_state(data_dir: Path, state: str) -> dict[tuple[str, str], list[Path]]:
     """Find duplicate person files in one state by normalized given and family name."""
-    people: dict[tuple[str, str], list[Path]] = defaultdict(list)
-
-    for path in person_files(data_dir, state):
-        with path.open() as file:
-            record = yaml.safe_load(file) or {}
-
-        given_name = normalize(record.get("given_name"))
-        family_name = normalize(record.get("family_name"))
-        if not given_name or not family_name:
-            continue
-
-        people[(given_name, family_name)].append(path)
-
-    return {key: paths for key, paths in sorted(people.items()) if len(paths) > 1}
+    return group_by_name(state, read_state(data_dir, state))
 
 
 def name_at_base(base_ref: str, path: Path) -> tuple[str, str] | None:
