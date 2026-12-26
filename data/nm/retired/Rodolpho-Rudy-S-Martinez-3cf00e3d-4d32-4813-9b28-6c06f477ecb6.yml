@@ -2,22 +2,61 @@ id: ocd-person/3cf00e3d-4d32-4813-9b28-6c06f477ecb6
 name: Rodolpho "Rudy" S. Martinez
 given_name: Rodolpho
 family_name: Martinez
+middle_name: S.
 email: rodolpho.martinez@nmlegis.gov
 image: http://www.nmlegis.gov/Images/Legislators/House/HMARR.jpg
 party:
 - name: Democratic
 roles:
-- end_date: '2020-12-31'
+- start_date: 2019-01-01
+  end_date: 2021-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '39'
+- start_date: 2017-01-01
+  end_date: 2019-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '39'
+- start_date: 2013-01-01
+  end_date: 2015-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '39'
+- start_date: 2011-01-01
+  end_date: 2013-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '39'
+- start_date: 2009-01-01
+  end_date: 2011-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '39'
+- start_date: 2007-01-01
+  end_date: 2009-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nm/government
   district: '39'
 links:
 - url: http://www.nmlegis.gov/Members/Legislator?SponCode=HMARR
+- url: http://www.nmlegis.gov/lcs/legislator_details.aspx?SPONCODE=HMARR
+other_names:
+- name: Rodolpho S. Martinez
 ids:
   twitter: rmartineznm39
   facebook: Rudy4NM
 other_identifiers:
 - scheme: legacy_openstates
   identifier: NML000425
+- scheme: openstates
+  identifier: ocd-person/437d0428-411e-4afa-b9b2-5a0d2b7ba511
+- scheme: legacy_openstates
+  identifier: NML000081
+- scheme: legacy_openstates
+  identifier: NML000250
 sources:
 - url: http://www.nmlegis.gov/Members/Legislator?SponCode=HMARR
+- url: http://www.nmlegis.gov/lcs/legislator_details.aspx?SPONCODE=HMARR
+- url: https://www.nmlegis.gov/Members/Former_Legislator?SponCode=HMARR
+- url: https://en.wikipedia.org/wiki/Rodolpho_Martinez
