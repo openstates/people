@@ -7,13 +7,50 @@ image: https://lawmakerdocuments.blob.core.usgovcloudapi.net/photos/duvall_2019.
 party:
 - name: Republican
 roles:
-- end_date: '2023-01-10'
+- start_date: 2021-01-04
+  end_date: 2023-01-02
   type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '24'
+- start_date: 2019-01-07
+  end_date: 2021-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '24'
+- start_date: 2017-01-02
+  end_date: 2019-01-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '24'
+- start_date: 2015-01-05
+  end_date: 2017-01-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '24'
+- start_date: 2013-01-07
+  end_date: 2015-01-05
+  type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:sd/government
   district: '24'
 links:
 - url: https://sdlegislature.gov/Legislators/Profile/1786/Detail
+- url: https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1494&Session=2018s
+- url: https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1443&Session=2019
+other_names:
+- name: Mary Duvall
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/df0dfab0-9fb0-415d-a892-8929f4e0cf2c
+- scheme: legacy_openstates
+  identifier: SDL000170
 sources:
 - url: https://sdlegislature.gov/Legislators/Profile/1786/Detail
+- url: https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1494&Session=2018s
+- url: https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1443&Session=2019
+- url: https://sdlegislature.gov/Historical/Legislator/Profile/3854
+- url: https://sdlegislature.gov/api/SessionMembers/Session/19
+- url: https://sdlegislature.gov/api/SessionMembers/Session/44
 extras:
   occupation: Communications Consultant
+  previous image: https://sdlegislature.gov/inc/img/Legislators/Duvall_2017.jpg
+  previous occupation: Consultant
