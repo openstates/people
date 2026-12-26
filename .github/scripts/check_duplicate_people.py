@@ -22,7 +22,7 @@ from _git_base import read_at_base
 _PERSON_DIRS = ("executive", "legislature", "municipalities", "retired")
 _LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 DOC = Path("duplicates.md")
-DIFFERENT = "\n## Different people\n"
+APART = "\n## Kept apart\n"
 NAMED = re.compile(r"^- `(.*?)` `(.*?)` `(.*?)`: ", re.M)
 
 
@@ -64,12 +64,10 @@ def person_file_state(data_dir: Path, path: Path) -> str | None:
     return parts[len(data_parts)]
 
 
-def different_people() -> set[tuple[str, str, str]]:
-    """(state, given name, family name) that duplicates.md shows to be two people."""
+def kept_apart() -> set[tuple[str, str, str]]:
+    """(state, given name, family name) duplicates.md says to leave as two files."""
     text = DOC.read_text() if DOC.exists() else ""
-    if DIFFERENT not in text:
-        return set()
-    return set(NAMED.findall(text.split(DIFFERENT, 1)[1].split("\n## ", 1)[0]))
+    return set(NAMED.findall(text.partition(APART)[2].split("\n## ", 1)[0]))
 
 
 def group_by_name(
@@ -81,7 +79,7 @@ def group_by_name(
         key = normalize(record.get("given_name")), normalize(record.get("family_name"))
         if all(key):
             groups[key].append(path)
-    known = different_people()
+    known = kept_apart()
     return {
         key: paths
         for key, paths in sorted(groups.items())
