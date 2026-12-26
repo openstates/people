@@ -2,19 +2,41 @@ id: ocd-person/193ef670-8329-47fc-bb7f-536ee4d5d09e
 name: Steven M. Arndt
 given_name: Steven
 family_name: Arndt
-biography: |
-  State Representative Steven Arndt hails from Port Clinton, Ohio, which
+biography: 'State Representative Steven Arndt hails from Port Clinton, Ohio, which
+
   is located in Ottawa County. He represents the 89th House District, which encompasses
-  both Erie and Ottawa counties.
+
+  both Erie and Ottawa counties.'
 party:
 - name: Republican
 roles:
-- end_date: '2019-07-31'
+- start_date: 2019-01-01
+  end_date: 2019-07-31
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:oh/government
   district: '89'
+  end_reason: Resigned
+- start_date: 2017-01-01
+  end_date: 2019-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '89'
+- start_date: 2015-09-30
+  end_date: 2017-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '89'
+other_names:
+- name: Steven Arndt
 other_identifiers:
 - scheme: legacy_openstates
   identifier: OHL000360
+- scheme: openstates
+  identifier: ocd-person/965dc59e-80bf-41e4-9711-8999f45bdf0c
+- scheme: legacy_openstates
+  identifier: OHL000307
 sources:
 - url: http://www.ohiohouse.gov/members/member-directory
+- url: https://search-prod.lis.state.oh.us/api/v2/general_assembly_131/journals/journal_h_20153009/pdf/
+- url: https://search-prod.lis.state.oh.us/api/v2/general_assembly_133/legislation/hr181/00_IN/pdf
+- url: https://en.wikipedia.org/wiki/Steve_Arndt

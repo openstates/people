@@ -2,18 +2,62 @@ id: ocd-person/b7e9da77-eede-4662-bfc9-21651a275aa5
 name: William P. Coley, II
 given_name: William
 family_name: Coley
+middle_name: P
 email: sd04@ohiosenate.gov
 party:
 - name: Republican
 roles:
-- end_date: '2020-12-31'
+- start_date: 2017-01-01
+  end_date: 2021-01-01
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:oh/government
   district: '4'
+- start_date: 2013-01-01
+  end_date: 2017-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '4'
+- start_date: 2011-05-24
+  end_date: 2013-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '4'
+- start_date: 2011-01-01
+  end_date: 2011-05-24
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '55'
+- start_date: 2009-01-01
+  end_date: 2011-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '55'
+- start_date: 2007-01-01
+  end_date: 2009-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '55'
+- start_date: 2005-01-01
+  end_date: 2007-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '55'
 links:
 - url: http://www.ohiosenate.gov/senators/coley
+other_names:
+- name: Bill Coley
 other_identifiers:
 - scheme: legacy_openstates
   identifier: OHL000356
+- scheme: openstates
+  identifier: ocd-person/a988a4a6-21b1-4051-ad70-356db84869a1
+- scheme: legacy_openstates
+  identifier: OHL000088
+- scheme: legacy_openstates
+  identifier: OHL000135
 sources:
 - url: http://www.ohiosenate.gov/senators
+- url: http://www.ohiosenate.gov/members/senate-directory
+- url: https://search-prod.lis.state.oh.us/api/v2/general_assembly_129/journals/journal_h_20112405/pdf/
+- url: https://search-prod.lis.state.oh.us/api/v2/general_assembly_129/journals/journal_s_20112405/pdf/
+- url: https://en.wikipedia.org/wiki/Bill_Coley
