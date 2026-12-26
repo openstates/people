@@ -4,12 +4,25 @@ given_name: Aja
 family_name: Brown
 email: Mayor@comptoncity.org
 roles:
-- end_date: '2021-06-29'
+- start_date: 2017-07-07
+  end_date: 2021-06-30
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/place:compton/government
+- start_date: 2013-07-02
+  end_date: 2017-07-07
   type: mayor
   jurisdiction: ocd-jurisdiction/country:us/state:ca/place:compton/government
 offices:
 - classification: primary
   address: 205 S Willowbrook Ave;Compton, CA 90220
   voice: 310-605-5597
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/7451e00b-d236-492e-8049-224cc4b600f2
 sources:
 - url: http://www.comptoncity.org/officials/mayor/contact.asp
+- url: https://en.wikipedia.org/wiki/Aja_Brown
+- url: https://www.cbsnews.com/losangeles/news/compton-millennial-mayor-sworn-in
+extras:
+  previous email: ajabrown@comptoncity.org
+  previous primary voice: 310-605-5585
