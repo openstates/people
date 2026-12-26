@@ -117,8 +117,8 @@ vacancy entry was correct.
 
 1. Search for the successor's name across `data/{jurisdiction}/legislature/` before assuming they're new to the
    dataset.
-2. If found, edit that existing file: add `end_date` to the old role (their last day in the old seat — usually the
-   day before the new role's `start_date`, or the date reported for their departure) and add the new role, rather
+2. If found, edit that existing file: add `end_date` to the old role (the new role's `start_date`, or an earlier
+   date reported for their departure) and add the new role, rather
    than leaving the old role open-ended or creating a second file for the same person.
 3. Re-run the lint command — the vacancy for their new seat should now show as filled, and their old seat should
    correctly show a vacancy (or its own replacement) instead of a still-open role for someone who has moved on.
@@ -224,11 +224,12 @@ Instead, actively verify identity before deciding either way:
 1. WebSearch/WebFetch for a bio (Wikipedia, Ballotpedia, official chamber/office page) covering both roles. Compare
    `birth_date`, prior career history, and photo/description. If one file lacks a `birth_date`, look it up rather than
    treating its absence as unresolvable.
-2. If sources confirm it's one person, consolidate into a single file: keep the more complete/senior record (usually
-   the current legislator file), merge in the other file's roles/sources/links, and delete the redundant file. Record
-   the resolution in `duplicates.md` with the sources you used.
+2. If sources confirm it's one person, merge the files with the `merge-duplicates` skill
+   (`.claude/skills/merge-duplicates/SKILL.md`), not by hand: its script checks that no term or detail is lost and
+   records the merge in `duplicates.md`.
 3. Only conclude "two distinct people" when a source explicitly distinguishes them (e.g. two different birth dates, or
-   a bio that clearly describes separate individuals) — record that source in `duplicates.md` too.
+   a bio that clearly describes separate individuals). Record it with the same skill (`same_person: false` and the
+   source): it goes under `## Kept apart` in `duplicates.md`, and `check_duplicate_people.py` stops flagging it.
 4. Re-run the lint and `check_duplicate_people.py` commands to confirm the resolution. Run the duplicate check
    as `uv run python .github/scripts/check_duplicate_people.py --changed-files <files this branch changed>
    --base-ref <base>`: a pair whose two files both already carried these names at the base revision is
