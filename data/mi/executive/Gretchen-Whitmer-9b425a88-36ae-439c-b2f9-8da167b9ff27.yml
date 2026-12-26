@@ -7,14 +7,45 @@ image: https://www.michigan.gov/whitmer/-/media/Project/Websites/Whitmer/Images/
 party:
 - name: Democratic
 roles:
-- start_date: '2023-01-01'
-  end_date: '2027-01-01'
+- start_date: 2023-01-01
+  end_date: 2027-01-01
   type: governor
   jurisdiction: ocd-jurisdiction/country:us/state:mi/government
-- start_date: '2019-01-01'
-  end_date: '2023-01-01'
+- start_date: 2019-01-01
+  end_date: 2023-01-01
   type: governor
   jurisdiction: ocd-jurisdiction/country:us/state:mi/government
+- start_date: 2011-01-01
+  end_date: 2015-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:mi/government
+  district: '23'
+- start_date: 2007-01-01
+  end_date: 2011-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:mi/government
+  district: '23'
+- start_date: 2006-03-21
+  end_date: 2007-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:mi/government
+  district: '23'
+- start_date: 2005-01-01
+  end_date: 2006-03-21
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mi/government
+  district: '69'
+  end_reason: Resigned
+- start_date: 2003-01-01
+  end_date: 2005-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mi/government
+  district: '69'
+- start_date: 2001-01-01
+  end_date: 2003-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mi/government
+  district: '70'
 offices:
 - classification: capitol
   address: Governor Gretchen Whitmer; P.O. Box 30013; Lansing, Michigan
@@ -25,7 +56,17 @@ links:
   note: webform
 ids:
   twitter: GovWhitmer
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/28c5d139-0c87-49da-b868-0d0b160e463a
+- scheme: legacy_openstates
+  identifier: MIL000023
 sources:
 - url: https://www.nga.org/governor/gretchen-whitmer/
 - url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Article-XI-2
 - url: https://www.michigan.gov/whitmer/
+- url: http://www.senate.michigan.gov/senatorinfo.html
+- url: https://www.legislature.mi.gov/documents/2011-2012/michiganmanual/2011-MM-P0176-p0176.pdf
+- url: https://www.legislature.mi.gov/documents/2005-2006/journal/Senate/pdf/2006-SJ-03-21-028.pdf
+- url: https://www.legislature.mi.gov/documents/2005-2006/journal/House/pdf/2006-HJ-03-21-029.pdf
+- url: https://en.wikipedia.org/wiki/Gretchen_Whitmer

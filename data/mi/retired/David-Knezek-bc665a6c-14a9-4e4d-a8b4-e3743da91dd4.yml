@@ -2,15 +2,31 @@ id: ocd-person/bc665a6c-14a9-4e4d-a8b4-e3743da91dd4
 name: David Knezek
 given_name: David
 family_name: Knezek
+image: http://media.housedems.com/media_cache/77/2f/8a/5a/f3/99/bb/cc/17/79/60/c0/53/0c/b0/cb/59/9a/4c/76/knezek_headshot.jpg
 party:
 - name: Democratic
 roles:
-- end_date: '2018-12-31'
+- start_date: 2015-01-01
+  end_date: 2019-01-01
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:mi/government
   district: '5'
+- start_date: 2013-01-01
+  end_date: 2015-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mi/government
+  district: '11'
+links:
+- url: http://011.housedems.com/
 other_identifiers:
 - scheme: legacy_openstates
   identifier: MIL000261
+- scheme: openstates
+  identifier: ocd-person/457cee8a-fc19-4d73-9b58-41cb06cd1194
+- scheme: legacy_openstates
+  identifier: MIL000197
 sources:
 - url: http://www.senate.michigan.gov/knezek
+- url: http://www.house.mi.gov/mhrpublic/frmRepList.aspx
+- url: https://www.legislature.mi.gov/documents/2015-2016/michiganmanual/2015-MM-P0154-p0154.pdf
+- url: https://en.wikipedia.org/wiki/David_Knezek
