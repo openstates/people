@@ -2,22 +2,40 @@ id: ocd-person/81cad520-b015-42c8-b533-64a9e4596197
 name: Jeff Campbell
 given_name: Jeff
 family_name: Campbell
-birth_date: 1969-02-08
 gender: Male
 email: jeff.campbell@wvhouse.gov
+birth_date: 1969-02-08
 image: https://www.wvlegislature.gov/images/members/2025/house/campbell_jeff.jpg
 party:
-- name: Republican
+- start_date: '2023-09-15'
+  name: Republican
+- end_date: '2023-09-15'
+  name: Democratic
 roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wv/government
+  district: '46'
+- start_date: 2024-12-01
+  end_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wv/government
+  district: '46'
 - start_date: 2023-09-15
+  end_date: 2024-12-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:wv/government
   district: '46'
+- start_date: 2018-12-01
+  end_date: 2020-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wv/government
+  district: '42'
 - start_date: 2017-11-09
-  end_date: 2020-11-30
+  end_date: 2018-12-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:wv/government
-  district: '46'
+  district: '42'
 offices:
 - classification: capitol
   address: State Capitol Room 204E, Complex, Building 1 1900 Kanawha Blvd. East, Charleston,
@@ -30,6 +48,11 @@ other_names:
 - name: Campbell, J.
 - name: J. Campbell
 - name: J.S. Campbell
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/3d8e0acc-c57d-450e-aacf-3b4a656e213d
+- scheme: legacy_openstates
+  identifier: WVL000393
 sources:
 - url: https://ballotpedia.org/Jeff_Campbell_(West_Virginia)
 - url: https://en.wikipedia.org/wiki/Jeff_Campbell_(West_Virginia_politician)
@@ -37,3 +60,9 @@ sources:
 - url: https://www.linkedin.com/in/jeff-campbell-1b1a1955
 - url: https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Campbell
 - url: https://www.wvlegislature.gov/House/roster.cfm
+- url: http://www.legis.state.wv.us/House/lawmaker.cfm?member=Delegate+Campbell
+- url: https://home.wvlegislature.gov/jeff-campbell-takes-oath-of-office/
+- url: https://blog.wvlegislature.gov/swearing-in-ceremony/2018/12/19/delegate-jeff-campbell-sworn-into-office/
+- url: https://www.wvlegislature.gov/legisdocs/publications/info/membership_directory_2020.pdf
+- url: https://www.wvlegislature.gov/legisdocs/publications/info/DIRECTORY_2026.pdf
+- url: https://en.wikipedia.org/wiki/2026_West_Virginia_House_of_Delegates_election
