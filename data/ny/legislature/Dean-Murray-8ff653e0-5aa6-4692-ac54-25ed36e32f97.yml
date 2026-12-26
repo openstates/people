@@ -2,15 +2,40 @@ id: ocd-person/8ff653e0-5aa6-4692-ac54-25ed36e32f97
 name: Dean Murray
 given_name: Dean
 family_name: Murray
-birth_date: 1964-07-22
 gender: Male
 email: murray@nysenate.gov
+birth_date: 1964-07-22
 image: https://www.nysenate.gov/sites/default/files/styles/senator_hero/public/sd3-dmurray-headshot-680.jpg
 party:
 - name: Republican/Conservative
 roles:
-- start_date: 2023-01-01
+- start_date: 2025-01-01
   type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ny/government
+  district: '3'
+- start_date: 2023-01-01
+  end_date: 2025-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ny/government
+  district: '3'
+- start_date: 2017-01-01
+  end_date: 2019-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ny/government
+  district: '3'
+- start_date: 2015-01-01
+  end_date: 2017-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ny/government
+  district: '3'
+- start_date: 2011-01-01
+  end_date: 2013-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ny/government
+  district: '3'
+- start_date: 2010-02-22
+  end_date: 2011-01-01
+  type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ny/government
   district: '3'
 offices:
@@ -27,9 +52,23 @@ other_names:
 - name: L.D. Murray
 - name: Leonard Dean Murray
 - name: Murray, D.
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/869e7026-c395-43b4-a026-da6e834abdad
+- scheme: legacy_openstates
+  identifier: NYL000163
+- scheme: legacy_openstates
+  identifier: NYL000336
 sources:
 - url: https://ballotpedia.org/Dean_Murray
 - url: https://en.wikipedia.org/wiki/L._Dean_Murray
 - url: https://justfacts.votesmart.org/candidate/biography/119994/dean-murray
 - url: https://www.linkedin.com/in/dean-murray-a75b15a
 - url: https://www.nysenate.gov/senators/dean-murray
+- url: http://assembly.state.ny.us/mem/Dean-Murray
+- url: https://www.foxnews.com/politics/tea-party-organizer-wins-new-york-state-assembly-race
+- url: https://assembly.state.ny.us/mem/Michael-J-Fitzpatrick/story/36262
+- url: https://en.wikipedia.org/wiki/199th_New_York_State_Legislature
+- url: https://en.wikipedia.org/wiki/201st_New_York_State_Legislature
+- url: https://en.wikipedia.org/wiki/202nd_New_York_State_Legislature
+- url: https://en.wikipedia.org/wiki/206th_New_York_State_Legislature
