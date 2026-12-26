@@ -14,7 +14,7 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
   - `data/ak/retired/Kevin-Meyer-d3a387fa-c0b9-4022-a8b4-a26ebc9e7fa3.yml`
   - `data/ak/retired/Kevin-Meyer-ef900e86-8c72-426a-8a78-1d47e5122367.yml`
 - `mike` `dunleavy`
-  - `data/ak/executive/Mike-Dunleavy-80f0f5f8-976d-427b-b980-ce3a23a23e84.yml`
+  - `data/ak/retired/Mike-Dunleavy-80f0f5f8-976d-427b-b980-ce3a23a23e84.yml`
   - `data/ak/retired/Mike-Dunleavy-d4aca12d-41ed-411d-a25a-feb29b688c06.yml`
 
 ## al
@@ -1427,3 +1427,7 @@ Redistricting and chamber changes had left one record per seat; merged into the 
 - `me` `robert` `foley`: f505499c into 8292a538
 - `me` `anne-marie` `mastraccio`: d432631f into 56960ccd
 - `me` `susan` `bernard`: a88e5460 into 2c0651f3
+
+### HI executive update, December 2026
+
+- `hi` `derek` `kawakami`: consolidated the municipalities record (ff3fcb8b) into the retired House record (4cb3ef3c), moved to executive (not flagged: given names differed)
