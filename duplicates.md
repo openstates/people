@@ -1277,9 +1277,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `monica` `stonier`
   - `data/wa/legislature/Monica-Jurado-Stonier-fabb9834-0e6d-476b-ba0f-50d4ecf74a43.yml`
   - `data/wa/retired/Monica-Stonier-9e740364-9ccf-4f3c-b2df-0ea498dd9118.yml`
-- `steve` `hobbs`
-  - `data/wa/executive/Steve-Hobbs-4a203502-87b1-49f6-8cf2-8cbf4dedb954.yml`
-  - `data/wa/retired/Steve-Hobbs-14816361-a653-4221-9673-416581c9d97d.yml`
 
 ## wi
 
@@ -1427,3 +1424,4 @@ Redistricting and chamber changes had left one record per seat; merged into the 
 - `hi` `derek` `kawakami`: consolidated the municipalities record (ff3fcb8b) into the retired House record (4cb3ef3c), moved to executive (not flagged: given names differed)
 - `hi` `josh` `green`: consolidated the retired Senate record (342ddd0b) into executive (c7e5e0d4), deleted retired file
 - `va` `ralph` `northam`: consolidated the retired Senate record (8214605b) into the retired governor record (dd95825c)
+- `wa` `steve` `hobbs`: consolidated the retired Senate record (14816361) into executive (4a203502), deleted retired file
