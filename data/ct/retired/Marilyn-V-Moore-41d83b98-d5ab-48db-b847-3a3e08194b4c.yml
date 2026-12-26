@@ -2,18 +2,37 @@ id: ocd-person/41d83b98-d5ab-48db-b847-3a3e08194b4c
 name: Marilyn Moore
 given_name: Marilyn
 family_name: Moore
-birth_date: 1948-11-13
 gender: Female
 email: marilynvmoore@aol.com
+birth_date: 1948-11-13
 party:
 - name: Democratic
 roles:
-- start_date: 2015-01-07
-  end_date: 2025-01-07
+- start_date: 2023-01-04
+  end_date: 2025-01-08
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ct/government
   district: '22'
-offices: []
+- start_date: 2021-01-06
+  end_date: 2023-01-04
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ct/government
+  district: '22'
+- start_date: 2019-01-09
+  end_date: 2021-01-06
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ct/government
+  district: '22'
+- start_date: 2017-01-04
+  end_date: 2019-01-09
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ct/government
+  district: '22'
+- start_date: 2015-01-07
+  end_date: 2017-01-04
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ct/government
+  district: '22'
 links:
 - url: https://cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27S22%27&dist_name=Moore,%20Marilyn%20V.
 other_names:
@@ -24,6 +43,10 @@ other_names:
 other_identifiers:
 - scheme: legacy_openstates
   identifier: CTL000329
+- scheme: openstates
+  identifier: ocd-person/8d113751-6123-4181-a3a7-eb5c3c9e70e5
+- scheme: legacy_openstates
+  identifier: CTL000299
 sources:
 - url: ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv
 - url: https://www.senatedems.ct.gov/Moore.php
