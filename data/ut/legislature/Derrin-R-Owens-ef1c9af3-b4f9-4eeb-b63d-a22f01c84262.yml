@@ -8,18 +8,35 @@ image: https://le.utah.gov/images/legislator/OWENSD.jpg
 party:
 - name: Republican
 roles:
-- start_date: 2023-01-01
+- start_date: 2025-01-01
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ut/government
   district: '27'
-- end_date: 2020-12-31
-  type: lower
+- start_date: 2023-01-01
+  end_date: 2025-01-01
+  type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ut/government
-  district: '58'
-- end_date: 2022-12-31
+  district: '27'
+- start_date: 2021-01-01
+  end_date: 2023-01-01
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ut/government
   district: '24'
+- start_date: 2019-01-01
+  end_date: 2021-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '58'
+- start_date: 2017-01-01
+  end_date: 2019-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '58'
+- start_date: 2015-08-10
+  end_date: 2017-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '58'
 offices:
 - classification: capitol
   address: P.O. Box 145115 350 N. State St., Suite 320, Salt Lake City, UT 84114
@@ -64,6 +81,10 @@ other_names:
 other_identifiers:
 - scheme: legacy_openstates
   identifier: UTL000282
+- scheme: openstates
+  identifier: ocd-person/003f2796-d3b3-411b-b55c-0ee1c29210e4
+- scheme: legacy_openstates
+  identifier: UTL000274
 sources:
 - url: https://ballotpedia.org/Derrin_Owens
 - url: https://en.wikipedia.org/wiki/Derrin_Owens
@@ -73,6 +94,11 @@ sources:
 - url: https://senate.utah.gov/sen/OWENSD
 - url: https://senate.utah.gov/sen/OWENSD/
 - url: https://www.linkedin.com/in/derrin-owens-491599136
+- url: http://le.utah.gov/house2/detail.jsp?i=OWENSD
+- url: http://le.utah.gov/data/legislators.json
+- url: https://www.cedarcityutah.com/news/archive/2015/08/11/governor-appoints-derrin-owens-utah-house-representatives/
+- url: https://le.utah.gov/asp/roster/complist.asp?letter=O
+- url: https://en.wikipedia.org/wiki/2024_Utah_Senate_election
 extras:
   service start: '2015'
   profession: Executive Director, Economic Development
