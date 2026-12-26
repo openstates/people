@@ -4,12 +4,33 @@ given_name: Jeff
 family_name: Williams
 email: mayor@arlingtontx.gov
 roles:
-- end_date: '2021-05-31'
+- start_date: 2019-05-21
+  end_date: 2021-06-29
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/place:arlington/government
+- start_date: 2017-05-23
+  end_date: 2019-05-21
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/place:arlington/government
+- start_date: 2015-05-26
+  end_date: 2017-05-23
   type: mayor
   jurisdiction: ocd-jurisdiction/country:us/state:tx/place:arlington/government
 offices:
 - classification: primary
   address: P.O. Box 90231;Arlington, TX 76004
   voice: 817-459-6121
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/7c8ab5a6-9a3b-4238-897c-5436f7d4d1c8
 sources:
 - url: https://www.arlingtontx.gov/city_hall/government/mayor/mayor_jeff_williams
+- url: https://arlingtontx.gov/city_hall/government/mayor/write_the_mayor
+- url: https://en.wikipedia.org/wiki/Jeff_Williams_(politician)
+- url: https://www.arlingtontx.gov/news/my_arlington_t_x/news_archive/2015_archived_news/may_2015/arlingtons_new_mayor_and_council_members
+- url: https://arlingtontx.gov/news/my_arlington_t_x/news_archive/2017_archived_news/june_2017/thalman_sworn_in_as_new_district_3
+- url: https://www.arlingtontx.gov/news/my_arlington_t_x/news_stories/city_council_members_sworn_in/
+- url: https://arlingtontx.gov/news/my_arlington_t_x/news_stories/swearing_in_ceremony_062921
+extras:
+  previous email: jeff.williams@arlingtontx.gov
+  previous primary address: P.O. Box 90231;Arlington, TX 76004-3231
