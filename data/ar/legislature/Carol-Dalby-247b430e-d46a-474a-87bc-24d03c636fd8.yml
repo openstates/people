@@ -8,18 +8,33 @@ image: https://www.arkleg.state.ar.us/Content/photos/2023/House/525_sm.jpg
 party:
 - name: Republican
 roles:
+- start_date: 2025-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '100'
 - start_date: 2023-01-09
+  end_date: 2025-01-13
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
   district: '100'
+- start_date: 2021-01-11
+  end_date: 2023-01-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '1'
+- start_date: 2019-01-14
+  end_date: 2021-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '1'
 - start_date: 2017-01-09
-  end_date: 2023-01-08
+  end_date: 2019-01-14
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
-  district: '100'
+  district: '1'
 offices:
 - classification: capitol
-  address: State Capitol Arkansas  500 Woodlane St., Suite 350, Little Rock, AR 72201
+  address: State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201
   voice: 501-682-6211
 - classification: district
   address: 10 Brookside Drive, Texarkana, AR 71854
@@ -28,9 +43,25 @@ links:
 - url: https://arkleg.state.ar.us/Legislators/Detail?member=Dalby
 - url: https://www.arkansashouse.org/district/100
 - url: https://www.arkleg.state.ar.us/Legislators/Detail?member=Dalby
+- url: http://www.arkleg.state.ar.us/Legislators/Detail?member=Dalby&ddBienniumSession=2019%2F2020F
+- url: https://www.arkleg.state.ar.us/Legislators/Detail?member=Dalby&ddBienniumSession=2021%2F2021R
 other_names:
 - name: C. Dalby
 - name: Dalby, C.
+- name: Dalby
+ids:
+  twitter: CarolDalby
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/495926c5-ea19-4140-9c7b-2a67cc5cdc50
+- scheme: legacy_openstates
+  identifier: ARL000363
+- scheme: followthemoney
+  identifier: '9871894'
+- scheme: votesmart
+  identifier: '166137'
+- scheme: ballotpedia
+  identifier: Carol_Dalby
 sources:
 - url: https://arkleg.state.ar.us/Legislators/Detail?member=Dalby
 - url: https://ballotpedia.org/Carol_Dalby
@@ -40,6 +71,15 @@ sources:
 - url: https://www.arkleg.state.ar.us/Legislators/Detail?member=Dalby
 - url: https://www.arkleg.state.ar.us/Legislators/Detail?member=Dalby&ddBienniumSession=2023%2F2023R
 - url: https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults
+- url: http://www.arkleg.state.ar.us/Legislators/Detail?member=Dalby&ddBienniumSession=2019%2F2020F
+- url: https://www.arkleg.state.ar.us/Legislators/Detail?member=Dalby&ddBienniumSession=2021%2F2021R
+- url: https://www.arkleg.state.ar.us/Legislators/Detail?member=Dalby&ddBienniumSession=2021%2F2021S1
+- url: https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2021%2F2021S1#SearchResults
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2017%2F2017R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2019%2F2019R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2021%2F2021R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2023%2F2023R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2025%2F2025R
 extras:
   seniority: '41'
   occupation: Attorney
