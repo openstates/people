@@ -10,8 +10,12 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:mn/government
   district: 46A
-- start_date: '2019-01-07'
+- start_date: '2023-01-02'
   end_date: '2027-01-04'
+  type: lt_governor
+  jurisdiction: ocd-jurisdiction/country:us/state:mn/government
+- start_date: '2019-01-07'
+  end_date: '2023-01-02'
   type: lt_governor
   jurisdiction: ocd-jurisdiction/country:us/state:mn/government
 links:
@@ -21,6 +25,7 @@ other_identifiers:
 - scheme: legacy_openstates
   identifier: MNL000706
 sources:
+- url: https://www.revisor.mn.gov/constitution/
 - url: http://www.house.leg.state.mn.us/members/hmem.asp
 - url: https://mn.gov/governor/about-gov/peggyflanagan/
 - url: https://ballotpedia.org/Peggy_Flanagan

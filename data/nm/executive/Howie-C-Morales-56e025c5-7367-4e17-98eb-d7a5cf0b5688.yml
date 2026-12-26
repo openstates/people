@@ -10,8 +10,12 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:nm/government
   district: '28'
-- start_date: '2019-01-01'
+- start_date: '2023-01-01'
   end_date: '2027-01-01'
+  type: lt_governor
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+- start_date: '2019-01-01'
+  end_date: '2023-01-01'
   type: lt_governor
   jurisdiction: ocd-jurisdiction/country:us/state:nm/government
 links:
@@ -25,6 +29,7 @@ other_identifiers:
 - scheme: legacy_openstates
   identifier: NML000385
 sources:
+- url: https://codes.findlaw.com/nm/new-mexico-constitution/nm-const-art-v-sect-1/
 - url: http://www.nmlegis.gov/Members/Legislator?SponCode=SMORA
 - url: https://www.lgo.nm.gov/about-the-lt-governor/
 - url: https://www.lgo.nm.gov/contact-form-lt-gov/
