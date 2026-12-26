@@ -2,19 +2,29 @@ id: ocd-person/5afbb4dc-a121-414a-b600-53af0936beb8
 name: Kandie Smith
 given_name: Kandie
 family_name: Smith
-birth_date: 1969-10-20
 gender: Female
 email: kandie.smith@ncleg.gov
+birth_date: 1969-10-20
 image: https://www.ncleg.gov/Members/MemberImage/S/447/Low
 party:
 - name: Democratic
 roles:
-- start_date: 2023-01-01
+- start_date: 2025-01-01
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:nc/government
   district: '5'
-- start_date: 2019-01-01
+- start_date: 2023-01-01
+  end_date: 2025-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '5'
+- start_date: 2021-01-01
   end_date: 2023-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '8'
+- start_date: 2019-01-01
+  end_date: 2021-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nc/government
   district: '8'
@@ -33,6 +43,9 @@ other_names:
 - name: K.D. Smith
 - name: Kandie D. Smith
 - name: Smith, K.
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/84982a59-9454-4528-b0b1-cd5a01c09bf5
 sources:
 - url: https://ballotpedia.org/Kandie_Smith
 - url: https://en.wikipedia.org/wiki/Kandie_Smith
@@ -40,6 +53,8 @@ sources:
 - url: https://www.linkedin.com/in/kandie-smith-aaa3893b
 - url: https://www.ncleg.gov/Members/Biography/S/447
 - url: https://www.ncleg.gov/Members/MemberTable/S
+- url: https://www.ncleg.gov/Members/Biography/H/756
+- url: https://www.ncleg.gov/Members/MemberTable/H
 extras:
   terms in senate: 1 (2 in House)
   represented counties: Edgecombe, Pitt

@@ -2,12 +2,16 @@ id: ocd-person/6045737f-cc7a-4cf5-b7e6-12419deed77b
 name: Tricia Cotham
 given_name: Tricia
 family_name: Cotham
-birth_date: 1978-11-26
+middle_name: Ann
 gender: Female
 email: tricia.cotham@ncleg.gov
+birth_date: 1978-11-26
 image: https://www.ncleg.gov/Members/MemberImage/H/817/Low
 party:
-- name: Republican
+- start_date: '2023-04-05'
+  name: Republican
+- end_date: '2023-04-05'
+  name: Democratic
 roles:
 - start_date: 2025-01-01
   end_date: 2026-12-31
@@ -19,8 +23,28 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nc/government
   district: '112'
-- start_date: 2007-01-01
-  end_date: 2016-12-31
+- start_date: 2015-01-01
+  end_date: 2017-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '100'
+- start_date: 2013-01-01
+  end_date: 2015-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '100'
+- start_date: 2011-01-01
+  end_date: 2013-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '100'
+- start_date: 2009-01-01
+  end_date: 2011-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '100'
+- start_date: 2007-03-22
+  end_date: 2009-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nc/government
   district: '100'
@@ -39,12 +63,20 @@ other_names:
 - name: P.A. Cotham
 - name: T. Cotham
 - name: Tricia Ann Cotham
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/ed627d49-21cf-49e8-871e-ae7052764eb9
+- scheme: legacy_openstates
+  identifier: NCL000080
 sources:
 - url: https://ballotpedia.org/Tricia_Cotham
 - url: https://en.wikipedia.org/wiki/Tricia_Cotham
 - url: https://www.linkedin.com/in/tricia-cotham-20b96a19
 - url: https://www.ncleg.gov/Members/Biography/H/817
 - url: https://www.ncleg.gov/Members/MemberTable/H
+- url: http://www.ncga.state.nc.us/gascripts/members/viewMember.pl?sChamber=House&nUserID=576
+- url: https://digital.ncdcr.gov/Documents/Detail/easley-michael.-press-release-2007-03-22-gov.-easley-appoints-cotham-to-fill-house-seat/4719476
+- url: https://www.yahoo.com/news/switching-parties-rep-tricia-cotham-132826754.html
 extras:
   mailing address: 300 N. Salisbury Street, Rm. 528; Raleigh, NC 27603-5925
   terms in senate: 5.5 (0 in Senate)
