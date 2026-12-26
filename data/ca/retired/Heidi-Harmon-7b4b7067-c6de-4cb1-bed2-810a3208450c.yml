@@ -4,12 +4,31 @@ given_name: Heidi
 family_name: Harmon
 email: hharmon@slocity.org
 roles:
-- end_date: '2021-12-31'
+- start_date: 2020-12-31
+  end_date: 2021-09-26
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/place:san_luis_obispo/government
+  end_reason: Resigned
+- start_date: 2018-12-03
+  end_date: 2020-12-31
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/place:san_luis_obispo/government
+- start_date: 2016-12-09
+  end_date: 2018-12-03
   type: mayor
   jurisdiction: ocd-jurisdiction/country:us/state:ca/place:san_luis_obispo/government
 offices:
 - classification: primary
   address: 990 Palm Street;San Luis Obispo, CA 93401
   voice: 805-540-4137
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/3d7703c6-e657-4d05-b7e3-5e1e25b03821
 sources:
 - url: https://www.slocity.org/government/mayor-and-city-council
+- url: https://mustangnews.net/heidi-harmon-inaugurated-slo-mayor-new-city-council-members-sworn/
+- url: https://mustangnews.net/?p=184415
+- url: https://mustangnews.net/?p=218443
+- url: https://ksby.com/news/local-news/san-luis-obispo-mayor-heidi-harmon-attends-final-city-council-meeting
+extras:
+  previous primary voice: 805-781-7123
