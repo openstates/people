@@ -2,18 +2,41 @@ id: ocd-person/34b05847-9606-47cc-8939-bcdebd1e7791
 name: David Ainsworth
 given_name: David
 family_name: Ainsworth
+middle_name: M
 party:
 - name: Republican
 roles:
-- end_date: '2019-01-08'
+- start_date: 2017-01-04
+  end_date: 2019-01-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:vt/government
+  district: Windsor-Orange-1
+- start_date: 2009-01-07
+  end_date: 2011-01-05
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:vt/government
+  district: Windsor-Orange-1
+- start_date: 2007-01-03
+  end_date: 2009-01-07
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:vt/government
   district: Windsor-Orange-1
 links:
 - url: http://legislature.vermont.gov/people/single/2018.1/27203
+other_names:
+- name: David M Ainsworth
 other_identifiers:
 - scheme: legacy_openstates
   identifier: VTL000832
+- scheme: openstates
+  identifier: ocd-person/0062fcbd-f9a1-4f3d-b227-6a4269b99a01
+- scheme: legacy_openstates
+  identifier: VTL000033
 sources:
 - url: http://legislature.vermont.gov/people/loadAll/2018.1
 - url: http://legislature.vermont.gov/people/single/2018.1/27203
+- url: http://www.leg.state.vt.us/legdir/memberdata.cfm/memberdata.doc?FileType=W
+- url: https://legislature.vermont.gov/people/single/2018/27203
+- url: https://legislature.vermont.gov/people/loadAll/2010
+- url: https://en.wikipedia.org/wiki/David_M._Ainsworth
+- url: https://en.wikipedia.org/wiki/Members_of_the_Vermont_House_of_Representatives,_2007%E2%80%9308_session
