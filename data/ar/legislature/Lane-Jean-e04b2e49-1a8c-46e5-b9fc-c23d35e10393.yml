@@ -2,30 +2,55 @@ id: ocd-person/e04b2e49-1a8c-46e5-b9fc-c23d35e10393
 name: Lane Jean
 given_name: Lane
 family_name: Jean
-birth_date: 1958-11-10
 gender: Male
 email: l_jean@sbcglobal.net
+birth_date: 1958-11-10
 image: https://www.arkleg.state.ar.us/Content/photos/2023/House/364_sm.jpg
 party:
 - name: Republican
 roles:
+- start_date: 2025-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '99'
 - start_date: 2023-01-09
+  end_date: 2025-01-13
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
   district: '99'
-- start_date: 2011-01-10
-  end_date: 2013-01-13
+- start_date: 2021-01-11
+  end_date: 2023-01-09
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
-  district: '99'
+  district: '2'
+- start_date: 2019-01-14
+  end_date: 2021-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '2'
+- start_date: 2017-01-09
+  end_date: 2019-01-14
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '2'
+- start_date: 2015-01-12
+  end_date: 2017-01-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '2'
 - start_date: 2013-01-14
-  end_date: 2023-01-08
+  end_date: 2015-01-12
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
-  district: '99'
+  district: '2'
+- start_date: 2011-01-10
+  end_date: 2013-01-14
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '4'
 offices:
 - classification: capitol
-  address: State Capitol Arkansas  500 Woodlane St., Suite 350, Little Rock, AR 72201
+  address: State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201
   voice: 501-682-6211
 - classification: district
   address: 1105 Lawton Circle, Magnolia, AR 71753
@@ -34,10 +59,26 @@ links:
 - url: https://arkleg.state.ar.us/Legislators/Detail?member=Jean
 - url: https://www.arkansashouse.org/district/99
 - url: https://www.arkleg.state.ar.us/Legislators/Detail?member=Jean
+- url: http://www.arkleg.state.ar.us/Legislators/Detail?member=Jean&ddBienniumSession=2019%2F2020F
+- url: https://www.arkleg.state.ar.us/Legislators/Detail?member=Jean&ddBienniumSession=2021%2F2021R
 other_names:
 - name: Jean, L.
 - name: L. Jean
 - name: S.L. Jean
+- name: Jean
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/b68672f5-0505-420c-bd07-3ab440c3c9c8
+- scheme: legacy_openstates
+  identifier: ARL000059
+- scheme: legacy_openstates
+  identifier: ARL000200
+- scheme: followthemoney
+  identifier: '6682599'
+- scheme: votesmart
+  identifier: '119096'
+- scheme: ballotpedia
+  identifier: Lane_Jean
 sources:
 - url: https://arkleg.state.ar.us/Legislators/Detail?member=Jean
 - url: https://ballotpedia.org/Lane_Jean
@@ -47,6 +88,18 @@ sources:
 - url: https://www.arkleg.state.ar.us/Legislators/Detail?member=Jean
 - url: https://www.arkleg.state.ar.us/Legislators/Detail?member=Jean&ddBienniumSession=2023%2F2023R
 - url: https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults
+- url: http://www.arkleg.state.ar.us/Legislators/Detail?member=Jean&ddBienniumSession=2019%2F2020F
+- url: https://www.arkleg.state.ar.us/Legislators/Detail?member=Jean&ddBienniumSession=2021%2F2021R
+- url: https://www.arkleg.state.ar.us/Legislators/Detail?member=Jean&ddBienniumSession=2021%2F2021S1
+- url: https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2021%2F2021S1#SearchResults
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2011%2F2011R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2013%2F2013R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2015%2F2015R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2017%2F2017R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2019%2F2019R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2021%2F2021R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2023%2F2023R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2025%2F2025R
 extras:
   seniority: '2'
   occupation: Timber, Real Estate, Cattle
