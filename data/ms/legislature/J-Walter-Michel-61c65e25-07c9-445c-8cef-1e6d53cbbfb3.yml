@@ -2,22 +2,47 @@ id: ocd-person/61c65e25-07c9-445c-8cef-1e6d53cbbfb3
 name: Walter Michel
 given_name: Walter
 family_name: Michel
-birth_date: 1960-12-30
 gender: Male
 email: wmichel@senate.ms.gov
+birth_date: 1960-12-30
 image: http://billstatus.ls.state.ms.us/members/senate/michel.jpg
 party:
 - name: Republican
 roles:
-- start_date: 2016-03-21
+- start_date: 2024-01-02
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ms/government
   district: '25'
-- start_date: 2000-01-04
+- start_date: 2020-01-07
+  end_date: 2024-01-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ms/government
+  district: '25'
+- start_date: 2016-03-21
+  end_date: 2020-01-07
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ms/government
+  district: '25'
+- start_date: 2008-01-08
   end_date: 2012-01-03
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ms/government
   district: '25'
+- start_date: 2004-01-06
+  end_date: 2008-01-08
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ms/government
+  district: '25'
+- start_date: 2000-01-04
+  end_date: 2004-01-06
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ms/government
+  district: '25'
+- start_date: 1992-01-07
+  end_date: 1993-01-05
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ms/government
+  district: '66'
 offices:
 - classification: capitol
   address: State Capitol Room 212-C, 400 High St., Jackson, MS 39201
@@ -35,11 +60,17 @@ other_names:
 other_identifiers:
 - scheme: legacy_openstates
   identifier: MSL000288
+- scheme: openstates
+  identifier: ocd-person/f4aa52fd-c29d-4db0-90f6-3d2610fe19a3
+- scheme: legacy_openstates
+  identifier: MSL000050
 sources:
 - url: https://ballotpedia.org/Walter_Michel
 - url: https://billstatus.ls.state.ms.us/members/senate/michel.xml
 - url: https://billstatus.ls.state.ms.us/members/ss_membs.xml
 - url: https://en.wikipedia.org/wiki/J._Walter_Michel
+- url: http://billstatus.ls.state.ms.us/members/senate/michel.xml
+- url: https://www.yahoo.com/news/articles/harrison-feds-forcing-ms-legislature-100000337.html
 extras:
   occupation: Commercial Real Estate
   education:
