@@ -4,12 +4,28 @@ given_name: Lynne
 family_name: Robinson
 email: lrobinson@bellevuewa.gov
 roles:
-- end_date: '2021-12-31'
+- start_date: 2024-01-02
+  end_date: 2025-12-31
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/place:bellevue/government
+- start_date: 2022-01-03
+  end_date: 2024-01-02
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/place:bellevue/government
+- start_date: 2020-01-06
+  end_date: 2022-01-03
   type: mayor
   jurisdiction: ocd-jurisdiction/country:us/state:wa/place:bellevue/government
 offices:
 - classification: primary
   address: P.O. Box 90012;Bellevue, WA 98009
   voice: 425-452-7810
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/ffefec62-d4ed-4263-a0cc-c0c221c9bcc0
 sources:
 - url: https://bellevuewa.gov/city-government/city-council/councilmembers/lynne-robinson
+- url: https://www.theurbanist.org/divided-between-progressives-and-conservatives-bellevue-mayoral-vote-may-decide-citys-direction/
+- url: https://bellevuewa.gov/city-news/council-roundup-1-2-24
+extras:
+  previous primary address: PO Box 90012;Bellevue, WA 98009
