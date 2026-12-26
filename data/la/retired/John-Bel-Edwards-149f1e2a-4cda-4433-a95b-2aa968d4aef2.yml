@@ -7,10 +7,25 @@ image: https://gov.louisiana.gov/assets/images/JBE_Official_FullFrame_HR.JPG
 party:
 - name: Democratic
 roles:
-- start_date: '2016-01-11'
-  end_date: '2024-01-08'
+- start_date: 2020-01-13
+  end_date: 2024-01-08
   type: governor
   jurisdiction: ocd-jurisdiction/country:us/state:la/government
+- start_date: 2016-01-11
+  end_date: 2020-01-13
+  type: governor
+  jurisdiction: ocd-jurisdiction/country:us/state:la/government
+- start_date: 2012-01-09
+  end_date: 2015-12-10
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:la/government
+  district: '72'
+  end_reason: Resigned
+- start_date: 2008-01-14
+  end_date: 2012-01-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:la/government
+  district: '72'
 offices:
 - classification: capitol
   address: Office of the Governor; PO Box 94004; Baton Rouge, LA 70804
@@ -19,7 +34,25 @@ links:
 - url: https://gov.louisiana.gov/
 - url: https://gov.louisiana.gov/index.cfm/form/home/4
   note: webform
+- url: http://house.louisiana.gov/H_Reps/members.asp?ID=72
 ids:
   twitter: LouisianaGov
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/52134ed5-805e-4ab0-8d97-547580f054a8
+- scheme: legacy_openstates
+  identifier: LAL000201
+- scheme: legacy_openstates
+  identifier: LAL000350
+- scheme: legacy_openstates
+  identifier: LAL000551
+- scheme: legacy_openstates
+  identifier: LAL000667
 sources:
 - url: https://gov.louisiana.gov/
+- url: http://house.louisiana.gov/H_Reps/members.asp?ID=72
+- url: https://www.legis.la.gov/legisdocs/members/h1812-2028.pdf
+- url: https://www.wbrz.com/news/edwards-resigns-house-seat-during-governor-s-transition
+- url: https://en.wikipedia.org/wiki/John_Bel_Edwards
+extras:
+  previous image: http://house.louisiana.gov/H_Reps/RepPics09/rep72.jpg
