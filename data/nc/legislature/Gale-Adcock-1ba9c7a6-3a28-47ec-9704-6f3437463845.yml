@@ -2,19 +2,39 @@ id: ocd-person/1ba9c7a6-3a28-47ec-9704-6f3437463845
 name: Gale Adcock
 given_name: Gale
 family_name: Adcock
-birth_date: 1954-01-25
 gender: Female
 email: gale.adcock@ncleg.gov
+birth_date: 1954-01-25
 image: https://www.ncleg.gov/Members/MemberImage/S/436/Low
 party:
 - name: Democratic
 roles:
-- start_date: 2023-01-01
+- start_date: 2025-01-01
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:nc/government
   district: '16'
-- start_date: 2015-01-01
+- start_date: 2023-01-01
+  end_date: 2025-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '16'
+- start_date: 2021-01-01
   end_date: 2023-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '41'
+- start_date: 2019-01-01
+  end_date: 2021-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '41'
+- start_date: 2017-01-01
+  end_date: 2019-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '41'
+- start_date: 2015-01-01
+  end_date: 2017-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nc/government
   district: '41'
@@ -31,6 +51,12 @@ links:
 other_names:
 - name: Adcock, G.
 - name: G. Adcock
+- name: Gale Adcock, FNP
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/bf4bb2bf-abd4-4b0c-b3a1-721a98f82fbd
+- scheme: legacy_openstates
+  identifier: NCL000341
 sources:
 - url: https://ballotpedia.org/Gale_Adcock
 - url: https://en.wikipedia.org/wiki/Gale_Adcock
@@ -38,6 +64,8 @@ sources:
 - url: https://www.linkedin.com/in/gale-adcock-8a306a7
 - url: https://www.ncleg.gov/Members/Biography/S/436
 - url: https://www.ncleg.gov/Members/MemberTable/S
+- url: https://www.ncleg.gov/Members/Biography/H/688
+- url: https://www.ncleg.gov/Members/MemberTable/H
 extras:
   terms in senate: 1 (4 in House)
   represented counties: Wake
