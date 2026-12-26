@@ -30,7 +30,7 @@ def _run(args: list[str]) -> subprocess.CompletedProcess[str]:
     # Fixed argv, no shell: every argument is a git ref or repo path supplied by
     # the caller (CI passes the event's base SHA), not free text.
     return subprocess.run(  # noqa: S603
-        [_git(), *args],
+        [_git(), "-c", "core.quotepath=off", *args],
         capture_output=True,
         text=True,
         check=False,

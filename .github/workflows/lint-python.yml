@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "**/*.py"
+      - ".claude/skills/**/*.yml"
       - "uv.lock"
       - "pyproject.toml"
       - ".github/workflows/lint-python.yml"
@@ -14,6 +15,7 @@ on:
       - main
     paths:
       - "**/*.py"
+      - ".claude/skills/**/*.yml"
       - "uv.lock"
       - "pyproject.toml"
       - ".github/workflows/lint-python.yml"
@@ -48,3 +50,9 @@ jobs:
 
     - name: ty check
       run: uv run ty check .
+
+    - name: test skill scripts
+      run: |
+        for test in .claude/skills/*/test_*.py; do
+          uv run python "$test"
+        done
