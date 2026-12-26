@@ -7,10 +7,30 @@ email: maroney@senatedems.ct.gov
 party:
 - name: Democratic
 roles:
-- start_date: 2019-01-09
+- start_date: 2025-01-08
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ct/government
   district: '14'
+- start_date: 2023-01-04
+  end_date: 2025-01-08
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ct/government
+  district: '14'
+- start_date: 2021-01-06
+  end_date: 2023-01-04
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ct/government
+  district: '14'
+- start_date: 2019-01-09
+  end_date: 2021-01-06
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ct/government
+  district: '14'
+- start_date: 2013-01-09
+  end_date: 2015-01-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ct/government
+  district: '119'
 offices:
 - classification: capitol
   address: Room 3500, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106
@@ -24,6 +44,11 @@ other_names:
 - name: J.J. Maroney
 - name: James J. Maroney
 - name: Maroney, J.
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/71aa6702-6b26-45d5-8101-e30a6b36b6b2
+- scheme: legacy_openstates
+  identifier: CTL000216
 sources:
 - url: ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv
 - url: https://ballotpedia.org/James_Maroney

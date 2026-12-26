@@ -4,12 +4,25 @@ given_name: Tim
 family_name: McGallian
 email: citycouncil@cityofconcord.org
 roles:
-- end_date: '2022-11-01'
+- start_date: 2020-12-08
+  end_date: 2021-12-07
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/place:concord/government
+- start_date: 2019-12-03
+  end_date: 2020-12-08
   type: mayor
   jurisdiction: ocd-jurisdiction/country:us/state:ca/place:concord/government
 offices:
 - classification: primary
   address: 1950 Parkside Drive;Concord, CA 94519
   voice: 925-671-3158
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/8838356e-a58a-4830-9423-85a994d98cb8
 sources:
 - url: https://www.cityofconcord.org/239/Mayor-Tim-McGallian
+- url: https://patch.com/california/concord-ca/new-mayor-vice-mayor-selected-concord
+- url: https://localnewsmatters.org/?p=44327
+- url: https://localnewsmatters.org/2021/12/10/hail-to-the-chiefs-new-mayors-take-reins-in-concord-walnut-creek-and-danville/
+extras:
+  previous email: tim.mcgallian@cityofconcord.org

@@ -7,16 +7,65 @@ image: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2022/directo
 party:
 - name: Republican
 roles:
-- end_date: '2022-12-01'
+- start_date: 2020-12-01
+  end_date: 2022-12-01
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:id/government
   district: '25'
+- start_date: 2018-12-01
+  end_date: 2020-12-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:id/government
+  district: '25'
+- start_date: 2016-12-01
+  end_date: 2018-12-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:id/government
+  district: '25'
+- start_date: 2014-12-01
+  end_date: 2016-12-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:id/government
+  district: '25'
+- start_date: 2012-12-01
+  end_date: 2014-12-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:id/government
+  district: '25'
+- start_date: 2010-12-01
+  end_date: 2012-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:id/government
+  district: '23'
+- start_date: 2008-12-01
+  end_date: 2010-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:id/government
+  district: '23'
+- start_date: 2006-12-01
+  end_date: 2008-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:id/government
+  district: '23'
 links:
 - url: https://legislature.idaho.gov/legislators/membership/?yr=2021&district=25
 - url: https://legislature.idaho.gov/legislators/membership/?yr=2022&district=25
   note: homepage
+other_names:
+- name: Jim Patrick
 other_identifiers:
 - scheme: legacy_openstates
   identifier: IDL000297
+- scheme: openstates
+  identifier: ocd-person/eee10503-d086-48f4-9b9a-6c5b3694840c
+- scheme: legacy_openstates
+  identifier: IDL000083
+- scheme: legacy_openstates
+  identifier: IDL000132
 sources:
 - url: https://legislature.idaho.gov/senate/membership/
+- url: http://legislature.idaho.gov/senate/membership.cfm
+- url: https://archive.sos.idaho.gov/blue_book/bluebook-21-22.pdf
+- url: https://archive.sos.idaho.gov/blue_book/bluebook-07-08.pdf
+- url: https://archive.sos.idaho.gov/blue_book/bluebook-09-10.pdf
+- url: https://archive.sos.idaho.gov/blue_book/bluebook-11-12.pdf

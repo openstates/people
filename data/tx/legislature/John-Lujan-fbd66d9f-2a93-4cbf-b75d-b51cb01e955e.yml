@@ -2,19 +2,29 @@ id: ocd-person/fbd66d9f-2a93-4cbf-b75d-b51cb01e955e
 name: John Lujan
 given_name: John
 family_name: Lujan
-birth_date: 1962-06-07
 gender: Male
 email: john.lujan@house.texas.gov
+birth_date: 1962-06-07
 image: https://house.texas.gov/images/members/3145.jpg?v=1
 party:
 - name: Republican
 roles:
+- start_date: 2025-01-14
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '118'
+- start_date: 2023-01-10
+  end_date: 2025-01-14
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '118'
 - start_date: 2021-11-16
+  end_date: 2023-01-10
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:tx/government
   district: '118'
 - start_date: 2016-02-09
-  end_date: 2017-01-09
+  end_date: 2017-01-10
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:tx/government
   district: '118'
@@ -28,10 +38,16 @@ offices:
 links:
 - url: https://house.texas.gov/members/3145
 - url: https://house.texas.gov/members/member-page/?district=118
+- url: http://www.house.state.tx.us/members/member-page/?district=118
 other_names:
 - name: J. Lujan
 - name: Lujan, J.
 - name: Lujan, John
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/ed08c61f-905c-4887-b99b-368d7c398e75
+- scheme: legacy_openstates
+  identifier: TXL000544
 sources:
 - url: https://ballotpedia.org/John_Lujan
 - url: https://en.wikipedia.org/wiki/John_Lujan
@@ -41,3 +57,5 @@ sources:
 - url: https://justfacts.votesmart.org/candidate/biography/59377/john-lujan-iv
 - url: https://www.linkedin.com/in/john-lujan-it-executive-93258b1
 - url: https://ylconsulting.com/about/executive-profiles/john-lujan
+- url: http://www.house.state.tx.us/members/member-page/?district=118
+- url: https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5794

@@ -2,16 +2,126 @@ id: ocd-person/92d60f74-2fed-11ef-9454-0242ac120002
 name: John Whitmire
 given_name: John
 family_name: Whitmire
+gender: Male
 email: mayor.jw@houstontx.gov
+party:
+- name: Democratic
 roles:
-- end_date: '2028-01-01'
+- start_date: 2024-01-01
+  end_date: 2028-01-01
   type: mayor
   jurisdiction: ocd-jurisdiction/country:us/state:tx/place:houston/government
+- start_date: 2023-01-10
+  end_date: 2023-12-31
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '15'
+  end_reason: Resigned
+- start_date: 2019-01-08
+  end_date: 2023-01-10
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '15'
+- start_date: 2015-01-13
+  end_date: 2019-01-08
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '15'
+- start_date: 2013-01-08
+  end_date: 2015-01-13
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '15'
+- start_date: 2011-01-11
+  end_date: 2013-01-08
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '15'
+- start_date: 2007-01-09
+  end_date: 2011-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '15'
+- start_date: 2003-01-14
+  end_date: 2007-01-09
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '15'
+- start_date: 2001-01-09
+  end_date: 2003-01-14
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '15'
+- start_date: 1997-01-14
+  end_date: 2001-01-09
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '15'
+- start_date: 1995-01-10
+  end_date: 1997-01-14
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '15'
+- start_date: 1993-01-12
+  end_date: 1995-01-10
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '15'
+- start_date: 1991-01-08
+  end_date: 1993-01-12
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '15'
+- start_date: 1987-01-13
+  end_date: 1991-01-08
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '15'
+- start_date: 1983-01-11
+  end_date: 1987-01-13
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '15'
+- start_date: 1981-01-13
+  end_date: 1983-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '82'
+- start_date: 1979-01-09
+  end_date: 1981-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '82'
+- start_date: 1977-01-11
+  end_date: 1979-01-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '82'
+- start_date: 1975-01-14
+  end_date: 1977-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '82'
+- start_date: 1973-01-09
+  end_date: 1975-01-14
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '82'
 offices:
 - classification: primary
   address: P.O. Box 1562;Houston, TX 77251
   voice: 713-837-0311
 links:
 - url: https://houstontx.gov/contactus/index.html
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/54ac2dae-47ea-4f0b-8ce9-594c1c58b423
+- scheme: legacy_openstates
+  identifier: TXL000211
+- scheme: legacy_openstates
+  identifier: TXL000029
 sources:
 - url: https://houstontx.gov/contactus/index.html
+- url: https://senate.texas.gov/member.php?d=15
+- url: https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=38
+- url: https://www.houstontx.gov/moc/2024/mayor-whitmire-officially-sworn-in.html

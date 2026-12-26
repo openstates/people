@@ -4,7 +4,15 @@ given_name: John
 family_name: Rees
 email: jrees@cwgdn.com
 roles:
-- end_date: '2027-03-31'
+- start_date: 2023-03-23
+  end_date: 2027-03-31
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/place:winter_garden/government
+- start_date: 2020-04-09
+  end_date: 2023-03-23
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/place:winter_garden/government
+- end_date: 2020-04-09
   type: mayor
   jurisdiction: ocd-jurisdiction/country:us/state:fl/place:winter_garden/government
 offices:
@@ -13,5 +21,12 @@ offices:
   voice: 407-656-7372
 links:
 - url: https://www.cwgdn.com/331/John-Rees
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/b72eb120-6327-400e-b5e0-71c83a15c810
 sources:
 - url: https://www.cwgdn.com/331/John-Rees
+- url: https://wgfl.gov/AgendaCenter/ViewFile/Minutes/_04092020-597
+- url: https://wgfl.gov/AgendaCenter/ViewFile/Minutes/_03232023-938
+- url: https://wgfl.gov/331/John-Rees
+- url: https://www.orangeobserver.com/news/2026/nov/20/winter-garden-mayor-john-rees-will-seek-reelection/

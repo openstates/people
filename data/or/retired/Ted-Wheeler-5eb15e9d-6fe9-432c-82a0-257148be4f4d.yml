@@ -4,12 +4,25 @@ given_name: Ted
 family_name: Wheeler
 email: mayorwheeler@portlandoregon.gov
 roles:
-- end_date: '2025-01-01'
+- start_date: 2021-01-01
+  end_date: 2025-01-01
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:or/place:portland/government
+- start_date: 2017-01-01
+  end_date: 2021-01-01
   type: mayor
   jurisdiction: ocd-jurisdiction/country:us/state:or/place:portland/government
 offices:
 - classification: primary
   address: 1221 SW 4th Ave;Room 340;Portland, OR 97204
   voice: 503-823-4120
+links:
+- url: https://beta.portland.gov/wheeler
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/6bee340b-6271-41d0-b996-0a72aeb51415
 sources:
 - url: https://www.portland.gov/wheeler/about-ted
+- url: https://beta.portland.gov/wheeler
+- url: https://en.wikipedia.org/wiki/Ted_Wheeler
+- url: https://en.wikipedia.org/wiki/Mayor_of_Portland,_Oregon

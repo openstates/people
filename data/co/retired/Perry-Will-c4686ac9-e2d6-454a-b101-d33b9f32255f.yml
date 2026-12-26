@@ -12,13 +12,27 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:co/government
   district: '5'
-offices: []
+- start_date: 2021-01-13
+  end_date: 2023-01-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:co/government
+  district: '57'
+- start_date: 2019-03-05
+  end_date: 2021-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:co/government
+  district: '57'
 links:
 - url: https://leg.colorado.gov/legislators/perry-will
+  note: homepage
+- url: http://leg.colorado.gov/legislators/perry-will
   note: homepage
 other_names:
 - name: P. Will
 - name: Will, P.
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/221d86f6-e78f-4381-8826-e48451a8a97f
 sources:
 - url: https://leg.colorado.gov/legislators
 - url: https://leg.colorado.gov/legislators/perry-will
@@ -26,6 +40,13 @@ sources:
 - url: https://en.wikipedia.org/wiki/Perry_Will
 - url: https://leg.colorado.gov/legislators
 - url: https://leg.colorado.gov/legislators/perry-will
+- url: http://leg.colorado.gov/legislators/perry-will
+- url: http://leg.colorado.gov/legislators
+- url: https://content.leg.colorado.gov/sites/default/files/2019-membership-of-the-senate-and-house-accessible.pdf
+- url: https://content.leg.colorado.gov/sites/default/files/2020-membership-of-the-senate-and-house-accessible.pdf
+- url: https://content.leg.colorado.gov/sites/default/files/2021-membership-of-the-senate-and-house-accessible.pdf
+- url: https://content.leg.colorado.gov/sites/default/files/2022_house_term_limits.pdf
+- url: https://www.kiowacountypress.net/content/perry-will-sworn-colorado-senate-filling-former-sen-bob-rankins-seat
 extras:
   counties represented:
   - Delta
@@ -35,3 +56,8 @@ extras:
   - Hinsdale
   - Montrose
   - Pitkin
+  previous email: perry.will.house@state.co.us
+  previous counties represented:
+  - Garfield
+  - Moffat
+  - Rio Blanco

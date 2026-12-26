@@ -2,9 +2,9 @@ id: ocd-person/afffd4a2-fd6b-4cc5-8eff-8aa1f696db3a
 name: Daniel Zolnikov
 given_name: Daniel
 family_name: Zolnikov
-birth_date: 1987-01-29
 gender: Male
 email: daniel.zolnikov@legmt.gov
+birth_date: 1987-01-29
 image: https://www.legmt.gov/wp-content/uploads/sites/3/2025/03/1260-400x500.jpg
 party:
 - name: Republican
@@ -13,11 +13,27 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:mt/government
   district: '22'
-- start_date: 2013-01-07
+- start_date: 2019-01-07
   end_date: 2020-09-30
-  type: upper
+  type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:mt/government
-  district: '22'
+  district: '45'
+  end_reason: Resigned
+- start_date: 2017-01-02
+  end_date: 2019-01-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '45'
+- start_date: 2015-01-05
+  end_date: 2017-01-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '45'
+- start_date: 2013-01-07
+  end_date: 2015-01-05
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '47'
 offices:
 - classification: capitol
   address: Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620
@@ -33,6 +49,13 @@ other_names:
 - name: D. Zolnikov
 - name: Zolnikov, D.
 - name: Zolnikov, Daniel
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/8d10ea79-663e-4f1e-8d8d-019b8b8ec948
+- scheme: legacy_openstates
+  identifier: MTL000226
+- scheme: legacy_openstates
+  identifier: MTL000277
 sources:
 - url: https://ballotpedia.org/Daniel_Zolnikov
 - url: https://en.wikipedia.org/wiki/Daniel_Zolnikov
@@ -40,3 +63,9 @@ sources:
 - url: https://legislators.legmt.gov/#/legislator/89
 - url: https://www.legmt.gov/legislators/1260
 - url: https://www.linkedin.com/in/zolnikov
+- url: https://leg.mt.gov/legislator-information/?session_select=111
+  note: legislator list page
+- url: https://leg.mt.gov/legislator-information/roster/individual/5104
+- url: https://archive.legmt.gov/legislator-information/roster/individual/7652.html
+- url: https://archive.legmt.gov/content/sessions/63rd/2013HouseMembers.txt
+- url: https://archive.legmt.gov/content/sessions/64th/2015HouseMembers.txt

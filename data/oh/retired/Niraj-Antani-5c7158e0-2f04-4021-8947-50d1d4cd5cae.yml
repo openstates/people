@@ -2,35 +2,54 @@ id: ocd-person/5c7158e0-2f04-4021-8947-50d1d4cd5cae
 name: Niraj Antani
 given_name: Niraj
 family_name: Antani
-birth_date: '1991-02-26'
 gender: Male
 email: sd06@ohiosenate.gov
+birth_date: 1991-02-26
 image: https://www.legislature.ohio.gov/assets/people/niraj-antani/headshots/thumbnails/medium/niraj-antani-may-2023-headshot_medium.jpg
 party:
 - name: Republican
 roles:
 - start_date: 2021-01-01
+  end_date: 2025-01-01
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:oh/government
   district: '6'
-  end_date: 2025-01-02
-- start_date: 2014-12-02
-  end_date: 2020-12-31
+- start_date: 2019-01-01
+  end_date: 2021-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:oh/government
   district: '42'
-offices: []
+- start_date: 2017-01-01
+  end_date: 2019-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '42'
+- start_date: 2015-01-01
+  end_date: 2017-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '42'
+- start_date: 2014-12-02
+  end_date: 2015-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '42'
 links:
 - url: https://www.ohiosenate.gov/senators/antani
 other_names:
 - name: Antani, N.
 - name: N. Antani
 - name: N.J. Antani
+- name: Niraj J. Antani
 other_identifiers:
 - scheme: legacy_openstates
   identifier: OHL000272
 - scheme: openstates
   identifier: ocd-person/cc75eb79-4d73-427f-8138-57ab3aa27420
+- scheme: openstates
+  identifier: ocd-person/61a15c05-6623-49f8-a421-3d56a29eed23
+- scheme: legacy_openstates
+  identifier: OHL000273
 sources:
 - url: https://ballotpedia.org/Niraj_Antani
 - url: https://en.wikipedia.org/wiki/Niraj_Antani
@@ -43,3 +62,7 @@ sources:
 - url: https://www.ohiohouse.gov/members/member-directory
 - url: https://www.ohiosenate.gov/members/niraj-antani
 - url: https://www.ohiosenate.gov/senators
+- url: http://www.ohiohouse.gov/members/member-directory
+- url: https://search-prod.lis.state.oh.us/api/v2/general_assembly_130/journals/journal_h_20140212/pdf/
+extras:
+  previous email: rep42@ohiohouse.gov

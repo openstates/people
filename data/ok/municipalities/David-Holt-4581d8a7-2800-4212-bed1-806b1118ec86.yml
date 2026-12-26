@@ -6,14 +6,50 @@ email: mayor@okc.gov
 party:
 - name: Republican
 roles:
-- end_date: '2030-05-05'
+- start_date: 2026-05-05
+  end_date: 2030-05-05
   type: mayor
   jurisdiction: ocd-jurisdiction/country:us/state:ok/place:oklahoma_city/government
+- start_date: 2022-05-03
+  end_date: 2026-05-05
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:ok/place:oklahoma_city/government
+- start_date: 2018-04-10
+  end_date: 2022-05-03
+  type: mayor
+  jurisdiction: ocd-jurisdiction/country:us/state:ok/place:oklahoma_city/government
+- start_date: 2014-11-19
+  end_date: 2018-04-10
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ok/government
+  district: '30'
+  end_reason: Resigned
+- start_date: 2010-11-17
+  end_date: 2014-11-19
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ok/government
+  district: '30'
 offices:
 - classification: primary
   address: 200 N Walker Ave;Third Floor;Oklahoma City, OK 73102
   voice: 405-297-2424
 links:
 - url: https://www.okc.gov/Government/Elected-Officials/Mayor
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/43cc0ab4-b8ad-4563-99d4-a69f9b616fb1
+- scheme: openstates
+  identifier: ocd-person/2182d996-9d2e-48ea-bd58-35c5befb7a9e
+- scheme: legacy_openstates
+  identifier: OKL000023
+- scheme: legacy_openstates
+  identifier: OKL000232
 sources:
 - url: https://www.okc.gov/Government/Elected-Officials/Mayor
+- url: http://oksenate.gov/Senators/biographies/holt_bio.aspx
+- url: http://oksenate.gov/Senators/biographies/holt_bio.html
+- url: https://en.wikipedia.org/wiki/David_Holt_(politician)
+- url: https://freepressokc.com/holt-sworn-in-as-36th-mayor-of-oklahoma-city/
+- url: https://news9.com/story/626f1930ce5eb00189a1dbc9/mayor-david-holt-begins-new-term-this-week
+- url: https://freepressokc.com/holt-sworn-in-for-third-term-as-mayor/
+- url: https://www.okc.gov/Government/Elected-Officials/Elections
