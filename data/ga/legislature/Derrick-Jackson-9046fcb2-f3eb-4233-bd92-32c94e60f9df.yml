@@ -2,17 +2,37 @@ id: ocd-person/9046fcb2-f3eb-4233-bd92-32c94e60f9df
 name: Derrick Jackson
 given_name: Derrick
 family_name: Jackson
-birth_date: 1966-01-11
 gender: Male
 email: derrick.jackson@house.ga.gov
+birth_date: 1966-01-11
 image: https://www.legis.ga.gov/api/images/default-source/portraits/jackson-derrick-4891.jpg
 party:
 - name: Democratic
 roles:
-- start_date: 2023-06-29
+- start_date: 2025-01-13
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ga/government
   district: '68'
+- start_date: 2023-06-29
+  end_date: 2025-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '68'
+- start_date: 2021-01-11
+  end_date: 2023-01-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '64'
+- start_date: 2019-01-14
+  end_date: 2021-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '64'
+- start_date: 2017-01-09
+  end_date: 2019-01-14
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '64'
 offices:
 - classification: capitol
   address: Room 512-C, Coverdell Legislative Office Building 18 Capitol Square SW,
@@ -31,6 +51,11 @@ other_names:
 - name: D.L. Jackson
 - name: JACKSON, 68TH
 - name: Jackson, D.
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/9c6d1032-c14f-4b57-90df-eaa1273cc336
+- scheme: legacy_openstates
+  identifier: GAL000445
 sources:
 - url: https://ballotpedia.org/Derrick_Jackson
 - url: https://en.wikipedia.org/wiki/Derrick_Jackson_(politician)
@@ -43,6 +68,14 @@ sources:
 - url: https://www.legis.ga.gov/members/house/4891?session=1031
 - url: https://www.linkedin.com/in/derrick-jackson-abd-522a287
 - url: https://www.linkedin.com/in/derrick-jackson-ph-d-candidate-522a287
+- url: http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl
+- url: http://www.house.ga.gov/Representatives/en-US/member.aspx?Member=4891&Session=27
+- url: https://www.legis.ga.gov/members/house/4891?session=1029
+  note: Initial list page (requires authorization token)
+- url: https://www.legis.ga.gov/api/members/detail/4891?session=1029&chamber=1
+  note: Detail page (requires authorization token)
+- url: https://thecitizen.com/2017/01/22/derrick-jackson-sworn-georgia-house/
+- url: https://thecitizen.com/2023/07/03/rep-derrick-jackson-sworn-in-for-2023-2024-legislative-term-2/
 extras:
   residence: Tyrone
   city: Tyrone
