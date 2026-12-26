@@ -2,23 +2,39 @@ id: ocd-person/8e013e93-3dd2-4530-a42f-d9ba62ea5f04
 name: Donovan Fenton
 given_name: Donovan
 family_name: Fenton
-birth_date: 1988-11-26
 gender: Male
 email: donovan.fenton@gc.nh.gov
+birth_date: 1988-11-26
 image: https://storage.googleapis.com/enview-dev-public-general/legislative-people-photos/59154.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2026-12-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: '10'
+- start_date: 2024-12-04
+  end_date: 2026-12-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: '10'
 - start_date: 2022-12-07
+  end_date: 2024-12-04
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:nh/government
   district: '10'
+- start_date: 2020-12-02
+  end_date: 2022-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Cheshire 8
+- start_date: 2018-12-05
+  end_date: 2020-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Cheshire 8
 - start_date: 2016-12-07
-  end_date: 2022-12-06
-  type: upper
-  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
-  district: '10'
-- end_date: 2022-12-06
+  end_date: 2018-12-05
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nh/government
   district: Cheshire 8
@@ -34,6 +50,12 @@ links:
 other_names:
 - name: D. Fenton
 - name: Fenton, D.
+- name: Donovan W. Fenton
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/34b5aacc-cc43-49c8-af70-c692639b2e4a
+- scheme: legacy_openstates
+  identifier: NHL001380
 sources:
 - url: https://ballotpedia.org/Donovan_Fenton
 - url: https://en.wikipedia.org/wiki/Donovan_Fenton
@@ -42,6 +64,14 @@ sources:
 - url: https://justfacts.votesmart.org/candidate/biography/172485/donovan-fenton
 - url: https://www.gencourt.state.nh.us/Senate/members/webpages/district10.aspx
 - url: https://www.linkedin.com/in/donovan-fenton-88719661
+- url: http://www.gencourt.state.nh.us/house/members/member.aspx?member=408482
+- url: http://www.gencourt.state.nh.us/downloads/Members.txt
+- url: http://gencourt.state.nh.us/downloads/Members.txt
+- url: http://gencourt.state.nh.us/downloads/members.txt
+- url: https://gc.nh.gov/house/calendars_journals/journals/2017/No%2001%20December%207%202016.pdf
+- url: https://gc.nh.gov/house/calendars_journals/journals/2019/No%2001%20December%2005%202018.pdf
+- url: https://gc.nh.gov/house/calendars_journals/journals/2021/No%2001%20December%2002%202020.pdf
+- url: https://en.wikipedia.org/wiki/2026_New_Hampshire_Senate_election
 extras:
   county: Cheshire
   elected status: new

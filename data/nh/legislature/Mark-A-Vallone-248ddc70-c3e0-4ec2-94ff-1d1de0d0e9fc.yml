@@ -8,15 +8,25 @@ image: https://www.gannett-cdn.com/authoring/2018/11/08/NPOH/ghows-SO-7a29a32c-4
 party:
 - name: Democratic
 roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 5
+- start_date: 2024-12-04
+  end_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 5
 - start_date: 2022-12-07
+  end_date: 2024-12-04
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nh/government
   district: Rockingham 5
 - start_date: 2018-12-05
-  end_date: 2020-12-01
+  end_date: 2020-12-02
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nh/government
-  district: Rockingham 5
+  district: Rockingham 9
 offices:
 - classification: capitol
   address: State House 107 N. Main St., Concord, NH 03301
@@ -30,6 +40,9 @@ other_names:
 - name: M. Vallone
 - name: Mark A Vallone
 - name: Vallone, M.
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/208012dd-f741-412c-9727-d7e8aa0fe8b0
 sources:
 - url: https://ballotpedia.org/Mark_Vallone
 - url: https://en.wikipedia.org/wiki/Mark_Vallone
@@ -37,7 +50,15 @@ sources:
 - url: https://gencourt.state.nh.us/house/members/member.aspx?pid=9210
 - url: https://justfacts.votesmart.org/candidate/185596/mark-vallone
 - url: https://www.gencourt.state.nh.us/house/members/member.aspx?pid=9210
+- url: http://www.gencourt.state.nh.us/house/members/member.aspx?member=408911
+- url: http://www.gencourt.state.nh.us/downloads/Members.txt
+- url: https://gc.nh.gov/house/calendars_journals/journals/2019/No%2001%20December%2005%202018.pdf
+- url: https://gc.nh.gov/house/calendars_journals/journals/2023/HJ%2001%20December%207%2C%202022.pdf
+- url: https://gc.nh.gov/house/calendars_journals/journals/2025/HJ%2001%20December%204%2C%202024.pdf
+- url: https://en.wikipedia.org/wiki/New_Hampshire_House_of_Representatives
 extras:
   county: Rockingham
   elected status: new
   gender code: M
+  first_name: Mark
+  last_name: Vallone
