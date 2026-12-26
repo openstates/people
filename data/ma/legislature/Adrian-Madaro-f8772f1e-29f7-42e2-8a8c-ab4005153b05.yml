@@ -2,14 +2,39 @@ id: ocd-person/f8772f1e-29f7-42e2-8a8c-ab4005153b05
 name: Adrian Madaro
 given_name: Adrian
 family_name: Madaro
-birth_date: 1988-11-02
 gender: Male
 email: adrian.madaro@mahouse.gov
+birth_date: 1988-11-02
 image: https://malegislature.gov/Legislators/Profile/170/ACM1.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2025-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 1st Suffolk
+- start_date: 2023-01-04
+  end_date: 2025-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 1st Suffolk
+- start_date: 2021-01-06
+  end_date: 2023-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 1st Suffolk
+- start_date: 2019-01-02
+  end_date: 2021-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 1st Suffolk
+- start_date: 2017-01-04
+  end_date: 2019-01-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 1st Suffolk
 - start_date: 2015-04-08
+  end_date: 2017-01-04
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ma/government
   district: 1st Suffolk
@@ -27,6 +52,10 @@ other_names:
 other_identifiers:
 - scheme: legacy_openstates
   identifier: MAL000523
+- scheme: openstates
+  identifier: ocd-person/cf3448cf-989e-43d1-a003-48ec8dbf6281
+- scheme: legacy_openstates
+  identifier: MAL000388
 sources:
 - url: https://ballotpedia.org/Adrian_Madaro
 - url: https://en.wikipedia.org/wiki/Adrian_Madaro
@@ -39,5 +68,8 @@ sources:
 - url: https://malegislature.gov/api/GeneralCourts/193/LegislativeMembers/ACM1
 - url: https://malegislature.gov/Legislators/Profile/ACM1
 - url: https://www.linkedin.com/in/adrian-madaro-92421684
+- url: http://www.malegislature.gov/People/Profile/ACM1
+- url: https://electionstats.state.ma.us/candidates/view/Adrian-C-Madaro
+- url: https://malegislature.gov/Journal/House/189/hj04082015.pdf
 extras:
   member code: ACM1
