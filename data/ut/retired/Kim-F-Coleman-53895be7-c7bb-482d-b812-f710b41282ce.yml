@@ -7,17 +7,40 @@ image: https://le.utah.gov/images/legislator/COLEMK.jpg
 party:
 - name: Republican
 roles:
-- end_date: '2020-12-31'
+- start_date: 2019-01-01
+  end_date: 2021-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '42'
+- start_date: 2017-01-01
+  end_date: 2019-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '42'
+- start_date: 2015-01-01
+  end_date: 2017-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ut/government
   district: '42'
 links:
 - url: http://house.utah.gov/rep/COLEMK
+- url: http://le.utah.gov/house2/detail.jsp?i=COLEMK
+other_names:
+- name: Kim Coleman
 other_identifiers:
 - scheme: legacy_openstates
   identifier: UTL000279
+- scheme: openstates
+  identifier: ocd-person/3adca5e3-7bac-4051-aab6-ed97de9508bd
+- scheme: legacy_openstates
+  identifier: UTL000166
+- scheme: legacy_openstates
+  identifier: UTL000193
 sources:
 - url: http://le.utah.gov/data/legislators.json
+- url: http://le.utah.gov/house2/detail.jsp?i=COLEMK
+- url: https://le.utah.gov/asp/roster/complist.asp?letter=C
+- url: https://en.wikipedia.org/wiki/Kim_Coleman
 extras:
   links:
   - https://le.utah.gov/house2/CofI/COFICOLEMK.pdf
@@ -25,3 +48,4 @@ extras:
   - http://le.utah.gov/house2/CofI/kcoleman2.pdf
   - http://le.utah.gov/house2/CofI/kcoleman.pdf
   - http://www.disclosures.utah.gov/Search/PublicSearch/FolderDetails/1412729
+  previous image: http://le.utah.gov/images/legislator/COLEMK.jpg
