@@ -2,20 +2,44 @@ id: ocd-person/947fb182-7242-4ece-b83e-61e89a88f8a0
 name: Karen Soli
 given_name: Karen
 family_name: Soli
+middle_name: L.
+death_date: 2025-09-06
 image: https://sdlegislature.gov/inc/img/Legislators/Soli_2017.jpg
 party:
 - name: Democratic
 roles:
-- end_date: '2018-12-31'
+- start_date: 2017-01-02
+  end_date: 2019-01-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '15'
+- start_date: 2015-01-05
+  end_date: 2017-01-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '15'
+- start_date: 2013-01-07
+  end_date: 2015-01-05
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:sd/government
   district: '15'
 links:
 - url: https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1488&Session=2018s
+other_names:
+- name: Karen L. Soli
 other_identifiers:
 - scheme: legacy_openstates
   identifier: SDL000245
+- scheme: openstates
+  identifier: ocd-person/6f9c73d2-5873-44b6-b6f1-a7142a75adaf
+- scheme: legacy_openstates
+  identifier: SDL000196
 sources:
 - url: https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1488&Session=2018s
+- url: http://legis.sd.gov/Legislators/Legislators/MemberDetail.aspx?Member=510
+- url: http://legis.sd.gov/Legislators/Legislators/MemberCommittees.aspx?Member=510
+- url: https://sdlegislature.gov/Historical/Legislator/Profile/3868
+- url: https://sdlegislature.gov/api/SessionMembers/Session/19
+- url: https://sdlegislature.gov/api/Historical/Member/3868
 extras:
   occupation: Clergy
