@@ -2,9 +2,9 @@
 
 Generated from `.github/scripts/check_duplicate_people.py` duplicate identity rule: within a state, two person files are duplicates when normalized `given_name` and `family_name` match.
 
-- States with duplicates: `52`
-- Duplicate name groups: `422`
-- Files involved: `852`
+- States with duplicates: `47`
+- Duplicate name groups: `325`
+- Files involved: `654`
 
 Resolution convention: when a duplicate group is fixed, move the whole group under a `## Resolved` section at the bottom with the resolving PR number. This keeps unresolved groups easy to scan while preserving cleanup history for coordination.
 
@@ -13,21 +13,12 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `kevin` `meyer`
   - `data/ak/retired/Kevin-Meyer-d3a387fa-c0b9-4022-a8b4-a26ebc9e7fa3.yml`
   - `data/ak/retired/Kevin-Meyer-ef900e86-8c72-426a-8a78-1d47e5122367.yml`
-- `mike` `dunleavy`
-  - `data/ak/retired/Mike-Dunleavy-80f0f5f8-976d-427b-b980-ce3a23a23e84.yml`
-  - `data/ak/retired/Mike-Dunleavy-d4aca12d-41ed-411d-a25a-feb29b688c06.yml`
 
 ## al
 
 - `jack` `williams`
-  - `data/al/legislature/Jack-W-Williams-a7e333c5-03f2-4343-9981-956bcc1ea38e.yml`
+  - `data/al/retired/Jack-W-Williams-a7e333c5-03f2-4343-9981-956bcc1ea38e.yml`
   - `data/al/retired/Jack-Williams-e383fc29-5212-42d3-bc76-46dd93bf3e6f.yml`
-- `mack` `butler`
-  - `data/al/legislature/Mack-Butler-5071243c-3e2d-4acb-ac8d-0d3a8af3eb8a.yml`
-  - `data/al/retired/Mack-Butler-76f9d6ad-f147-4913-b011-3f52e1105f77.yml`
-- `steve` `marshall`
-  - `data/al/executive/Steve-Marshall-3636b6ed-56b0-44bb-97b8-dee266b6d9c8.yml`
-  - `data/al/executive/Steve-Marshall-e6931735-4601-485b-b62d-c88b01a5c93a.yml`
 
 ## ar
 
@@ -88,9 +79,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `les` `eaves`
   - `data/ar/legislature/Les-D-Eaves-7d85c10d-346f-4c4f-a4e5-470799f7b21c.yml`
   - `data/ar/retired/Les-Eaves-e0974602-c00a-4a98-9377-a2ed444d5acd.yml`
-- `leslie` `rutledge`
-  - `data/ar/executive/Leslie-Rutledge-29e6b6e2-82fc-48f8-9177-96b1ec30a2a6.yml`
-  - `data/ar/executive/Leslie-Rutledge-4c6b83dc-b4d7-4202-aee3-76fdd2d6575e.yml`
 - `rick` `mcclure`
   - `data/ar/legislature/Rick-McClure-9b76655d-a7c5-474d-8a35-5a30e8bf9d3a.yml`
   - `data/ar/retired/Rick-McClure-bcd154e4-75dc-4b86-9605-dac8ada6cf6b.yml`
@@ -106,9 +94,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `stephanie` `flowers`
   - `data/ar/legislature/Stephanie-Flowers-536c6536-294f-499b-a261-120a685297f0.yml`
   - `data/ar/retired/Stephanie-Flowers-8d8f904b-b0e6-4b48-8945-313ab3e3cd59.yml`
-- `tim` `griffin`
-  - `data/ar/executive/Tim-Griffin-48067475-c8df-4956-8390-efd0b389af34.yml`
-  - `data/ar/executive/Tim-Griffin-99f67d4f-c181-46a8-b7a9-4b45ada32c50.yml`
 - `tony` `furman`
   - `data/ar/legislature/Tony-Furman-55779b79-fd86-4991-882f-05819d80a87d.yml`
   - `data/ar/retired/Tony-Furman-29f5644d-c2f0-47a1-af09-90d778bccd7b.yml`
@@ -179,18 +164,12 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `dafna` `michaelson jenet`
   - `data/co/retired/Dafna-Michaelson-Jenet-3818c80e-ca06-40d5-be21-ae570f6a21b5.yml`
   - `data/co/retired/Dafna-Michaelson-Jenet-a37712a4-bcbe-4179-83c7-ab0574fccedc.yml`
-- `janice` `rich`
-  - `data/co/legislature/Janice-Rich-2372415a-2aea-4423-8a3a-bed2d40493a6.yml`
-  - `data/co/retired/Janice-Rich-45efea89-1f3a-497d-8963-37d9f9d1281f.yml`
 - `jeni` `arndt`
   - `data/co/municipalities/Jeni-Arndt-a5d3543a-a959-4e35-937d-a82fa5ebb479.yml`
   - `data/co/retired/Jeni-James-Arndt-e058cefb-c8bb-4251-947a-f0af071dfe02.yml`
 - `joseph` `salazar`
   - `data/co/retired/Joseph-A-Salazar-2a7df723-73e9-431c-94a2-a646bfcd1e0c.yml`
   - `data/co/retired/Joseph-Salazar-47348619-f5e3-494f-bf03-f6a6248e28ef.yml`
-- `julie` `mccluskie`
-  - `data/co/legislature/Julie-McCluskie-53facaaf-5673-4c76-b15a-6b5061965ae1.yml`
-  - `data/co/retired/Julie-McCluskie-fd2cb73e-2c46-4009-932b-d235f24fc442.yml`
 - `leroy` `garcia`
   - `data/co/retired/Leroy-Garcia-6aa0113f-e293-4be5-b0e2-715581e84878.yml`
   - `data/co/retired/Leroy-M-Garcia-ce857cd8-6a5f-4bf7-8faa-58a4a858e253.yml`
@@ -225,7 +204,7 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 ## dc
 
 - `robert` `white`
-  - `data/dc/legislature/Robert-C-White-Jr-07b9c384-a232-40d5-b445-61db9e4bb65b.yml`
+  - `data/dc/retired/Robert-C-White-Jr-07b9c384-a232-40d5-b445-61db9e4bb65b.yml`
   - `data/dc/retired/Robert-White-039d6153-d791-42ff-9fb1-3326c4565c53.yml`
 
 ## de
@@ -236,9 +215,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 
 ## fl
 
-- `anne` `gerwig`
-  - `data/fl/legislature/Anne-Gerwig-ad877adf-e8f2-4f31-bdd2-38a6aaf74884.yml`
-  - `data/fl/municipalities/Anne-Gerwig-4be11847-f457-4852-bcfd-bd6b2c62c448.yml`
 - `bruce` `antone`
   - `data/fl/legislature/Bruce-Hadley-Antone-617888c1-3369-49cd-a264-18ab663d2e8a.yml`
   - `data/fl/retired/Bruce-Antone-46ab1d9a-c958-4fa8-b26d-512195838adb.yml`
@@ -264,32 +240,17 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
   - `data/fl/municipalities/John-Rees-9425b1d1-9155-442a-805f-45ec65b66f56.yml`
   - `data/fl/retired/John-Rees-b72eb120-6327-400e-b5e0-71c83a15c810.yml`
 - `kathleen` `passidomo`
-  - `data/fl/legislature/Kathleen-Passidomo-ae123d54-1076-49b2-84f9-2897b7d60ebd.yml`
   - `data/fl/retired/Kathleen-C-Passidomo-d360a7bc-12c0-48ba-896e-0c01d306d2dd.yml`
-- `kaylee` `tuck`
-  - `data/fl/legislature/Kaylee-Tuck-43356d29-3396-423e-9286-f7bd1e52ebde.yml`
-  - `data/fl/retired/Kaylee-Tuck-7bf7d958-fabd-430b-9326-97586b0c0880.yml`
-- `lawrence` `mcclure`
-  - `data/fl/legislature/Lawrence-McClure-56263ea0-3c5c-45cb-998d-ac7cf8db5446.yml`
-  - `data/fl/retired/Lawrence-McClure-879b8e36-473e-4e72-b1c2-f95be96f1cc0.yml`
-- `linda` `chaney`
-  - `data/fl/legislature/Linda-Chaney-7d59a4fe-d0f1-43a8-93b4-bcd3b7fe5b4e.yml`
-  - `data/fl/retired/Linda-Chaney-02a076d1-b8da-4eb5-8fde-1dc0408cc36a.yml`
+  - `data/fl/retired/Kathleen-Passidomo-ae123d54-1076-49b2-84f9-2897b7d60ebd.yml`
 - `mike` `beltran`
   - `data/fl/retired/Mike-Beltran-4f45bda8-a133-43a3-aa11-6c80833a7521.yml`
   - `data/fl/retired/Mike-Beltran-5cd475cc-449f-481e-9e65-97f3a2352556.yml`
-- `mike` `giallombardo`
-  - `data/fl/legislature/Mike-Giallombardo-9a44c892-cd4a-452b-88cb-435e8ece8d82.yml`
-  - `data/fl/retired/Mike-Giallombardo-4815dd20-5f86-4af4-a8a5-44878855e734.yml`
 - `randy` `fine`
   - `data/fl/retired/Randy-Fine-24414448-9244-4c72-bf3f-1930103b746d.yml`
   - `data/fl/retired/Randy-Fine-4f34e436-9669-41ba-8469-eff589b84943.yml`
 - `rick` `kriseman`
   - `data/fl/retired/Rick-Kriseman-18a7fdec-d2a6-42ff-9efa-dc5c98b698e9.yml`
   - `data/fl/retired/Rick-Kriseman-19812604-9a24-4f98-a697-07dc2bd5a885.yml`
-- `rosalind` `osgood`
-  - `data/fl/legislature/Rosalind-Osgood-3194701f-dfa8-40e9-9081-56aa20c63f6e.yml`
-  - `data/fl/retired/Rosalind-Osgood-ba43e456-b4d3-408d-aeba-d4b7482dacd0.yml`
 - `shelly` `petrolia`
   - `data/fl/municipalities/Shelly-Petrolia-b488f0f6-6eae-4692-ab6b-1174ba4db708.yml`
   - `data/fl/retired/Shelly-Petrolia-a1f473a5-5c79-45a4-9c92-cc0b58875c73.yml`
@@ -299,9 +260,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `tracy` `upchurch`
   - `data/fl/retired/Tracy-Upchurch-3cc073f5-b233-4818-bba4-47fc42aef4a9.yml`
   - `data/fl/retired/Tracy-Upchurch-6e94b96d-61e8-45ca-b615-21df0dfd0a27.yml`
-- `wyman` `duggan`
-  - `data/fl/legislature/Wyman-Duggan-17ae3cd7-1aa0-44b4-baab-ed839b6776a6.yml`
-  - `data/fl/retired/Wyman-Duggan-0cce8972-cfe4-44c3-90d2-65596f073d15.yml`
 
 ## ga
 
@@ -314,18 +272,12 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `hardie` `davis`
   - `data/ga/retired/Hardie-Davis-37cb3792-8cbd-466c-9fb6-b71176b05955.yml`
   - `data/ga/retired/Hardie-Davis-Jr-659265e0-be6b-4a02-8a56-b61aa967fda4.yml`
-- `scott` `hilton`
-  - `data/ga/legislature/Scott-Hilton-91abe321-5ea4-4f17-b8d8-573d7cb913e6.yml`
-  - `data/ga/retired/Scott-Hilton-f80db73b-f8c4-48e0-ac57-9b22912f40c0.yml`
 - `van` `johnson`
   - `data/ga/municipalities/Van-Johnson-7037800c-02c2-4ce2-bd71-9ec5f1d8b817.yml`
   - `data/ga/municipalities/Van-R-Johnson-II-31ddbce1-fe21-4dc6-a741-47a145ff3148.yml`
 
 ## hi
 
-- `carol` `fukunaga`
-  - `data/hi/legislature/Carol-Fukunaga-ca85a087-4a1f-450b-9386-11c13eb8c280.yml`
-  - `data/hi/retired/Carol-Fukunaga-4376a049-b7c6-411b-ae73-c7e5532f1bca.yml`
 - `james kunane` `tokioka`
   - `data/hi/retired/James-Kunane-Tokioka-c2096cdc-d6cd-4d6a-98eb-4276e0389386.yml`
   - `data/hi/retired/James-Kunane-Tokioka-d9351eed-1650-4caf-b96f-3683f91c0633.yml`
@@ -341,75 +293,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `sam` `kong`
   - `data/hi/legislature/Sam-Satoru-Kong-cbf4fe33-42cf-41c2-b689-5e4c0ff150f6.yml`
   - `data/hi/retired/Sam-Kong-ba497986-3d54-48f6-85c2-fa1a87b17a1e.yml`
-
-## ia
-
-- `amy` `nielsen`
-  - `data/ia/legislature/Amy-Nielsen-0ed1d7f1-1471-4055-b674-582bf19c28b3.yml`
-  - `data/ia/retired/Amy-Nielsen-14aced68-fa51-4bb7-8f79-ae7996e55fa2.yml`
-- `anne` `osmundson`
-  - `data/ia/retired/Anne-Osmundson-5afd80c1-3f96-4ccc-92b1-19bc26d72f4e.yml`
-  - `data/ia/retired/Anne-Osmundson-f7c967d7-bd1b-4cd6-aa35-dfbf0966b382.yml`
-- `bob` `kressig`
-  - `data/ia/legislature/Bob-Kressig-bdd055a7-677f-4df3-ba42-72c09d75a2ad.yml`
-  - `data/ia/retired/Bob-Kressig-5f79b082-fcb1-431d-98ad-27150167210d.yml`
-- `bobby` `kaufmann`
-  - `data/ia/legislature/Bobby-Kaufmann-657c7d2d-2444-4809-93fb-d1701d77f528.yml`
-  - `data/ia/retired/Bobby-Kaufmann-96b02859-9182-4192-8e4c-e8be15cb4002.yml`
-- `brian` `lohse`
-  - `data/ia/legislature/Brian-K-Lohse-e0d66082-fd49-47ff-acd7-2f8106bc9837.yml`
-  - `data/ia/retired/Brian-K-Lohse-076d9aaa-b357-4f27-aa57-05bb3c8f2075.yml`
-- `charlie` `mcclintock`
-  - `data/ia/legislature/Charlie-McClintock-006bcadf-1173-4661-a28e-25fbf1a5c423.yml`
-  - `data/ia/retired/Charlie-McClintock-dc57bea2-1861-4006-bc0a-bcc9eb4d2826.yml`
-- `cherielynn` `westrich`
-  - `data/ia/legislature/Cherielynn-Westrich-f4803b48-80d4-43aa-86cd-fe78d268e77a.yml`
-  - `data/ia/retired/Cherielynn-Westrich-5ef366c0-449c-4bfe-9631-275cd0a894d0.yml`
-- `cindy` `winckler`
-  - `data/ia/legislature/Cindy-Winckler-84279bc7-04df-475e-8d6f-9f9703c73101.yml`
-  - `data/ia/retired/Cindy-Winckler-70a12248-3bd4-4bd9-9028-004fb34f3191.yml`
-- `dave` `jacoby`
-  - `data/ia/legislature/David-Jacoby-55c46119-e6fa-4b22-ade6-18990aeacf0c.yml`
-  - `data/ia/retired/Dave-Jacoby-4c535bc4-4b3c-4def-9332-700a1ebb5c6a.yml`
-- `dawn` `driscoll`
-  - `data/ia/legislature/Dawn-Driscoll-fe90f2b2-0892-4abd-9d6d-4b2ac1dae632.yml`
-  - `data/ia/retired/Dawn-Driscoll-20af7fbf-7d15-402a-bf78-b5b2cd7edec3.yml`
-- `dennis` `guth`
-  - `data/ia/legislature/Dennis-Guth-1e11235a-f4c8-4124-9f3a-3bb7a219636d.yml`
-  - `data/ia/retired/Dennis-Guth-306bac58-f624-4f62-80e9-16fa1d172396.yml`
-- `eddie` `andrews`
-  - `data/ia/legislature/Eddie-Andrews-258e0f31-d71a-42b5-98ff-3f2263f95f65.yml`
-  - `data/ia/retired/Eddie-Andrews-93b7c1cc-9339-4236-920b-596d61547df4.yml`
-- `eric` `giddens`
-  - `data/ia/retired/Eric-Giddens-5d41736d-437f-4b53-a9a2-5ebc1d088e35.yml`
-  - `data/ia/retired/Eric-Giddens-83a23151-4c51-4466-954c-c27005186f54.yml`
-- `eric` `gjerde`
-  - `data/ia/legislature/Eric-J-Gjerde-8e424b53-9531-4b76-bd44-a8008f34b539.yml`
-  - `data/ia/retired/Eric-Gjerde-bcc8455f-8ea2-49ff-a778-5ff5c812cea9.yml`
-- `heather` `matson`
-  - `data/ia/legislature/Heather-Matson-ba713234-dc5e-4646-9f74-c25d84f648cc.yml`
-  - `data/ia/retired/Heather-Matson-79d03429-b53d-472b-bd89-18b4b273a973.yml`
-- `herman` `quirmbach`
-  - `data/ia/legislature/Herman-C-Quirmbach-d3b3bc8e-ab0c-4ee2-ba3d-de78040274af.yml`
-  - `data/ia/retired/Herman-C-Quirmbach-f1658c80-10e7-4309-a9f5-9be524ccae68.yml`
-- `jennifer` `konfrst`
-  - `data/ia/legislature/Jennifer-Konfrst-522b14b8-b82f-4336-a7fb-a0f782d5509a.yml`
-  - `data/ia/retired/Jennifer-Konfrst-f8a5dfc0-e8e0-4f38-a29f-4e3d3ddf87cb.yml`
-- `john` `forbes`
-  - `data/ia/retired/John-Forbes-0695ec27-a347-429b-8f47-ed8fcc2dfcf9.yml`
-  - `data/ia/retired/John-Forbes-2f46318a-682d-40b2-a7f5-793a6014939c.yml`
-- `jon` `dunwell`
-  - `data/ia/legislature/Jon-Dunwell-7a97018b-eb0e-46cf-8bd8-26520ff0d1e0.yml`
-  - `data/ia/retired/Jon-Dunwell-273104f3-ad0c-484e-b4ad-22e08809c146.yml`
-- `lindsay` `james`
-  - `data/ia/legislature/Lindsay-James-2f43be90-4912-41fa-acf3-735e3a9ef557.yml`
-  - `data/ia/retired/Lindsay-James-5d24f3bc-b000-4283-bf2d-4b279610da00.yml`
-- `ross` `wilburn`
-  - `data/ia/legislature/Ross-Wilburn-068a7290-ab67-4ff5-abe5-8e23a7715097.yml`
-  - `data/ia/retired/Ross-Wilburn-4c300623-1add-49f4-a8e3-2356d78d188f.yml`
-- `shannon` `latham`
-  - `data/ia/legislature/Shannon-Latham-90ea16da-2e10-470e-a004-a5e2688e6331.yml`
-  - `data/ia/retired/Shannon-Latham-15a5304e-8fa9-410e-8c95-19b7a4ede1b4.yml`
 
 ## id
 
@@ -446,15 +329,9 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `kevin` `burns`
   - `data/il/municipalities/Kevin-Burns-5e9eff58-9a43-484a-9ae0-c77732f19884.yml`
   - `data/il/retired/Kevin-Burns-d7d6036e-139d-4c40-9cd2-621ef9ff2bca.yml`
-- `kimberly` `du buclet`
-  - `data/il/legislature/Kimberly-du-Buclet-3b2af944-b2b7-4b13-87db-1c8cdd45de3c.yml`
-  - `data/il/retired/Kimberly-du-Buclet-c114c642-0e7d-46a3-bcc6-05ea966904ad.yml`
 - `mary` `alexander-basta`
   - `data/il/municipalities/Mary--Alexander-Basta-c35566d3-e116-467f-b0d0-2ffb0d300208.yml`
   - `data/il/retired/Mary-Alexander-Basta-4220ba19-3410-4a0a-a331-6400d2640801.yml`
-- `mary` `edly-allen`
-  - `data/il/legislature/Mary-Edly-Allen-1a1cd310-b42c-4da3-b9ac-6278b1e95a02.yml`
-  - `data/il/retired/Mary-Edly-Allen-4961384a-0200-48da-a027-5b8a21103c37.yml`
 - `thaddeus` `jones`
   - `data/il/legislature/Thaddeus-Jones-a38c9ab5-48b6-417c-baf1-bae5e8f3b7c0.yml`
   - `data/il/municipalities/Thaddeus-Jones-373f5136-b0ed-4f7e-a04d-02eb355672a2.yml`
@@ -480,7 +357,7 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
   - `data/ks/legislature/Brandon-Woodard-c56cf970-39c2-4821-8723-a85dfe09cd6b.yml`
   - `data/ks/retired/Brandon-Woodard-7e82e21f-443a-4d81-b4a8-c41af07913b1.yml`
 - `dan` `goddard`
-  - `data/ks/legislature/Dan-Goddard-2d7cf122-fd6c-406c-a158-de6c61ff0afa.yml`
+  - `data/ks/retired/Dan-Goddard-2d7cf122-fd6c-406c-a158-de6c61ff0afa.yml`
   - `data/ks/retired/Dan-Goddard-804bbf3c-f3b3-4666-a50a-d55f3716f741.yml`
 - `laura` `kelly`
   - `data/ks/executive/Laura-Kelly-2654d836-700f-464d-a0dd-81cb0bd77b9e.yml`
@@ -509,9 +386,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `mike` `johnson`
   - `data/la/legislature/Michael-T-Johnson-0e901294-3718-49df-9922-0ac4503acee2.yml`
   - `data/la/retired/Johnson-Mike-207bac55-0252-40f6-82ae-d47ad0b1d264.yml`
-- `regina` `barrow`
-  - `data/la/legislature/Regina-Ashford-Barrow-8710f3da-9aea-41a9-acd2-181377cc6ae7.yml`
-  - `data/la/retired/Regina-Barrow-bcfc9c78-88c4-452d-9038-19272892cc1c.yml`
 - `sharon weston` `broome`
   - `data/la/retired/Sharon-Weston-Broome-1526d628-9a5d-455e-ade8-802b5e8efc85.yml`
   - `data/la/retired/Sharon-Weston-Broome-6ff6d27f-e20c-4de9-a0d1-55378ba18a2b.yml`
@@ -527,9 +401,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `adrian` `madaro`
   - `data/ma/legislature/Adrian-Madaro-f8772f1e-29f7-42e2-8a8c-ab4005153b05.yml`
   - `data/ma/retired/Adrian-Madaro-cf3448cf-989e-43d1-a003-48ec8dbf6281.yml`
-- `andrea` `campbell`
-  - `data/ma/executive/Andrea-Campbell-4e8f36fb-9017-4a35-a692-7f09958dcf61.yml`
-  - `data/ma/executive/Andrea-Joy-Campbell-cda44699-dbdd-4486-882f-552e573325c6.yml`
 - `angelo` `puppolo`
   - `data/ma/legislature/Angelo-J-Puppolo-Jr-8302648f-4ed2-454e-ad1e-d7389e25b8dc.yml`
   - `data/ma/retired/Angelo-J-Puppolo-Jr-53918ad0-5fc9-46cd-ae86-d1fe4300efb3.yml`
@@ -587,9 +458,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `joseph` `boteler`
   - `data/md/retired/Joseph-C-Boteler-III-849b2ad5-f22a-4d8b-aaf5-d079b01e5916.yml`
   - `data/md/retired/Joseph-C-Boteler-III-cd091ba3-849a-438d-8e3e-f97b396bdd97.yml`
-- `mary-dulany` `james`
-  - `data/md/legislature/Mary-Dulany-James-72a5c405-0523-4ea4-9029-024c49d76cb3.yml`
-  - `data/md/retired/Mary-Dulany-James-c0832fae-fa24-4cd4-a104-a2f09fae8c77.yml`
 - `melony` `griffith`
   - `data/md/retired/Melony-G-Griffith-ab4ed24e-32f8-4f09-8f58-890ce6946504.yml`
   - `data/md/retired/Melony-Griffith-e79608fa-7921-49f2-ba2e-d10f70008a5b.yml`
@@ -740,12 +608,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `mary elizabeth` `coleman`
   - `data/mo/legislature/Mary-Elizabeth-Coleman-f1d83642-4aa6-4fea-80f1-4c3f422c63ed.yml`
   - `data/mo/retired/Mary-Elizabeth-Coleman-54d1ac92-5c3c-4f59-91c4-fbfd23d3eb0f.yml`
-- `mike` `parson`
-  - `data/mo/executive/Mike-Parson-49049354-68cd-45da-849f-b8ddbc629bab.yml`
-  - `data/mo/retired/Mike-Parson-843925dc-0356-4f50-a85a-ad14b48ff5f4.yml`
-- `nick` `schroer`
-  - `data/mo/legislature/Nick-Schroer-ecbee637-2b07-4028-acb3-b82df2edb42a.yml`
-  - `data/mo/retired/Nick-Schroer-7ec31266-6738-481f-aaf9-c89ff8a7965b.yml`
 - `rusty` `black`
   - `data/mo/legislature/Rusty-Black-bb98b6a0-ba5f-45f8-ad14-b798515fa8a0.yml`
   - `data/mo/retired/Rusty-Black-c46e8275-c962-4530-af84-563236b03e37.yml`
@@ -761,9 +623,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `tracy` `mccreery`
   - `data/mo/legislature/Tracy-McCreery-802c155f-8979-418f-b13b-b75de93caf31.yml`
   - `data/mo/retired/Tracy-McCreery-704c5c98-77bc-47e7-9df5-10b5c5ecb4ec.yml`
-- `travis` `fitzwater`
-  - `data/mo/legislature/Travis-Fitzwater-c9758b3c-066c-40b4-9d40-a93880fda67a.yml`
-  - `data/mo/retired/Travis-Fitzwater-0889a1d5-7416-4391-b235-6c7772dc5ce2.yml`
 
 ## ms
 
@@ -788,9 +647,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `daniel` `zolnikov`
   - `data/mt/legislature/Daniel-Zolnikov-afffd4a2-fd6b-4cc5-8eff-8aa1f696db3a.yml`
   - `data/mt/retired/Daniel-Zolnikov-8d10ea79-663e-4f1e-8d8d-019b8b8ec948.yml`
-- `forrest` `mandeville`
-  - `data/mt/legislature/Forrest-Mandeville-40c484e9-cba9-4fd5-8f99-7bcaf25fc4ac.yml`
-  - `data/mt/retired/Forrest-Mandeville-df07018c-c8d6-4b38-9856-bfbde4429409.yml`
 - `kelly` `mccarthy`
   - `data/mt/retired/Kelly-McCarthy-2b168dc8-9282-4a66-8072-10705e299323.yml`
   - `data/mt/retired/Kelly-Mccarthy-5b97f82c-ef27-40c6-8037-5cfe18534905.yml`
@@ -821,20 +677,11 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `jim` `roers`
   - `data/nd/retired/Jim-P-Roers-22f8f645-3aeb-4918-b026-1182683144de.yml`
   - `data/nd/retired/Jim-Roers-abe021f1-e5f4-4f5c-be00-56224a1ba203.yml`
-- `michael` `howe`
-  - `data/nd/executive/Michael-Howe-31c83885-ce7e-4b8f-ac6d-bf310c12acb8.yml`
-  - `data/nd/retired/Michael-Howe-7d98fdaa-e045-4953-8865-e7c812c0390a.yml`
-
-## ne
-
-- `merv` `riepe`
-  - `data/ne/legislature/Merv-Riepe-3c015cf9-e3de-42cf-a364-64607ecc70ce.yml`
-  - `data/ne/retired/Merv-Riepe-8a0290ef-475b-4394-994e-d5fcc08970e8.yml`
 
 ## nh
 
 - `benjamin` `baroody`
-  - `data/nh/retired/Benjamin-C-Baroody-018987e5-d731-41ed-8cce-b3266df24b64.yml`
+  - `data/nh/legislature/Benjamin-C-Baroody-018987e5-d731-41ed-8cce-b3266df24b64.yml`
   - `data/nh/retired/Benjamin-C-Baroody-7e50ab19-481f-4813-a748-27a4ab6de306.yml`
 - `chuck` `grassie`
   - `data/nh/retired/Chuck-Grassie-8ee07d33-9189-4bfe-b1a1-e15c79fd1114.yml`
@@ -843,8 +690,8 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
   - `data/nh/retired/Chuck-W-Morse-72b8f708-a22d-477d-9c55-e5d14b8308a6.yml`
   - `data/nh/retired/Chuck-W-Morse-f1987686-85f9-4eb2-a3ab-25268676ce7e.yml`
 - `dan` `mcguire`
-  - `data/nh/legislature/Dan-McGuire-f67d5fcc-0dac-4bf0-b1ab-b63f73162d0b.yml`
   - `data/nh/retired/Dan-McGuire-cf5aa19f-0023-4a3a-bd88-ec423bf19ea5.yml`
+  - `data/nh/retired/Dan-McGuire-f67d5fcc-0dac-4bf0-b1ab-b63f73162d0b.yml`
 - `daniel` `eaton`
   - `data/nh/retired/Daniel-A-Eaton-566f423e-75f7-474c-b57f-7e53bffcd411.yml`
   - `data/nh/retired/Daniel-A-Eaton-58818151-3b11-41f9-87ac-0fc7d51ffc6c.yml`
@@ -857,9 +704,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `fenton` `groen`
   - `data/nh/retired/Fenton-Groen-1396a02f-8c77-4f09-b9c7-10f2070721bd.yml`
   - `data/nh/retired/Fenton-L-Groen-9a5bfca1-f35f-4050-93d4-0abedb8ba436.yml`
-- `gary` `daniels`
-  - `data/nh/retired/Gary-L-Daniels-281c916b-4280-41ff-9ee1-ba183d838536.yml`
-  - `data/nh/retired/Gary-L-Daniels-4c8ac73e-dca4-48ca-b50c-25d0d41425bc.yml`
 - `john` `graham`
   - `data/nh/retired/John-A-Graham-05a586d8-4c39-4578-95f6-7aaa30b3c67c.yml`
   - `data/nh/retired/John-A-Graham-f8c301d4-e3bd-4839-8159-40bba675b68f.yml`
@@ -867,8 +711,8 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
   - `data/nh/retired/John-M-Reagan-6fae3b68-faa2-4965-834d-94a8e28de553.yml`
   - `data/nh/retired/John-Reagan-f516d40a-3676-4437-8285-a931d7c2885b.yml`
 - `keith` `murphy`
-  - `data/nh/legislature/Keith-R-Murphy-7ec573c3-d961-4d08-a71c-d239490b5c1a.yml`
   - `data/nh/retired/Keith-Murphy-f5a60d8c-c900-4e53-9095-b9fdfeb7f506.yml`
+  - `data/nh/retired/Keith-R-Murphy-7ec573c3-d961-4d08-a71c-d239490b5c1a.yml`
 - `latha` `mangipudi`
   - `data/nh/retired/Latha-D-Mangipudi-4f71f9e1-ce78-46d3-9665-00dd404a0f1b.yml`
   - `data/nh/retired/Latha-Mangipudi-1a33f5ef-fe58-44dd-98dc-d496a1e76275.yml`
@@ -876,11 +720,11 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
   - `data/nh/legislature/Linda-C-Harriott-Gathright-1e2b57f6-dbb9-4069-a71b-d40828c80cfa.yml`
   - `data/nh/retired/Linda-Harriott-Gathright-ed01f9a8-0365-4c84-89ca-fea490faf27b.yml`
 - `linda` `massimilla`
-  - `data/nh/retired/Linda-A-Massimilla-c018f667-a248-4b79-b8be-63740191e1ff.yml`
+  - `data/nh/legislature/Linda-A-Massimilla-c018f667-a248-4b79-b8be-63740191e1ff.yml`
   - `data/nh/retired/Linda-Massimilla-884bc06a-e0a0-488b-be42-162f6d763b8e.yml`
 - `lorrie` `carey`
+  - `data/nh/legislature/Lorrie-J-Carey-c1f83f4d-e410-4642-b973-0ec4cd924ab4.yml`
   - `data/nh/retired/Lorrie-J-Carey-2b100e9f-2721-4836-ae23-32a4172f1f87.yml`
-  - `data/nh/retired/Lorrie-J-Carey-c1f83f4d-e410-4642-b973-0ec4cd924ab4.yml`
 - `mark` `vallone`
   - `data/nh/legislature/Mark-A-Vallone-248ddc70-c3e0-4ec2-94ff-1d1de0d0e9fc.yml`
   - `data/nh/retired/Mark-Vallone-208012dd-f741-412c-9727-d7e8aa0fe8b0.yml`
@@ -891,11 +735,11 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
   - `data/nh/retired/Norman-J-Silber-2f3c984e-640c-49ec-aba9-4928db0e9edc.yml`
   - `data/nh/retired/Norman-Silber-93ce2392-c7cf-46cc-97bd-2cc0a1bca111.yml`
 - `phyllis` `katsakiores`
-  - `data/nh/legislature/Phyllis-M-Katsakiores-19404ada-b556-4609-9814-f19db9c0a0ad.yml`
+  - `data/nh/retired/Phyllis-M-Katsakiores-19404ada-b556-4609-9814-f19db9c0a0ad.yml`
   - `data/nh/retired/Phyllis-M-Katsakiores-a90280ce-b44d-4f0a-a496-bbb9b1cd5f29.yml`
 - `ralph` `boehm`
-  - `data/nh/legislature/Ralph-G-Boehm-ac6ce16b-a462-4727-8e4b-724c7c19e58c.yml`
   - `data/nh/retired/Ralph-G-Boehm-094453b5-f953-4bed-b813-62359f625036.yml`
+  - `data/nh/retired/Ralph-G-Boehm-ac6ce16b-a462-4727-8e4b-724c7c19e58c.yml`
 - `robert` `cushing`
   - `data/nh/retired/Robert-R-Cushing-ce5ff509-d3f5-46df-8cae-2310ac2b5aa2.yml`
   - `data/nh/retired/Robert-Renny-Cushing-cdb3279c-243a-4ca0-8e83-fcb10a975736.yml`
@@ -909,8 +753,8 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
   - `data/nh/retired/Stephen-J-Shurtleff-5faefb6a-67fa-47ea-907a-8f4f545862be.yml`
   - `data/nh/retired/Steve-J-Shurtleff-8572ae91-584f-45b3-8882-b33fa9588de2.yml`
 - `susan` `almy`
-  - `data/nh/legislature/Susan-W-Almy-e13283b4-defe-4f4e-8e67-4d89b8e3790c.yml`
   - `data/nh/retired/Susan-W-Almy-856da428-f5e9-4fa4-92c7-d08575cae4a2.yml`
+  - `data/nh/retired/Susan-W-Almy-e13283b4-defe-4f4e-8e67-4d89b8e3790c.yml`
 - `ted` `rokas`
   - `data/nh/retired/Ted-Rokas-c148c301-5a02-4711-b27f-167fc111b832.yml`
   - `data/nh/retired/Ted-V-Rokas-88ea3db4-12b1-4a76-97c7-f03528b2569c.yml`
@@ -1058,21 +902,12 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `ron` `strouse`
   - `data/pa/retired/Ron--Strouse-95614a26-8466-4948-85d9-3e02b455d67b.yml`
   - `data/pa/retired/Ron-Strouse-9039e317-cc46-4d15-b636-595ee7ba71a1.yml`
-- `roni` `green`
-  - `data/pa/legislature/G-Roni-Green-c3ad9b17-c8f5-450e-9aaa-f002e1414bd5.yml`
-  - `data/pa/retired/G-Roni-Green-895e8c64-08d3-4ae1-969a-351145256676.yml`
 
 ## pr
 
 - `migdalia` `gonzález`
   - `data/pr/retired/Migdalia-Gonzalez-a5036514-440a-4db9-a089-349caea8ca73.yml`
   - `data/pr/retired/Migdalia-Gonzlez-8b62caa9-ef8b-44ff-872c-030c6e33096c.yml`
-
-## ri
-
-- `gregg` `amore`
-  - `data/ri/executive/Gregg-Amore-18b9f6aa-ba50-4c0a-953c-fba2720ef2a6.yml`
-  - `data/ri/retired/Gregg-Amore-2c07b2e1-9f17-4b9e-af12-ead475429999.yml`
 
 ## sc
 
@@ -1081,7 +916,7 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
   - `data/sc/municipalities/Guynn-Savage-b4e21b4c-ea16-4ca0-ae7b-7cc834c80bc0.yml`
 - `luke` `rankin`
   - `data/sc/legislature/Luke-A-Rankin-27fb6caf-f757-44a3-8973-6ce72aacd7e2.yml`
-  - `data/sc/legislature/Luke-Rankin-94b1b04a-1be7-4128-b7ac-0c3b299b7d53.yml`
+  - `data/sc/retired/Luke-Rankin-94b1b04a-1be7-4128-b7ac-0c3b299b7d53.yml`
 
 ## sd
 
@@ -1133,9 +968,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `ried` `holien`
   - `data/sd/retired/Holien-Ried-a5625668-7b2f-4c5c-a7cc-3fa941a78e44.yml`
   - `data/sd/retired/Ried-S-Holien-3fcb0cab-1359-4fc4-b777-65f8ba3a357a.yml`
-- `tim` `goodwin`
-  - `data/sd/legislature/Tim-Goodwin-e12868fa-61b7-4ad5-9f68-bcfca817057d.yml`
-  - `data/sd/retired/Tim-Goodwin-4b767162-f103-449a-a19d-4e08304a10b6.yml`
 
 ## tn
 
@@ -1163,15 +995,9 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `eric` `johnson`
   - `data/tx/municipalities/Eric-Johnson-9b26a8d9-1ccb-4c21-8b68-193aafb04c3f.yml`
   - `data/tx/retired/Eric-Johnson-c6dc85d6-09ed-4aee-955f-a5c3a6a94435.yml`
-- `george` `fuller`
-  - `data/tx/municipalities/George-Fuller-550916c8-3f08-4638-a1d9-6df145d77502.yml`
-  - `data/tx/retired/George-Fuller-f036e155-ba93-4214-9990-acdd05d836c3.yml`
 - `ginger` `nelson`
   - `data/tx/municipalities/Ginger-Nelson-67a2ab27-4a5c-48d5-8f1f-03c3f6c148a3.yml`
   - `data/tx/retired/Ginger-Nelson-b239eaef-a67a-4877-b467-25229fc0a2ca.yml`
-- `jane` `nelson`
-  - `data/tx/executive/Jane-Nelson-ff63d52e-ec3f-4749-9b96-8e8323cd655f.yml`
-  - `data/tx/retired/Jane-Nelson-dd120c8b-e0c8-4907-b982-8653f4208c80.yml`
 - `jeff` `williams`
   - `data/tx/retired/Jeff-Williams-7c8ab5a6-9a3b-4238-897c-5436f7d4d1c8.yml`
   - `data/tx/retired/Jeff-Williams-8d83f049-20a7-4d56-942d-befcf943f95c.yml`
@@ -1203,12 +1029,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
   - `data/tx/retired/Sylvester-Turner-163ed457-a95b-4671-ade7-1afe27eaf7d5.yml`
   - `data/tx/retired/Sylvester-Turner-cd267f00-f049-46f6-99d0-f61498605663.yml`
 
-## us
-
-- `marlin` `stutzman`
-  - `data/us/legislature/Marlin-Stutzman-75da3666-5cb1-4849-a995-dedc76db6cf5.yml`
-  - `data/us/retired/Marlin-Stutzman-21f03982-e598-4407-a0c6-3451f62afcf9.yml`
-
 ## ut
 
 - `derrin` `owens`
@@ -1220,9 +1040,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `kim` `coleman`
   - `data/ut/retired/Kim-Coleman-3adca5e3-7bac-4051-aab6-ed97de9508bd.yml`
   - `data/ut/retired/Kim-F-Coleman-53895be7-c7bb-482d-b812-f710b41282ce.yml`
-- `spencer` `cox`
-  - `data/ut/executive/Spencer-Cox-52dd3ff2-e7a2-458e-b8f1-797fdab69e4a.yml`
-  - `data/ut/retired/Spencer-J-Cox-9902bd44-c106-401d-bf97-88719ab8dd50.yml`
 
 ## va
 
@@ -1256,12 +1073,6 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `martine` `gulick`
   - `data/vt/legislature/Martine-Gulick-a1812863-f6a9-4ce2-8131-d701923dd507.yml`
   - `data/vt/retired/Martine-L-Gulick-ae0ecb9d-9899-484c-b634-2fd85a77eb9d.yml`
-- `phil` `scott`
-  - `data/vt/executive/Phil-Scott-f3e613ff-3cd6-4b2c-b268-f6460d029f05.yml`
-  - `data/vt/retired/Phil-B-Scott-575d9ad9-9340-407a-8824-e009f91061f9.yml`
-- `sarah` `copeland hanzas`
-  - `data/vt/executive/Sarah-L-Copeland-Hanzas-19d6cf01-f77c-4db7-8765-af838a00bc75.yml`
-  - `data/vt/retired/Sarah-Copeland-Hanzas-389f6327-715a-47b2-b833-9869bb69074f.yml`
 
 ## wa
 
@@ -1425,3 +1236,72 @@ Redistricting and chamber changes had left one record per seat; merged into the 
 - `hi` `josh` `green`: consolidated the retired Senate record (342ddd0b) into executive (c7e5e0d4), deleted retired file
 - `va` `ralph` `northam`: consolidated the retired Senate record (8214605b) into the retired governor record (dd95825c)
 - `wa` `steve` `hobbs`: consolidated the retired Senate record (14816361) into executive (4a203502), deleted retired file
+
+### IA merge, December 2026
+
+Redistricting and chamber moves had left one record per seat. Each pair shares the Iowa Legislature's `personID`; merged into the record with the latest service, with past terms filled in from the official service history (`https://www.legis.iowa.gov/legislators/legislator/legislatorAllYears?personID=<id>`):
+
+- `ia` `amy` `nielsen`: 14aced68 into 0ed1d7f1
+- `ia` `anne` `osmundson`: f7c967d7 into 5afd80c1
+- `ia` `bob` `kressig`: 5f79b082 into bdd055a7
+- `ia` `bobby` `kaufmann`: 96b02859 into 657c7d2d
+- `ia` `brian` `lohse`: 076d9aaa into e0d66082
+- `ia` `cherielynn` `westrich`: 5ef366c0 into f4803b48
+- `ia` `cindy` `winckler`: 70a12248 into 84279bc7
+- `ia` `dave` `jacoby`: 4c535bc4 into 55c46119
+- `ia` `dawn` `driscoll`: 20af7fbf into fe90f2b2
+- `ia` `dennis` `guth`: 306bac58 into 1e11235a
+- `ia` `eddie` `andrews`: 93b7c1cc into 258e0f31
+- `ia` `eric` `giddens`: 5d41736d into 83a23151
+- `ia` `eric` `gjerde`: bcc8455f into 8e424b53
+- `ia` `heather` `matson`: 79d03429 into ba713234
+- `ia` `herman` `quirmbach`: f1658c80 into d3b3bc8e
+- `ia` `jennifer` `konfrst`: f8a5dfc0 into 522b14b8
+- `ia` `john` `forbes`: 2f46318a into 0695ec27
+- `ia` `jon` `dunwell`: 273104f3 into 7a97018b
+- `ia` `lindsay` `james`: 5d24f3bc into 2f43be90
+- `ia` `ross` `wilburn`: 4c300623 into 068a7290
+- `ia` `shannon` `latham`: 15a5304e into 90ea16da
+
+### Resolved earlier, moved here December 2026
+
+These were fixed in the listed commits but never taken off the list above:
+
+- `ak` `mike` `dunleavy`: d4aca12d into retired 80f0f5f8 (513bc38c43)
+- `al` `mack` `butler`: 76f9d6ad into legislature 5071243c (544fb32337)
+- `al` `steve` `marshall`: e6931735 into executive 3636b6ed (513bc38c43)
+- `ar` `leslie` `rutledge`: 4c6b83dc into executive 29e6b6e2 (513bc38c43)
+- `ar` `tim` `griffin`: 48067475 into executive 99f67d4f (513bc38c43)
+- `co` `janice` `rich`: 45efea89 into legislature 2372415a (544fb32337)
+- `co` `julie` `mccluskie`: fd2cb73e into legislature 53facaaf (08f39c2a00)
+- `fl` `anne` `gerwig`: 4be11847 into retired ad877adf (544fb32337)
+- `fl` `kaylee` `tuck`: 7bf7d958 into legislature 43356d29 (544fb32337)
+- `fl` `lawrence` `mcclure`: 879b8e36 into retired 56263ea0 (544fb32337)
+- `fl` `linda` `chaney`: 02a076d1 into legislature 7d59a4fe (544fb32337)
+- `fl` `mike` `giallombardo`: 4815dd20 into legislature 9a44c892 (544fb32337)
+- `fl` `rosalind` `osgood`: ba43e456 into legislature 3194701f (96ce1ea772)
+- `fl` `wyman` `duggan`: 0cce8972 into retired 17ae3cd7 (544fb32337)
+- `ga` `scott` `hilton`: f80db73b into legislature 91abe321 (544fb32337)
+- `hi` `carol` `fukunaga`: 4376a049 into legislature ca85a087 (544fb32337)
+- `ia` `charlie` `mcclintock`: dc57bea2 into legislature 006bcadf (544fb32337)
+- `il` `kimberly` `du buclet`: c114c642 into legislature 3b2af944 (544fb32337)
+- `il` `mary` `edly-allen`: 4961384a into legislature 1a1cd310 (28cd958e3b)
+- `la` `regina` `barrow`: bcfc9c78 into legislature 8710f3da (7e2d1e5749)
+- `ma` `andrea` `campbell`: cda44699 into executive 4e8f36fb (513bc38c43)
+- `md` `mary-dulany` `james`: c0832fae into legislature 72a5c405 (0fe4c65eaf)
+- `mo` `mike` `parson`: 843925dc into retired 49049354 (ee8317d476)
+- `mo` `nick` `schroer`: 7ec31266 into legislature ecbee637 (325b522e11)
+- `mo` `travis` `fitzwater`: c9758b3c into retired 0889a1d5 (d5ec8deab8)
+- `mt` `forrest` `mandeville`: df07018c into legislature 40c484e9 (544fb32337)
+- `nd` `michael` `howe`: 7d98fdaa into executive 31c83885 (513bc38c43)
+- `ne` `merv` `riepe`: 8a0290ef into legislature 3c015cf9 (544fb32337)
+- `nh` `gary` `daniels`: 4c8ac73e into retired 281c916b (9db55d0f39)
+- `pa` `roni` `green`: 895e8c64 into legislature c3ad9b17 (544fb32337)
+- `ri` `gregg` `amore`: 2c07b2e1 into executive 18b9f6aa (513bc38c43)
+- `sd` `tim` `goodwin`: 4b767162 into legislature e12868fa (5d4cb14a65)
+- `tx` `george` `fuller`: f036e155 into retired 550916c8 (1fc4de4065)
+- `tx` `jane` `nelson`: dd120c8b into executive ff63d52e (513bc38c43)
+- `us` `marlin` `stutzman`: 21f03982 into legislature 75da3666 (5d4cb14a65)
+- `ut` `spencer` `cox`: 9902bd44 into executive 52dd3ff2 (ee8317d476)
+- `vt` `phil` `scott`: 575d9ad9 into executive f3e613ff (ee8317d476)
+- `vt` `sarah` `copeland hanzas`: 389f6327 into executive 19d6cf01 (513bc38c43)
