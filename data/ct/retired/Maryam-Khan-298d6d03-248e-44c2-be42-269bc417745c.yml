@@ -12,15 +12,13 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ct/government
   district: '5'
-  end_date: 2027-01-06
+  end_date: &id001 2026-12-27
 - start_date: 2027-01-06
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ct/government
   district: '2'
-offices:
-- classification: capitol
-  address: Room 5009, Legislative Office Building 300 Capitol Ave., Hartford, CT 06106
-  voice: 800-842-8267
+  end_date: *id001
+offices: []
 links:
 - url: https://www.cga.ct.gov/asp/CGABillStatus/CGAMemberBills.asp?dist_code=%27005%27&dist_name=005%20-%Khan,%Maryam
 - url: https://www.housedems.ct.gov/khan
