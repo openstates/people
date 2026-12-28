@@ -12,18 +12,13 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:il/government
   district: '26'
+  end_date: &id001 2026-12-27
 - start_date: 2023-01-11
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:il/government
   district: '51'
-  end_date: 2027-01-13
-offices:
-- classification: capitol
-  address: Room 242-W, Stratton Office Building, Springfield, IL 62706
-  voice: 217-782-3696
-- classification: district
-  address: 1252 W. NW Highway, Palatine, IL 60067
-  voice: 773-916-6553
+  end_date: *id001
+offices: []
 links:
 - url: https://ilga.gov/house/Rep.asp?GA=103&MemberID=3232
   note: homepage
