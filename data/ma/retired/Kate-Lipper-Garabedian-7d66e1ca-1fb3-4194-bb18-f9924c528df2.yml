@@ -12,15 +12,13 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ma/government
   district: Fifth Middlesex
+  end_date: &id001 2026-12-27
 - start_date: 2020-03-25
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ma/government
   district: 32nd Middlesex
-  end_date: 2027-01-06
-offices:
-- classification: capitol
-  address: Room 185, State House 24 Beacon St., Boston, MA 02133
-  voice: 617-722-2960
+  end_date: *id001
+offices: []
 links:
 - url: https://malegislature.gov/Legislators/Profile/KLG1
 other_names:
