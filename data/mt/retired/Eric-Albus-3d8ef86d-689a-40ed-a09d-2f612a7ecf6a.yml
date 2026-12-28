@@ -12,18 +12,13 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:mt/government
   district: '14'
+  end_date: &id001 2026-12-27
 - start_date: 2025-01-06
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:mt/government
   district: '28'
-  end_date: '2027-01-04'
-offices:
-- classification: capitol
-  address: Capitol Building, 1301 E. 6th Ave. P.O. Box 200500, Helena, MT 59620
-  voice: 406-444-4800
-- classification: district-mail
-  address: P.O. Box 289, Glasgow, MT 59230
-  voice: 406-648-7494
+  end_date: *id001
+offices: []
 links:
 - url: https://legislators.legmt.gov/#/legislator/186
 - url: https://www.legmt.gov/legislators/1293/
