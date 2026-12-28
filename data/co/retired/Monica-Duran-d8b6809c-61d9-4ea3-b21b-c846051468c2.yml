@@ -13,8 +13,9 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:co/government
   district: '22'
+  end_date: &id001 2026-12-27
 - start_date: 2023-01-09
-  end_date: 2027-01-11
+  end_date: *id001
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:co/government
   district: '23'
@@ -22,11 +23,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:co/government
   district: '24'
-offices:
-- classification: capitol
-  address: State Capitol Room 307, Colorado  Building 200 E. Colfax Ave., Denver,
-    CO 80203
-  voice: 303-866-5522
+offices: []
 links:
 - url: https://leg.colorado.gov/legislators/monica-duran
   note: homepage
