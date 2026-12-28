@@ -12,18 +12,13 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:mi/government
   district: '23'
+  end_date: &id001 2026-12-27
 - start_date: 2023-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:mi/government
   district: '54'
-  end_date: 2027-01-01
-offices:
-- classification: capitol
-  address: Room N-988, Anderson House Office Building 124 N. Capitol Ave., Lansing,
-    MI 48933
-  voice: 517-373-1771
-- classification: capitol-mail
-  address: House Office Building P.O. Box 30014, Lansing, MI 48909
+  end_date: *id001
+offices: []
 links:
 - url: https://gophouse.org/member/RepDonniSteele/posts
 other_names:
