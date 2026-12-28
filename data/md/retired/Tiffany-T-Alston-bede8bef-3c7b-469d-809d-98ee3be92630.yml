@@ -12,20 +12,18 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:md/government
   district: '24'
+  end_date: &id001 2026-12-27
 - start_date: 2023-01-11
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:md/government
   district: '24'
-  end_date: 2027-01-13
+  end_date: *id001
 - start_date: 2011-01-12
   end_date: 2012-10-09
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:md/government
   district: '24'
-offices:
-- classification: capitol
-  address: Room 219, Lowe House Office Building 6 Bladen St., Annapolis, MD 21401
-  voice: 410-841-3139
+offices: []
 links:
 - url: https://mgaleg.maryland.gov/mgawebsite/Members/Details/alston01
 - url: https://www.msa.md.gov/msa/mdmanual/06hse/html/msa15348.html
