@@ -12,8 +12,9 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:az/government
   district: '12'
+  end_date: &id001 2026-12-27
 - start_date: 2023-01-09
-  end_date: 2027-01-11
+  end_date: *id001
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:az/government
   district: '12'
