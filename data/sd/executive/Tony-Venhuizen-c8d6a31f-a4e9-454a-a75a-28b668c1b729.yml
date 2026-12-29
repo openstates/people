@@ -14,7 +14,11 @@ roles:
   district: '13'
   end_date: 2025-02-03
 - start_date: '2025-01-30'
-  end_date: '2027-01-06'
+  end_date: '2027-01-04'
+  type: lt_governor
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+- start_date: '2027-01-04'
+  end_date: '2031-01-06'
   type: lt_governor
   jurisdiction: ocd-jurisdiction/country:us/state:sd/government
 offices:
@@ -30,6 +34,8 @@ other_names:
 - name: T. Venhuizen
 - name: Venhuizen, T.
 sources:
+- url: https://www.sdpb.org/elections/2026-11-03/ap-rhoden-wins-south-dakota-gubernatorial-race
+- url: https://sdlegislature.gov/Statutes/3-1-2
 - url: https://ballotpedia.org/Tony_Venhuizen
 - url: https://sdlegislature.gov/Legislators/Profile/4465/Detail
 - url: https://sdlegislature.gov/Legislators/Profile/4569/Detail
