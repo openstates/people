@@ -3,13 +3,29 @@ name: Kristi Noem
 given_name: Kristi
 family_name: Noem
 birth_date: 1971-11-30
+image: http://legis.state.sd.us/sessions/2009/noem.jpg
 party:
 - name: Republican
 roles:
-- start_date: '2019-01-05'
-  end_date: '2025-01-25'
+- start_date: 2023-01-07
+  end_date: 2025-01-25
   type: governor
   jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  end_reason: Resigned
+- start_date: 2019-01-05
+  end_date: 2023-01-07
+  type: governor
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+- start_date: 2009-01-05
+  end_date: 2011-01-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '6'
+- start_date: 2007-01-01
+  end_date: 2009-01-05
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '6'
 offices:
 - classification: capitol
   address: 500 East Capitol Avenue; Pierre, SD 57501
@@ -21,5 +37,16 @@ links:
   note: webform
 ids:
   twitter: govkristinoem
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/8e08e266-1113-4cce-9c78-a8ee68332a74
+- scheme: legacy_openstates
+  identifier: SDL000076
 sources:
 - url: https://governor.sd.gov/
+- url: http://legis.state.sd.us/sessions/2010/MemberDetail.aspx?Member=19
+- url: https://sdlegislature.gov/Historical/Legislator/Profile/3775
+- url: https://sdlegislature.gov/api/SessionMembers/Session/61
+- url: https://en.wikipedia.org/wiki/List_of_governors_of_South_Dakota
+- url: https://wnax.com/news/180081-sd-governor-kristi-noem-inaugurated-for-the-second-time/
+- url: https://www.brookingsregister.com/2025/01/28/rhoden-officially-takes-governors-oath-in-south-dakota/

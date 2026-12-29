@@ -2,630 +2,29 @@
 
 Generated from `.github/scripts/check_duplicate_people.py` duplicate identity rule: within a state, two person files are duplicates when normalized `given_name` and `family_name` match.
 
-- States with duplicates: `52`
-- Duplicate name groups: `422`
-- Files involved: `852`
+- States with duplicates: `7`
+- Duplicate name groups: `9`
+- Files involved: `18`
 
 Resolution convention: when a duplicate group is fixed, move the whole group under a `## Resolved` section at the bottom with the resolving PR number. This keeps unresolved groups easy to scan while preserving cleanup history for coordination.
 
-## ak
-
-- `kevin` `meyer`
-  - `data/ak/retired/Kevin-Meyer-d3a387fa-c0b9-4022-a8b4-a26ebc9e7fa3.yml`
-  - `data/ak/retired/Kevin-Meyer-ef900e86-8c72-426a-8a78-1d47e5122367.yml`
-- `mike` `dunleavy`
-  - `data/ak/retired/Mike-Dunleavy-80f0f5f8-976d-427b-b980-ce3a23a23e84.yml`
-  - `data/ak/retired/Mike-Dunleavy-d4aca12d-41ed-411d-a25a-feb29b688c06.yml`
-
-## al
-
-- `jack` `williams`
-  - `data/al/legislature/Jack-W-Williams-a7e333c5-03f2-4343-9981-956bcc1ea38e.yml`
-  - `data/al/retired/Jack-Williams-e383fc29-5212-42d3-bc76-46dd93bf3e6f.yml`
-- `mack` `butler`
-  - `data/al/legislature/Mack-Butler-5071243c-3e2d-4acb-ac8d-0d3a8af3eb8a.yml`
-  - `data/al/retired/Mack-Butler-76f9d6ad-f147-4913-b011-3f52e1105f77.yml`
-- `steve` `marshall`
-  - `data/al/executive/Steve-Marshall-3636b6ed-56b0-44bb-97b8-dee266b6d9c8.yml`
-  - `data/al/executive/Steve-Marshall-e6931735-4601-485b-b62d-c88b01a5c93a.yml`
-
-## ar
-
-- `ashley` `hudson`
-  - `data/ar/legislature/Ashley-Hudson-0e0e799b-70de-4472-b289-4a0c2aba3a26.yml`
-  - `data/ar/retired/Ashley-Hudson-1099474b-8219-43f8-a71e-1ff9bd1efe5f.yml`
-- `brian` `evans`
-  - `data/ar/legislature/Brian-S-Evans-a1614a7c-f5f0-4fe1-a2b1-c8390e4bf106.yml`
-  - `data/ar/retired/Brian-S-Evans-844b8ab2-d68c-4aa6-9b98-647b2c380e0a.yml`
-- `carol` `dalby`
-  - `data/ar/legislature/Carol-Dalby-247b430e-d46a-474a-87bc-24d03c636fd8.yml`
-  - `data/ar/retired/Carol-Dalby-495926c5-ea19-4140-9c7b-2a67cc5cdc50.yml`
-- `clint` `penzo`
-  - `data/ar/legislature/Clint-Penzo-6c773215-c5d7-4039-bcb2-d2abe9053e39.yml`
-  - `data/ar/retired/Clint-Penzo-73f7d9f8-e8fc-448d-939e-683dd0d49669.yml`
-- `danny` `watson`
-  - `data/ar/retired/Danny-Watson-4e317d99-bb6f-45ea-a9fc-802b463edce6.yml`
-  - `data/ar/retired/Danny-Watson-6dbac93f-c202-42a6-bd91-87baf5c1bb86.yml`
-- `dave` `wallace`
-  - `data/ar/legislature/David-Wallace-f009d442-b840-4308-b48e-f38591e5d0d4.yml`
-  - `data/ar/retired/Dave-Wallace-01055e2b-ca1d-48a0-9351-ca596bf812de.yml`
-- `gary` `stubblefield`
-  - `data/ar/retired/Gary-Stubblefield-616dd7e2-7ff0-4577-9857-c395a31008d8.yml`
-  - `data/ar/retired/Gary-Stubblefield-b4087806-94ad-43fd-b4a1-31a4f923bf2f.yml`
-- `george b.` `mcgill`
-  - `data/ar/retired/George-B-McGill-3e9324f3-ad4a-4c41-8925-e2b8a41760d8.yml`
-  - `data/ar/retired/George-B-McGill-b9437b92-b4d8-46ad-b647-3afa508b502d.yml`
-- `grant` `hodges`
-  - `data/ar/retired/Grant-Hodges-62260ac2-8904-4532-9eb8-a5c13b6eddc1.yml`
-  - `data/ar/retired/Grant-Hodges-fffc4c69-eca0-47c2-81b0-1f7c7a60f07f.yml`
-- `greg` `hines`
-  - `data/ar/municipalities/Greg-Hines-4a61afcc-83c3-459d-8e03-03bfbb68a5c8.yml`
-  - `data/ar/retired/Greg-Hines-913ca0fb-8255-4973-9b96-f65abdbe8a4a.yml`
-- `jay` `richardson`
-  - `data/ar/legislature/Jay-Richardson-65961429-87cb-4c8c-b9c9-006622ea63c7.yml`
-  - `data/ar/retired/Jay-Richardson-2e8688ce-44eb-4d59-8cd1-ce47a4582fa9.yml`
-- `jimmy` `hickey`
-  - `data/ar/legislature/Jimmy-Hickey-Jr-c083823a-b0f6-43dd-87b9-f1f398b84a00.yml`
-  - `data/ar/retired/Jimmy-Hickey-Jr-58934086-405c-4944-a679-d2631b596af9.yml`
-- `jon` `eubanks`
-  - `data/ar/legislature/Jon-S-Eubanks-3220c1b9-f133-47fa-8ef9-9944493fbb2c.yml`
-  - `data/ar/retired/Jon-S-Eubanks-d6eb5613-d3b5-4cdc-80c4-22c2b5e031d0.yml`
-- `josh` `miller`
-  - `data/ar/retired/Josh-Miller-ad87b082-c8f3-4ad3-9051-4f765b4836b6.yml`
-  - `data/ar/retired/Josh-Miller-c3c73d2f-7c05-4f6a-99d2-e3500dce2c76.yml`
-- `justin` `gonzales`
-  - `data/ar/legislature/Justin-Gonzales-96dbbbb4-8a04-42bc-a553-e178d47ce838.yml`
-  - `data/ar/retired/Justin-Gonzales-71773db4-6549-42b9-a88b-a76990ae4e99.yml`
-- `keith` `brooks`
-  - `data/ar/legislature/Keith-Brooks-d4c881c3-3d11-4cc4-a40d-64d3d0e11c60.yml`
-  - `data/ar/retired/Keith-Brooks-421c662e-d0d6-41af-b440-4aa59260a606.yml`
-- `lane` `jean`
-  - `data/ar/legislature/Lane-Jean-e04b2e49-1a8c-46e5-b9fc-c23d35e10393.yml`
-  - `data/ar/retired/Lane-Jean-b68672f5-0505-420c-bd07-3ab440c3c9c8.yml`
-- `lee` `johnson`
-  - `data/ar/legislature/Lee-Johnson-4a794d08-4a71-424a-a17d-d35af3c979ae.yml`
-  - `data/ar/retired/Lee-Johnson-3e79119d-2d88-484c-b20e-0f47213a42f0.yml`
-- `les` `eaves`
-  - `data/ar/legislature/Les-D-Eaves-7d85c10d-346f-4c4f-a4e5-470799f7b21c.yml`
-  - `data/ar/retired/Les-Eaves-e0974602-c00a-4a98-9377-a2ed444d5acd.yml`
-- `leslie` `rutledge`
-  - `data/ar/executive/Leslie-Rutledge-29e6b6e2-82fc-48f8-9177-96b1ec30a2a6.yml`
-  - `data/ar/executive/Leslie-Rutledge-4c6b83dc-b4d7-4202-aee3-76fdd2d6575e.yml`
-- `rick` `mcclure`
-  - `data/ar/legislature/Rick-McClure-9b76655d-a7c5-474d-8a35-5a30e8bf9d3a.yml`
-  - `data/ar/retired/Rick-McClure-bcd154e4-75dc-4b86-9605-dac8ada6cf6b.yml`
-- `ricky` `hill`
-  - `data/ar/legislature/Ricky-Hill-faf89935-181a-4d19-9e4b-dce4657d4d3a.yml`
-  - `data/ar/retired/Ricky-Hill-24a31239-d467-46e5-931a-c1faea5fd5d1.yml`
-- `ron` `mcnair`
-  - `data/ar/legislature/Ron-McNair-c45493e9-afbd-4f5e-bb69-e6caed58936a.yml`
-  - `data/ar/retired/Ron-McNair-dd44b7ab-309f-4cdd-810a-1446d4171f35.yml`
-- `sonia` `barker`
-  - `data/ar/legislature/Sonia-Eubanks-Barker-bd3c22f6-b1b5-4089-b03b-f8198ca843a2.yml`
-  - `data/ar/retired/Sonia-Eubanks-Barker-ca6b1551-7881-419c-bc8b-176a3fb66ac4.yml`
-- `stephanie` `flowers`
-  - `data/ar/legislature/Stephanie-Flowers-536c6536-294f-499b-a261-120a685297f0.yml`
-  - `data/ar/retired/Stephanie-Flowers-8d8f904b-b0e6-4b48-8945-313ab3e3cd59.yml`
-- `tim` `griffin`
-  - `data/ar/executive/Tim-Griffin-48067475-c8df-4956-8390-efd0b389af34.yml`
-  - `data/ar/executive/Tim-Griffin-99f67d4f-c181-46a8-b7a9-4b45ada32c50.yml`
-- `tony` `furman`
-  - `data/ar/legislature/Tony-Furman-55779b79-fd86-4991-882f-05819d80a87d.yml`
-  - `data/ar/retired/Tony-Furman-29f5644d-c2f0-47a1-af09-90d778bccd7b.yml`
-
-## ca
-
-- `aja` `brown`
-  - `data/ca/retired/Aja-Brown-2bb63001-991e-4262-9b5f-111ad2f33881.yml`
-  - `data/ca/retired/Aja-Brown-7451e00b-d236-492e-8049-224cc4b600f2.yml`
-- `bill` `zimmerman`
-  - `data/ca/municipalities/Bill-Zimmerman-3990341b-18c1-4974-b9f1-4e4c35e8b2e2.yml`
-  - `data/ca/retired/Bill-Zimmerman-bb6e1e33-cab7-4a3c-949e-a5ded8b3dce4.yml`
-- `blanca` `pacheco`
-  - `data/ca/legislature/Blanca-Pacheco-f2ba8154-6bf3-4e5e-af05-9412e2a189f2.yml`
-  - `data/ca/retired/Blanca-Pacheco-5af955d4-de39-4032-81f6-2e8f735780e3.yml`
-- `cameron` `smyth`
-  - `data/ca/municipalities/Cameron-Smyth-16e1cf9c-fde6-4a0a-bfbe-8bea180eca63.yml`
-  - `data/ca/retired/Cameron-Smyth-0cc78336-41e4-4699-837d-8e12b7b7ffaa.yml`
-  - `data/ca/retired/Cameron-Smyth-882872bc-9b00-4bc0-9046-c8e5c8ad7488.yml`
-- `carol` `dutra-vernaci`
-  - `data/ca/municipalities/Carol-Dutra-Vernaci-611c6cfe-bc70-4f7e-bca1-b0a48579a132.yml`
-  - `data/ca/retired/Carol-Dutra-Vernaci-40737603-029c-4a1b-a295-c7a73450b4c4.yml`
-- `darrell` `steinberg`
-  - `data/ca/retired/Darrell-Steinberg-9a11af5e-84e1-445b-b1db-5f9a431e9dc2.yml`
-  - `data/ca/retired/Darrell-Steinberg-b16c60c3-a356-48c5-88b9-29adaa61cabf.yml`
-- `ellen` `kamei`
-  - `data/ca/municipalities/Ellen-Kamei-6650db22-2b43-43f5-833e-7ebbcb4d119f.yml`
-  - `data/ca/retired/Ellen-Kamei-452427e0-1e49-4896-a624-8c6a69b69707.yml`
-- `fred` `smith`
-  - `data/ca/retired/Fred-Smith-a84ec045-cd5b-4fd5-b3ed-b995051a1b32.yml`
-  - `data/ca/retired/Fred-Smith-bd739820-92a9-4e19-905e-25dea37e2d29.yml`
-- `heidi` `harmon`
-  - `data/ca/retired/Heidi-Harmon-3d7703c6-e657-4d05-b7e3-5e1e25b03821.yml`
-  - `data/ca/retired/Heidi-Harmon-7b4b7067-c6de-4cb1-bed2-810a3208450c.yml`
-- `joe` `vinatieri`
-  - `data/ca/municipalities/Joe-Vinatieri-a21dba70-98c4-423b-98d5-663a490c3940.yml`
-  - `data/ca/retired/Joe-Vinatieri-3ab695b7-a4f3-4b14-9742-3b2023daff2f.yml`
-- `keith l.` `mashburn`
-  - `data/ca/retired/Keith-L-Mashburn-30a05a33-33f2-4c49-9f01-8c7f53c56d0b.yml`
-  - `data/ca/retired/Keith-L-Mashburn-620b158c-0118-4da8-8153-5e91e5b40f24.yml`
-- `kevin` `mccarty`
-  - `data/ca/municipalities/Kevin-McCarty-8b3e796b-da8d-43a0-82f8-464f139a2758.yml`
-  - `data/ca/retired/Kevin-McCarty-723bd312-e1c3-490c-9a8c-65388f834092.yml`
-- `l. dennis` `michael`
-  - `data/ca/municipalities/L-Dennis-Michael-f2d123d9-dbf7-497f-b9ba-d2c4271c1a2f.yml`
-  - `data/ca/retired/L-Dennis-Michael-41e4c4fa-defb-4a97-b431-6512e3de0939.yml`
-- `larry` `klein`
-  - `data/ca/municipalities/Larry-Klein-a1f5352b-ce24-4d32-9a4d-34741d047b1a.yml`
-  - `data/ca/retired/Larry-Klein-39f44874-07b8-4a5c-a3fc-e42c27d535d9.yml`
-- `mary` `salas`
-  - `data/ca/retired/Mary-Salas-d9305e9b-4ceb-42e8-bcb1-75cb77d81dac.yml`
-  - `data/ca/retired/Mary-Salas-eae08829-2f0b-4b6b-a305-a01b2fda7048.yml`
-- `maryann` `edwards`
-  - `data/ca/retired/Maryann-Edwards-08de737a-6043-4b60-bbe4-f1b43a450e51.yml`
-  - `data/ca/retired/Maryann-Edwards-0fed44d2-48db-4fcf-8d3d-4ed6b5247cd4.yml`
-- `roger` `niello`
-  - `data/ca/legislature/Roger-W-Niello-ee85bc79-20ee-4046-905e-ad797995fa41.yml`
-  - `data/ca/retired/Roger-Niello-917e90ed-3ac1-4ee9-a143-789ad0cf5e72.yml`
-- `susan m.` `landry`
-  - `data/ca/retired/Susan-M-Landry-1c4e63bd-84a8-4196-9395-4a20efe21d7f.yml`
-  - `data/ca/retired/Susan-M-Landry-f7853ff4-5f48-49cf-a644-9ee037391e05.yml`
-- `tim` `mcgallian`
-  - `data/ca/retired/Tim-McGallian-8838356e-a58a-4830-9423-85a994d98cb8.yml`
-  - `data/ca/retired/Tim-McGallian-cc2b6524-896e-4eb0-926f-b1bab5603795.yml`
-
 ## co
 
-- `dafna` `michaelson jenet`
-  - `data/co/retired/Dafna-Michaelson-Jenet-3818c80e-ca06-40d5-be21-ae570f6a21b5.yml`
-  - `data/co/retired/Dafna-Michaelson-Jenet-a37712a4-bcbe-4179-83c7-ab0574fccedc.yml`
-- `janice` `rich`
-  - `data/co/legislature/Janice-Rich-2372415a-2aea-4423-8a3a-bed2d40493a6.yml`
-  - `data/co/retired/Janice-Rich-45efea89-1f3a-497d-8963-37d9f9d1281f.yml`
-- `jeni` `arndt`
-  - `data/co/municipalities/Jeni-Arndt-a5d3543a-a959-4e35-937d-a82fa5ebb479.yml`
-  - `data/co/retired/Jeni-James-Arndt-e058cefb-c8bb-4251-947a-f0af071dfe02.yml`
-- `joseph` `salazar`
-  - `data/co/retired/Joseph-A-Salazar-2a7df723-73e9-431c-94a2-a646bfcd1e0c.yml`
-  - `data/co/retired/Joseph-Salazar-47348619-f5e3-494f-bf03-f6a6248e28ef.yml`
-- `julie` `mccluskie`
-  - `data/co/legislature/Julie-McCluskie-53facaaf-5673-4c76-b15a-6b5061965ae1.yml`
-  - `data/co/retired/Julie-McCluskie-fd2cb73e-2c46-4009-932b-d235f24fc442.yml`
-- `leroy` `garcia`
-  - `data/co/retired/Leroy-Garcia-6aa0113f-e293-4be5-b0e2-715581e84878.yml`
-  - `data/co/retired/Leroy-M-Garcia-ce857cd8-6a5f-4bf7-8faa-58a4a858e253.yml`
 - `michael` `johnston`
   - `data/co/municipalities/Mike-Johnston-3b5c8213-a8a7-474b-903f-f5d67e75c4bc.yml`
   - `data/co/retired/Michael-Johnston-e34bdf69-f45e-4fcd-8ece-f3e942b7b40b.yml`
-- `perry` `will`
-  - `data/co/retired/Perry-Will-221d86f6-e78f-4381-8826-e48451a8a97f.yml`
-  - `data/co/retired/Perry-Will-c4686ac9-e2d6-454a-b101-d33b9f32255f.yml`
-- `tom` `sullivan`
-  - `data/co/legislature/Tom-Sullivan-dc9056b8-fb9c-4a66-99b8-210acce64bff.yml`
-  - `data/co/retired/Tom-Sullivan-7a09a2fa-0249-4751-8dd1-caa100395438.yml`
-- `tony` `exum`
-  - `data/co/legislature/Tony-Exum-473bd095-778d-4418-8e61-96a2b8005c8e.yml`
-  - `data/co/retired/Tony-Exum-a7c5f656-26d8-4ad1-bef4-24bb2d667964.yml`
-
-## ct
-
-- `brenda l.` `kupchick`
-  - `data/ct/municipalities/Brenda-L-Kupchick-d799c3ad-6665-45be-b4d8-6784ad72849a.yml`
-  - `data/ct/retired/Brenda-L-Kupchick-d9f16dc8-f123-451a-a1cf-191706553a25.yml`
-- `james` `maroney`
-  - `data/ct/legislature/James-J-Maroney-f37ce303-e106-4972-b453-4287b7915762.yml`
-  - `data/ct/retired/James-Maroney-71aa6702-6b26-45d5-8101-e30a6b36b6b2.yml`
-- `len` `suzio`
-  - `data/ct/retired/Len-Suzio-Jr-dfa7d6da-abfd-48b2-b6fc-ea76a31cd616.yml`
-  - `data/ct/retired/Len-Suzio-f07d1ea1-34a5-4a50-ab43-c77a7843eabe.yml`
-- `marilyn` `moore`
-  - `data/ct/retired/Marilyn-Moore-8d113751-6123-4181-a3a7-eb5c3c9e70e5.yml`
-  - `data/ct/retired/Marilyn-V-Moore-41d83b98-d5ab-48db-b847-3a3e08194b4c.yml`
-
-## dc
-
-- `robert` `white`
-  - `data/dc/legislature/Robert-C-White-Jr-07b9c384-a232-40d5-b445-61db9e4bb65b.yml`
-  - `data/dc/retired/Robert-White-039d6153-d791-42ff-9fb1-3326c4565c53.yml`
-
-## de
-
-- `earl g.` `jaques`
-  - `data/de/retired/Earl-G-Jaques-5ed571c2-c769-4a1e-8ea9-8c5c77d4cf73.yml`
-  - `data/de/retired/Earl-G-Jaques-Jr-107bd04c-d4e1-4b41-86f2-bfd8dbcdabf3.yml`
 
 ## fl
 
-- `anne` `gerwig`
-  - `data/fl/legislature/Anne-Gerwig-ad877adf-e8f2-4f31-bdd2-38a6aaf74884.yml`
-  - `data/fl/municipalities/Anne-Gerwig-4be11847-f457-4852-bcfd-bd6b2c62c448.yml`
-- `bruce` `antone`
-  - `data/fl/legislature/Bruce-Hadley-Antone-617888c1-3369-49cd-a264-18ab663d2e8a.yml`
-  - `data/fl/retired/Bruce-Antone-46ab1d9a-c958-4fa8-b26d-512195838adb.yml`
-- `bryan` `nelson`
-  - `data/fl/retired/Bryan-Nelson-98d5c583-a6d0-45b4-93ca-864ce2ad6028.yml`
-  - `data/fl/retired/Bryan-Nelson-c9b86ba5-1c9e-4d70-a047-31c1eacda961.yml`
-- `cord` `byrd`
-  - `data/fl/executive/Cord-Byrd-bf19e4db-85d0-4b4e-a980-e30d84905d8a.yml`
-  - `data/fl/retired/Cord-Byrd-52b678b9-cb9c-4e65-bd81-32bc7c2bdf0c.yml`
-- `heather` `fitzenhagen`
-  - `data/fl/retired/Heather-Dawes-Fitzenhagen-86feda61-2f70-4018-bc3a-2500807a3d64.yml`
-  - `data/fl/retired/Heather-Fitzenhagen-737bedf7-ea9c-4177-bfd9-98e3b72af927.yml`
-- `holly` `raschein`
-  - `data/fl/retired/Holly-Merrill-Raschein-5e7307f2-2223-45f2-9ab2-f21bbe19ae4d.yml`
-  - `data/fl/retired/Holly-Raschein-788fd221-0fed-4b4f-a646-da55bb57625d.yml`
-- `jeff` `clemens`
-  - `data/fl/retired/Clemens-Jeff-a5324bcf-40f6-4dac-af52-a9d37e666b5f.yml`
-  - `data/fl/retired/Jeff-Clemens-89b85b1c-d734-4ecf-9d09-f61c5bece4d6.yml`
-- `joe` `negron`
-  - `data/fl/retired/Joe-Negron-401f6e59-730d-45c5-900c-f4cc73468fb4.yml`
-  - `data/fl/retired/Joe-Negron-826d9906-3894-49ea-a397-ebb7b8fb489e.yml`
-- `john` `rees`
-  - `data/fl/municipalities/John-Rees-9425b1d1-9155-442a-805f-45ec65b66f56.yml`
-  - `data/fl/retired/John-Rees-b72eb120-6327-400e-b5e0-71c83a15c810.yml`
-- `kathleen` `passidomo`
-  - `data/fl/legislature/Kathleen-Passidomo-ae123d54-1076-49b2-84f9-2897b7d60ebd.yml`
-  - `data/fl/retired/Kathleen-C-Passidomo-d360a7bc-12c0-48ba-896e-0c01d306d2dd.yml`
-- `kaylee` `tuck`
-  - `data/fl/legislature/Kaylee-Tuck-43356d29-3396-423e-9286-f7bd1e52ebde.yml`
-  - `data/fl/retired/Kaylee-Tuck-7bf7d958-fabd-430b-9326-97586b0c0880.yml`
-- `lawrence` `mcclure`
-  - `data/fl/legislature/Lawrence-McClure-56263ea0-3c5c-45cb-998d-ac7cf8db5446.yml`
-  - `data/fl/retired/Lawrence-McClure-879b8e36-473e-4e72-b1c2-f95be96f1cc0.yml`
-- `linda` `chaney`
-  - `data/fl/legislature/Linda-Chaney-7d59a4fe-d0f1-43a8-93b4-bcd3b7fe5b4e.yml`
-  - `data/fl/retired/Linda-Chaney-02a076d1-b8da-4eb5-8fde-1dc0408cc36a.yml`
 - `mike` `beltran`
   - `data/fl/retired/Mike-Beltran-4f45bda8-a133-43a3-aa11-6c80833a7521.yml`
   - `data/fl/retired/Mike-Beltran-5cd475cc-449f-481e-9e65-97f3a2352556.yml`
-- `mike` `giallombardo`
-  - `data/fl/legislature/Mike-Giallombardo-9a44c892-cd4a-452b-88cb-435e8ece8d82.yml`
-  - `data/fl/retired/Mike-Giallombardo-4815dd20-5f86-4af4-a8a5-44878855e734.yml`
 - `randy` `fine`
   - `data/fl/retired/Randy-Fine-24414448-9244-4c72-bf3f-1930103b746d.yml`
   - `data/fl/retired/Randy-Fine-4f34e436-9669-41ba-8469-eff589b84943.yml`
-- `rick` `kriseman`
-  - `data/fl/retired/Rick-Kriseman-18a7fdec-d2a6-42ff-9efa-dc5c98b698e9.yml`
-  - `data/fl/retired/Rick-Kriseman-19812604-9a24-4f98-a697-07dc2bd5a885.yml`
-- `rosalind` `osgood`
-  - `data/fl/legislature/Rosalind-Osgood-3194701f-dfa8-40e9-9081-56aa20c63f6e.yml`
-  - `data/fl/retired/Rosalind-Osgood-ba43e456-b4d3-408d-aeba-d4b7482dacd0.yml`
-- `shelly` `petrolia`
-  - `data/fl/municipalities/Shelly-Petrolia-b488f0f6-6eae-4692-ab6b-1174ba4db708.yml`
-  - `data/fl/retired/Shelly-Petrolia-a1f473a5-5c79-45a4-9c92-cc0b58875c73.yml`
-- `tim` `pospichal`
-  - `data/fl/retired/Tim-Pospichal-1eb9840d-381f-4d8a-a519-b1f08db85cd8.yml`
-  - `data/fl/retired/Tim-Pospichal-b1f95762-0dca-49e2-9c0c-269d7f77787c.yml`
-- `tracy` `upchurch`
-  - `data/fl/retired/Tracy-Upchurch-3cc073f5-b233-4818-bba4-47fc42aef4a9.yml`
-  - `data/fl/retired/Tracy-Upchurch-6e94b96d-61e8-45ca-b615-21df0dfd0a27.yml`
-- `wyman` `duggan`
-  - `data/fl/legislature/Wyman-Duggan-17ae3cd7-1aa0-44b4-baab-ed839b6776a6.yml`
-  - `data/fl/retired/Wyman-Duggan-0cce8972-cfe4-44c3-90d2-65596f073d15.yml`
-
-## ga
-
-- `derrick` `jackson`
-  - `data/ga/legislature/Derrick-Jackson-9046fcb2-f3eb-4233-bd92-32c94e60f9df.yml`
-  - `data/ga/retired/Derrick-Jackson-9c6d1032-c14f-4b57-90df-eaa1273cc336.yml`
-- `doug` `stoner`
-  - `data/ga/retired/Doug-Stoner-1bb829c7-7da3-4e9e-87f4-0f3a9b72bf8a.yml`
-  - `data/ga/retired/Doug-Stoner-52457c0b-9f25-469e-958c-30327af42ee1.yml`
-- `hardie` `davis`
-  - `data/ga/retired/Hardie-Davis-37cb3792-8cbd-466c-9fb6-b71176b05955.yml`
-  - `data/ga/retired/Hardie-Davis-Jr-659265e0-be6b-4a02-8a56-b61aa967fda4.yml`
-- `scott` `hilton`
-  - `data/ga/legislature/Scott-Hilton-91abe321-5ea4-4f17-b8d8-573d7cb913e6.yml`
-  - `data/ga/retired/Scott-Hilton-f80db73b-f8c4-48e0-ac57-9b22912f40c0.yml`
-- `van` `johnson`
-  - `data/ga/municipalities/Van-Johnson-7037800c-02c2-4ce2-bd71-9ec5f1d8b817.yml`
-  - `data/ga/municipalities/Van-R-Johnson-II-31ddbce1-fe21-4dc6-a741-47a145ff3148.yml`
-
-## hi
-
-- `carol` `fukunaga`
-  - `data/hi/legislature/Carol-Fukunaga-ca85a087-4a1f-450b-9386-11c13eb8c280.yml`
-  - `data/hi/retired/Carol-Fukunaga-4376a049-b7c6-411b-ae73-c7e5532f1bca.yml`
-- `james kunane` `tokioka`
-  - `data/hi/retired/James-Kunane-Tokioka-c2096cdc-d6cd-4d6a-98eb-4276e0389386.yml`
-  - `data/hi/retired/James-Kunane-Tokioka-d9351eed-1650-4caf-b96f-3683f91c0633.yml`
-- `linda` `ichiyama`
-  - `data/hi/legislature/Linda-Ichiyama-546ef7bf-9015-4a09-b8d3-f37fd87ed97f.yml`
-  - `data/hi/retired/Linda-Ichiyama-f263427a-454f-46b6-ba94-2e05fe82e802.yml`
-- `mike` `gabbard`
-  - `data/hi/legislature/Mike-Gabbard-9f87e7d6-a307-45ab-b384-96a8599dab56.yml`
-  - `data/hi/retired/Mike-Gabbard-926b2548-5882-4163-9dcd-317ff923698d.yml`
-- `richard` `creagan`
-  - `data/hi/retired/Richard-Creagan-0e1a9a28-2ae6-428b-a64c-c4dd2994e35a.yml`
-  - `data/hi/retired/Richard-P-Creagan-b8877741-38eb-417e-be87-7a7ae5baa984.yml`
-- `sam` `kong`
-  - `data/hi/legislature/Sam-Satoru-Kong-cbf4fe33-42cf-41c2-b689-5e4c0ff150f6.yml`
-  - `data/hi/retired/Sam-Kong-ba497986-3d54-48f6-85c2-fa1a87b17a1e.yml`
-
-## ia
-
-- `amy` `nielsen`
-  - `data/ia/legislature/Amy-Nielsen-0ed1d7f1-1471-4055-b674-582bf19c28b3.yml`
-  - `data/ia/retired/Amy-Nielsen-14aced68-fa51-4bb7-8f79-ae7996e55fa2.yml`
-- `anne` `osmundson`
-  - `data/ia/retired/Anne-Osmundson-5afd80c1-3f96-4ccc-92b1-19bc26d72f4e.yml`
-  - `data/ia/retired/Anne-Osmundson-f7c967d7-bd1b-4cd6-aa35-dfbf0966b382.yml`
-- `bob` `kressig`
-  - `data/ia/legislature/Bob-Kressig-bdd055a7-677f-4df3-ba42-72c09d75a2ad.yml`
-  - `data/ia/retired/Bob-Kressig-5f79b082-fcb1-431d-98ad-27150167210d.yml`
-- `bobby` `kaufmann`
-  - `data/ia/legislature/Bobby-Kaufmann-657c7d2d-2444-4809-93fb-d1701d77f528.yml`
-  - `data/ia/retired/Bobby-Kaufmann-96b02859-9182-4192-8e4c-e8be15cb4002.yml`
-- `brian` `lohse`
-  - `data/ia/legislature/Brian-K-Lohse-e0d66082-fd49-47ff-acd7-2f8106bc9837.yml`
-  - `data/ia/retired/Brian-K-Lohse-076d9aaa-b357-4f27-aa57-05bb3c8f2075.yml`
-- `charlie` `mcclintock`
-  - `data/ia/legislature/Charlie-McClintock-006bcadf-1173-4661-a28e-25fbf1a5c423.yml`
-  - `data/ia/retired/Charlie-McClintock-dc57bea2-1861-4006-bc0a-bcc9eb4d2826.yml`
-- `cherielynn` `westrich`
-  - `data/ia/legislature/Cherielynn-Westrich-f4803b48-80d4-43aa-86cd-fe78d268e77a.yml`
-  - `data/ia/retired/Cherielynn-Westrich-5ef366c0-449c-4bfe-9631-275cd0a894d0.yml`
-- `cindy` `winckler`
-  - `data/ia/legislature/Cindy-Winckler-84279bc7-04df-475e-8d6f-9f9703c73101.yml`
-  - `data/ia/retired/Cindy-Winckler-70a12248-3bd4-4bd9-9028-004fb34f3191.yml`
-- `dave` `jacoby`
-  - `data/ia/legislature/David-Jacoby-55c46119-e6fa-4b22-ade6-18990aeacf0c.yml`
-  - `data/ia/retired/Dave-Jacoby-4c535bc4-4b3c-4def-9332-700a1ebb5c6a.yml`
-- `dawn` `driscoll`
-  - `data/ia/legislature/Dawn-Driscoll-fe90f2b2-0892-4abd-9d6d-4b2ac1dae632.yml`
-  - `data/ia/retired/Dawn-Driscoll-20af7fbf-7d15-402a-bf78-b5b2cd7edec3.yml`
-- `dennis` `guth`
-  - `data/ia/legislature/Dennis-Guth-1e11235a-f4c8-4124-9f3a-3bb7a219636d.yml`
-  - `data/ia/retired/Dennis-Guth-306bac58-f624-4f62-80e9-16fa1d172396.yml`
-- `eddie` `andrews`
-  - `data/ia/legislature/Eddie-Andrews-258e0f31-d71a-42b5-98ff-3f2263f95f65.yml`
-  - `data/ia/retired/Eddie-Andrews-93b7c1cc-9339-4236-920b-596d61547df4.yml`
-- `eric` `giddens`
-  - `data/ia/retired/Eric-Giddens-5d41736d-437f-4b53-a9a2-5ebc1d088e35.yml`
-  - `data/ia/retired/Eric-Giddens-83a23151-4c51-4466-954c-c27005186f54.yml`
-- `eric` `gjerde`
-  - `data/ia/legislature/Eric-J-Gjerde-8e424b53-9531-4b76-bd44-a8008f34b539.yml`
-  - `data/ia/retired/Eric-Gjerde-bcc8455f-8ea2-49ff-a778-5ff5c812cea9.yml`
-- `heather` `matson`
-  - `data/ia/legislature/Heather-Matson-ba713234-dc5e-4646-9f74-c25d84f648cc.yml`
-  - `data/ia/retired/Heather-Matson-79d03429-b53d-472b-bd89-18b4b273a973.yml`
-- `herman` `quirmbach`
-  - `data/ia/legislature/Herman-C-Quirmbach-d3b3bc8e-ab0c-4ee2-ba3d-de78040274af.yml`
-  - `data/ia/retired/Herman-C-Quirmbach-f1658c80-10e7-4309-a9f5-9be524ccae68.yml`
-- `jennifer` `konfrst`
-  - `data/ia/legislature/Jennifer-Konfrst-522b14b8-b82f-4336-a7fb-a0f782d5509a.yml`
-  - `data/ia/retired/Jennifer-Konfrst-f8a5dfc0-e8e0-4f38-a29f-4e3d3ddf87cb.yml`
-- `john` `forbes`
-  - `data/ia/retired/John-Forbes-0695ec27-a347-429b-8f47-ed8fcc2dfcf9.yml`
-  - `data/ia/retired/John-Forbes-2f46318a-682d-40b2-a7f5-793a6014939c.yml`
-- `jon` `dunwell`
-  - `data/ia/legislature/Jon-Dunwell-7a97018b-eb0e-46cf-8bd8-26520ff0d1e0.yml`
-  - `data/ia/retired/Jon-Dunwell-273104f3-ad0c-484e-b4ad-22e08809c146.yml`
-- `lindsay` `james`
-  - `data/ia/legislature/Lindsay-James-2f43be90-4912-41fa-acf3-735e3a9ef557.yml`
-  - `data/ia/retired/Lindsay-James-5d24f3bc-b000-4283-bf2d-4b279610da00.yml`
-- `ross` `wilburn`
-  - `data/ia/legislature/Ross-Wilburn-068a7290-ab67-4ff5-abe5-8e23a7715097.yml`
-  - `data/ia/retired/Ross-Wilburn-4c300623-1add-49f4-a8e3-2356d78d188f.yml`
-- `shannon` `latham`
-  - `data/ia/legislature/Shannon-Latham-90ea16da-2e10-470e-a004-a5e2688e6331.yml`
-  - `data/ia/retired/Shannon-Latham-15a5304e-8fa9-410e-8c95-19b7a4ede1b4.yml`
-
-## id
-
-- `christy` `perry`
-  - `data/id/retired/Christy-Perry-4eb7f9b3-8cba-4041-aef3-b41efba9cd63.yml`
-  - `data/id/retired/Christy-Perry-7d210a5b-d725-430b-944f-55f3cfb1c0ba.yml`
-- `daniel` `johnson`
-  - `data/id/municipalities/Daniel-Johnson-97b7bc48-08b6-4b68-9330-dbb591779635.yml`
-  - `data/id/retired/Dan-G-Johnson-50aa3753-ad43-4fe4-b58e-1c107b0db944.yml`
-- `jeff` `thompson`
-  - `data/id/retired/Jeff-Thompson-06d76e92-9a46-4e4f-b15f-0a1131a0296f.yml`
-  - `data/id/retired/Jeff-Thompson-7e518268-126e-4661-bc5e-0390fc3e06df.yml`
-- `jim` `patrick`
-  - `data/id/retired/Jim-L-Patrick-54d254b5-070b-4aad-9cdb-a38c60ff39ea.yml`
-  - `data/id/retired/Jim-Patrick-eee10503-d086-48f4-9b9a-6c5b3694840c.yml`
-- `lawerence` `denney`
-  - `data/id/retired/Lawerence-Denney-5704ac44-e3e6-4da6-b5d6-5ba7de015620.yml`
-  - `data/id/retired/Lawerence-Denney-66ed85af-de58-4af0-822d-6f268606d52c.yml`
-- `mathew` `erpelding`
-  - `data/id/retired/Mathew-W-Erpelding-6979490b-4a7e-41a3-b884-a359a34fae1e.yml`
-  - `data/id/retired/Mathew-W-Mat-Erpelding-1903ff33-9ae0-4c0f-98b5-84a9e79cdcec.yml`
-- `phil` `hart`
-  - `data/id/legislature/Phil-Hart-202344ed-fa6e-4d6d-b746-516abb5c962d.yml`
-  - `data/id/retired/Phil-Hart-013a5528-b35c-4c65-990a-bbb9edb98d4c.yml`
-
-## il
-
-- `daniel` `biss`
-  - `data/il/municipalities/Daniel-Biss-c15bcf05-635e-4c9e-95e1-5f52d5a5dd47.yml`
-  - `data/il/retired/Daniel-Biss-800445ad-7249-40dd-8544-7570d3366bba.yml`
-- `george` `van dusen`
-  - `data/il/municipalities/George-Van-Dusen-7ef9fe40-704a-4ccd-8edf-e25d425ee3f7.yml`
-  - `data/il/retired/George-Van-Dusen-132f9cc6-0d0e-4fd1-b411-c0366335b86d.yml`
-- `kevin` `burns`
-  - `data/il/municipalities/Kevin-Burns-5e9eff58-9a43-484a-9ae0-c77732f19884.yml`
-  - `data/il/retired/Kevin-Burns-d7d6036e-139d-4c40-9cd2-621ef9ff2bca.yml`
-- `kimberly` `du buclet`
-  - `data/il/legislature/Kimberly-du-Buclet-3b2af944-b2b7-4b13-87db-1c8cdd45de3c.yml`
-  - `data/il/retired/Kimberly-du-Buclet-c114c642-0e7d-46a3-bcc6-05ea966904ad.yml`
-- `mary` `alexander-basta`
-  - `data/il/municipalities/Mary--Alexander-Basta-c35566d3-e116-467f-b0d0-2ffb0d300208.yml`
-  - `data/il/retired/Mary-Alexander-Basta-4220ba19-3410-4a0a-a331-6400d2640801.yml`
-- `mary` `edly-allen`
-  - `data/il/legislature/Mary-Edly-Allen-1a1cd310-b42c-4da3-b9ac-6278b1e95a02.yml`
-  - `data/il/retired/Mary-Edly-Allen-4961384a-0200-48da-a027-5b8a21103c37.yml`
-- `thaddeus` `jones`
-  - `data/il/legislature/Thaddeus-Jones-a38c9ab5-48b6-417c-baf1-bae5e8f3b7c0.yml`
-  - `data/il/municipalities/Thaddeus-Jones-373f5136-b0ed-4f7e-a04d-02eb355672a2.yml`
-- `wayne` `rosenthal`
-  - `data/il/legislature/Wayne-A-Rosenthal-5a23473f-1af0-4f7d-8b08-cb287d93db6f.yml`
-  - `data/il/retired/Wayne-Rosenthal-002fb74d-0879-4be4-947e-6914148b073f.yml`
-
-## in
-
-- `connie` `lawson`
-  - `data/in/retired/Connie-Lawson-81fd1ddd-e2ff-4c20-bd91-e8fea723153b.yml`
-  - `data/in/retired/Connie-Lawson-8382a68a-7cd7-4d7c-8ad3-69a38567f0c3.yml`
-- `earl` `harris`
-  - `data/in/legislature/Earl-Harris-e0aaea95-033f-49d8-9be6-3875fc3b8efe.yml`
-  - `data/in/retired/Earl-L-Harris-060f70bc-34fb-4e21-ab9b-48a5eca0d33b.yml`
-
-## ks
-
-- `brandon` `whipple`
-  - `data/ks/retired/Brandon-Whipple-99d17def-cb5e-426a-bbec-3a04a8b42166.yml`
-  - `data/ks/retired/Brandon-Whipple-a3bc67f4-8f74-4e64-b405-9dfe0c6ef45f.yml`
-- `brandon` `woodard`
-  - `data/ks/legislature/Brandon-Woodard-c56cf970-39c2-4821-8723-a85dfe09cd6b.yml`
-  - `data/ks/retired/Brandon-Woodard-7e82e21f-443a-4d81-b4a8-c41af07913b1.yml`
-- `dan` `goddard`
-  - `data/ks/legislature/Dan-Goddard-2d7cf122-fd6c-406c-a158-de6c61ff0afa.yml`
-  - `data/ks/retired/Dan-Goddard-804bbf3c-f3b3-4666-a50a-d55f3716f741.yml`
-- `laura` `kelly`
-  - `data/ks/executive/Laura-Kelly-2654d836-700f-464d-a0dd-81cb0bd77b9e.yml`
-  - `data/ks/retired/Laura-Kelly-2a1eea1d-1624-4146-a322-a69f8d02e7f4.yml`
-- `mike` `thompson`
-  - `data/ks/legislature/Mike-Thompson-97943c08-7d1f-400e-b71d-7a20e939b1d9.yml`
-  - `data/ks/retired/Mike-Thompson-3a3759b4-7380-4ea8-acdf-bec3f61929c5.yml`
-- `ron` `ryckman`
-  - `data/ks/legislature/Ronald-Ryckman-43caafd7-9177-40f4-b515-0681ef5930f3.yml`
-  - `data/ks/retired/Ron-Ryckman-d0726d0a-4a9e-44e1-992e-8e1addd330ce.yml`
-- `scott` `schwab`
-  - `data/ks/executive/Scott-Schwab-5ef16835-fd08-407d-abaf-0407a665ada1.yml`
-  - `data/ks/retired/Scott-Schwab-6a7ea31f-d4d3-4259-a518-4162aaddea54.yml`
-- `usha` `reddi`
-  - `data/ks/retired/Usha-Reddi-0db9f5c4-ab64-4f99-90db-cce297e57167.yml`
-  - `data/ks/retired/Usha-Reddi-5f39e157-4b1e-4a21-bc24-ec7c142db356.yml`
-
-## la
-
-- `cameron` `henry`
-  - `data/la/legislature/J-Cameron-Henry-Jr-684d1cc7-cce3-4545-a6ab-d689c7c56105.yml`
-  - `data/la/retired/Cameron-Henry-7ab1d262-f01a-483c-866f-eeec5fc3de38.yml`
-- `john bel` `edwards`
-  - `data/la/retired/John-Bel-Edwards-149f1e2a-4cda-4433-a95b-2aa968d4aef2.yml`
-  - `data/la/retired/John-Bel-Edwards-52134ed5-805e-4ab0-8d97-547580f054a8.yml`
-- `mike` `johnson`
-  - `data/la/legislature/Michael-T-Johnson-0e901294-3718-49df-9922-0ac4503acee2.yml`
-  - `data/la/retired/Johnson-Mike-207bac55-0252-40f6-82ae-d47ad0b1d264.yml`
-- `regina` `barrow`
-  - `data/la/legislature/Regina-Ashford-Barrow-8710f3da-9aea-41a9-acd2-181377cc6ae7.yml`
-  - `data/la/retired/Regina-Barrow-bcfc9c78-88c4-452d-9038-19272892cc1c.yml`
-- `sharon weston` `broome`
-  - `data/la/retired/Sharon-Weston-Broome-1526d628-9a5d-455e-ade8-802b5e8efc85.yml`
-  - `data/la/retired/Sharon-Weston-Broome-6ff6d27f-e20c-4de9-a0d1-55378ba18a2b.yml`
-- `troy` `hebert`
-  - `data/la/legislature/Troy-Hebert-ba2902d5-5a0e-4e71-b396-6e85358511de.yml`
-  - `data/la/retired/Troy-Hebert-2eccfbd6-9ee9-4cad-9cd0-a3c75bf06bb1.yml`
-
-## ma
-
-- `aaron` `michlewitz`
-  - `data/ma/legislature/Aaron-Michlewitz-4183f327-e2a6-4b1a-9d23-161da1b5e261.yml`
-  - `data/ma/retired/Aaron-M-Michlewitz-9d25e0a4-81f7-4b0f-9c9c-87cf84b1fc91.yml`
-- `adrian` `madaro`
-  - `data/ma/legislature/Adrian-Madaro-f8772f1e-29f7-42e2-8a8c-ab4005153b05.yml`
-  - `data/ma/retired/Adrian-Madaro-cf3448cf-989e-43d1-a003-48ec8dbf6281.yml`
-- `andrea` `campbell`
-  - `data/ma/executive/Andrea-Campbell-4e8f36fb-9017-4a35-a692-7f09958dcf61.yml`
-  - `data/ma/executive/Andrea-Joy-Campbell-cda44699-dbdd-4486-882f-552e573325c6.yml`
-- `angelo` `puppolo`
-  - `data/ma/legislature/Angelo-J-Puppolo-Jr-8302648f-4ed2-454e-ad1e-d7389e25b8dc.yml`
-  - `data/ma/retired/Angelo-J-Puppolo-Jr-53918ad0-5fc9-46cd-ae86-d1fe4300efb3.yml`
-- `barbara` `l'italien`
-  - `data/ma/retired/Barbara-A-LItalien-44d678cb-ac3c-4f3d-a665-ea7cf6c6273d.yml`
-  - `data/ma/retired/Barbara-LItalien-330d78ce-5492-4d8f-80d3-845dad4fa641.yml`
-- `daniel` `cullinane`
-  - `data/ma/retired/Daniel-Cullinane-2247ed2c-6931-432e-86b2-5eaec873300b.yml`
-  - `data/ma/retired/Daniel-Cullinane-2c809d40-ca4d-47e4-bfe5-14eaa37ecf43.yml`
-- `david j.` `narkewicz`
-  - `data/ma/retired/David-J-Narkewicz-1602c8e0-d2d4-48ed-9c49-5e9c09cad12d.yml`
-  - `data/ma/retired/David-J-Narkewicz-3b9c87d8-244a-4bac-94ec-3da8fad95de7.yml`
-- `harold` `naughton`
-  - `data/ma/retired/Harold-P-Naughton-Jr-33017dde-3525-43ff-8c3a-fb44a4a9d833.yml`
-  - `data/ma/retired/Harold-P-Naughton-Jr-9a42cd75-9298-4aee-b940-10e8c4feb634.yml`
-- `james` `lyons`
-  - `data/ma/retired/James-J-Lyons-Jr-0991e0b6-5748-45a5-829c-5aa3bf851993.yml`
-  - `data/ma/retired/James-J-Lyons-Jr-c86cc627-0708-45f8-98b8-f951e435234b.yml`
-- `john` `keenan`
-  - `data/ma/legislature/John-F-Keenan-7be04e69-85c6-44e4-a933-88c59c0675a5.yml`
-  - `data/ma/retired/John-D-Keenan-c34ee04a-0af8-4d1c-bd70-40265770fc02.yml`
-- `john` `lawn`
-  - `data/ma/legislature/John-J-Lawn-Jr-1ea6937d-a39e-41e2-92fb-47c2966cd52e.yml`
-  - `data/ma/retired/John-J-Lawn-4d955a7b-082e-46d3-9687-1f3634cd28d0.yml`
-- `leonard` `mirra`
-  - `data/ma/retired/Leonard-Mirra-06d8e7f7-fc49-4dcf-bf23-33d36a6dcb38.yml`
-  - `data/ma/retired/Leonard-Mirra-a7f48a11-ca12-440b-a8e3-622548c92694.yml`
-- `martin` `walsh`
-  - `data/ma/retired/Martin-J-Walsh-c4aff440-4796-49f2-836e-b2715a3834ba.yml`
-  - `data/ma/retired/Martin-J-Walsh-c5d2b098-b520-48a3-956e-98710ac0baec.yml`
-- `paul` `brodeur`
-  - `data/ma/retired/Paul-A-Brodeur-dc686187-37f3-45d8-84bd-5ff42924b448.yml`
-  - `data/ma/retired/Paul-Brodeur-771bc657-03b1-41fc-b8f4-008a98a94361.yml`
-- `paul` `schmid`
-  - `data/ma/retired/Paul-A-Schmid-4029179a-0be9-44d8-9644-4a5446c13c44.yml`
-  - `data/ma/retired/Paul-A-Schmid-III-51c2533b-95e0-45c5-9100-0c6d68efb192.yml`
-- `paul` `tucker`
-  - `data/ma/retired/Paul-Tucker-3bd33dbb-8eee-4da3-a3e6-47a326d28dad.yml`
-  - `data/ma/retired/Paul-Tucker-4246ee2e-3e90-40c2-ae05-76bf836889ee.yml`
-- `thomas` `golden`
-  - `data/ma/retired/Thomas-A-Golden-Jr-bfc246c3-e697-472e-8a54-890f599f2cec.yml`
-  - `data/ma/retired/Thomas-A-Golden-Jr-c51da7d7-aaf6-4621-a544-6910d5113fc2.yml`
-
-## md
-
-- `barbara` `robinson`
-  - `data/md/retired/Barbara-A-Robinson-cf149010-43b2-487a-9d40-07d5d4354969.yml`
-  - `data/md/retired/Barbara-Robinson-0728c86e-8fca-4d87-bdfb-f735ed99e88c.yml`
-- `jill` `carter`
-  - `data/md/retired/Jill-P-Carter-d2a4d2c5-192b-4545-bd00-58024b65e7b4.yml`
-  - `data/md/retired/Jill-P-Carter-ec8f0c98-4f08-451b-b641-1c24814d0c17.yml`
-- `jon` `cardin`
-  - `data/md/legislature/Jon-S-Cardin-13771198-ddf4-4dfd-80f1-b4069ec55914.yml`
-  - `data/md/retired/Jon-S-Cardin-7ffd25b4-46f7-42fb-8346-fb3fc88059e3.yml`
-- `joseph` `boteler`
-  - `data/md/retired/Joseph-C-Boteler-III-849b2ad5-f22a-4d8b-aaf5-d079b01e5916.yml`
-  - `data/md/retired/Joseph-C-Boteler-III-cd091ba3-849a-438d-8e3e-f97b396bdd97.yml`
-- `mary-dulany` `james`
-  - `data/md/legislature/Mary-Dulany-James-72a5c405-0523-4ea4-9029-024c49d76cb3.yml`
-  - `data/md/retired/Mary-Dulany-James-c0832fae-fa24-4cd4-a104-a2f09fae8c77.yml`
-- `melony` `griffith`
-  - `data/md/retired/Melony-G-Griffith-ab4ed24e-32f8-4f09-8f58-890ce6946504.yml`
-  - `data/md/retired/Melony-Griffith-e79608fa-7921-49f2-ba2e-d10f70008a5b.yml`
-- `veronica` `turner`
-  - `data/md/legislature/Veronica-Turner-b982cab0-0d2e-46ae-8e22-51f68e7aac82.yml`
-  - `data/md/retired/Veronica-L-Turner-ce1f293b-747f-4f90-a4e6-49acb235712e.yml`
 
 ## me
 
-- `david` `burns`
-  - `data/me/retired/David-C-Burns-542ce5fc-9caf-4667-a1fb-0d988ed8d621.yml`
-  - `data/me/retired/David-R-Burns-1cf9e55c-7fed-4903-a5b4-969866bfadff.yml`
-- `eric` `brakey`
-  - `data/me/retired/Eric-Brakey-d24ac656-4b2e-416f-83ce-b5f32e3d5825.yml`
-  - `data/me/retired/Eric-L-Brakey-ce76aa12-2996-4720-9f89-b4fd6af3c4cc.yml`
-- `larry` `dunphy`
-  - `data/me/retired/Larry-C-Dunphy-62fbaabc-63da-4026-849c-3d2e444ea444.yml`
-  - `data/me/retired/Larry-C-Dunphy-80e659b4-0182-4ce6-8d2e-1ddb9de5422c.yml`
-- `linda` `sanborn`
-  - `data/me/retired/Linda-F-Sanborn-83638647-de1c-45d5-bc4c-549c82e1aac7.yml`
-  - `data/me/retired/Linda-Sanborn-ad8f214d-08a9-4ee6-818b-fa829287de4b.yml`
-- `lydia` `blume`
-  - `data/me/retired/Lydia-Blume-7b64ca81-856c-4edc-b4d9-fb36a8a4d24c.yml`
-  - `data/me/retired/Lydia-C-Blume-9fc89f91-5eb8-428b-97e0-1833fb687300.yml`
-- `margaret` `craven`
-  - `data/me/retired/Margaret-Craven-0b6d7994-8ba7-48cc-aaaf-b1210c3d3f2e.yml`
-  - `data/me/retired/Margaret-M-Craven-f9f8dc08-3d31-400a-a165-ca3c95cb3bbb.yml`
-- `michael` `willette`
-  - `data/me/retired/Michael-J-Willette-076750df-d16a-4e40-84b1-32203a1f4d87.yml`
-  - `data/me/retired/Michael-James-Willette-beb61c7f-4641-4ada-9527-c998c6f6c0c5.yml`
-- `paul` `davis`
-  - `data/me/retired/Paul-T-Davis-Sr-0dd8bc2b-7237-4f5c-955a-478c7fb57654.yml`
-  - `data/me/retired/Paul-T-Davis-bd258c94-db3f-419f-83c1-707886c98ff5.yml`
-- `shenna` `bellows`
-  - `data/me/executive/Shenna-Bellows-a641743d-e1c1-4bb6-bba0-ad1f143dbf20.yml`
-  - `data/me/retired/Shenna-L-Bellows-57f42a08-7404-484b-8885-05d10679cab7.yml`
 - `troy` `jackson`
   - `data/me/retired/Troy-D-Jackson-78ccbb5e-2908-43c7-b609-5ed18f8ff685.yml`
   - `data/me/retired/Troy-Dale-Jackson-af7f267b-60b4-4e6f-8e33-7ad4e70e0979.yml`
@@ -635,687 +34,43 @@ Resolution convention: when a duplicate group is fixed, move the whole group und
 - `andy` `schor`
   - `data/mi/retired/Andy-Schor-2d8a99e3-3864-48eb-8352-5d3a64184b8d.yml`
   - `data/mi/retired/Andy-Schor-537630fb-30fc-4bc1-93be-97e465625184.yml`
-- `david` `anderson`
-  - `data/mi/municipalities/David-Anderson-29fb6f78-497d-4775-b1f9-8b0be6be371e.yml`
-  - `data/mi/retired/David-Anderson-df15c153-b52f-458f-8b71-f868c8bda3ac.yml`
-- `david` `knezek`
-  - `data/mi/retired/David-Knezek-457cee8a-fc19-4d73-9b58-41cb06cd1194.yml`
-  - `data/mi/retired/David-Knezek-bc665a6c-14a9-4e4d-a8b4-e3743da91dd4.yml`
-- `gretchen` `whitmer`
-  - `data/mi/executive/Gretchen-Whitmer-9b425a88-36ae-439c-b2f9-8da167b9ff27.yml`
-  - `data/mi/retired/Gretchen-Whitmer-28c5d139-0c87-49da-b868-0d0b160e463a.yml`
-- `jim` `runestad`
-  - `data/mi/legislature/Jim-Runestad-e0a8928d-8ccc-4e1e-9ca5-d7f50642ff91.yml`
-  - `data/mi/retired/Jim-Runestad-15eed21e-264a-48bc-a990-978bebb4e36a.yml`
-- `john` `bizon`
-  - `data/mi/retired/John-Bizon-1278c5a5-ac6e-491b-9f84-311e46812fa8.yml`
-  - `data/mi/retired/John-Dr-Bizon-3c1b73ef-2ecb-4fe9-93c1-f457bd515949.yml`
-- `mark s.` `meadows`
-  - `data/mi/retired/Mark-Meadows-bf6037c3-af53-4de5-bb60-7e60be227d67.yml`
-  - `data/mi/retired/Mark-S-Meadows-aad0fad7-d397-40b2-98b0-fbcd8438636b.yml`
-- `michael` `webber`
-  - `data/mi/legislature/Michael-Webber-be2c96ad-1304-4c25-8cab-2c8ec5d6475f.yml`
-  - `data/mi/retired/Michael-Webber-80e3da2e-46db-468c-8d19-0bf8535ea10b.yml`
-- `michele` `hoitenga`
-  - `data/mi/legislature/Michele-Hoitenga-0c9a2c44-5a9a-44cd-8470-5dad5c7b2c53.yml`
-  - `data/mi/retired/Michele-Hoitenga-a228a84e-8f2e-49f6-b38a-ab8ce2bbf177.yml`
-- `mike` `harris`
-  - `data/mi/legislature/Mike-Harris-a93eaebe-bdac-4292-a28f-6a3b04efd191.yml`
-  - `data/mi/retired/Mike-Harris-73f715f3-eb5d-46c8-8dc0-b034f84060ab.yml`
-- `mike` `mueller`
-  - `data/mi/legislature/Mike-Mueller-bdbada04-5616-4e9c-91db-f709e24d43f3.yml`
-  - `data/mi/retired/Mike-Mueller-02fd81f5-6105-4b97-b865-d21946eb8c02.yml`
-- `mike` `shirkey`
-  - `data/mi/retired/Michael-Shirkey-422664f9-725c-4d9b-9835-10ede639dbd1.yml`
-  - `data/mi/retired/Mike-Shirkey-e0135597-4e92-4777-aa3b-0013286075a4.yml`
-- `nate` `shannon`
-  - `data/mi/retired/Nate-Shannon-47409ebc-de08-42f1-b6d6-47ec083904c0.yml`
-  - `data/mi/retired/Nate-Shannon-af52f259-fe60-4903-98b8-739a114a8deb.yml`
-- `pauline` `wendzel`
-  - `data/mi/legislature/Pauline-Wendzel-f749bf7e-46bc-482d-ac6e-60288f3b722e.yml`
-  - `data/mi/retired/Pauline-Wendzel-262428ec-422f-42ec-a206-51dfe2bba93a.yml`
 - `sheldon` `neeley`
   - `data/mi/retired/Sheldon-Neeley-98ce9311-8f46-4572-9866-80a7eceeb746.yml`
   - `data/mi/retired/Sheldon-Neeley-ce87d244-de67-4e85-8358-5a791543743a.yml`
-- `vicki` `barnett`
-  - `data/mi/retired/Vicki-Barnett-4f9a6234-b9bd-452a-824a-11a1c262cf45.yml`
-  - `data/mi/retired/Vicki-Barnett-b96080c0-cf2d-4803-a6a6-3d31229f595d.yml`
-- `william e.` `hosler`
-  - `data/mi/retired/William-E-Hosler-1d022505-bc32-407b-a639-e313ab80ba82.yml`
-  - `data/mi/retired/William-E-Hosler-b5e7a6b4-9f49-445d-8250-aa6d0b38ca2b.yml`
-
-## mn
-
-- `alice` `mann`
-  - `data/mn/legislature/Alice-Mann-c5f2a744-0a3e-481f-9224-e4d5a58b9c9d.yml`
-  - `data/mn/retired/Alice-Mann-00ac39dc-6cee-4f9b-b740-e513bb485122.yml`
-- `brad` `tabke`
-  - `data/mn/legislature/Brad-Tabke-05f634e6-f8d3-4983-9604-dfc8dddc574e.yml`
-  - `data/mn/retired/Brad-Tabke-769f1153-4288-413a-91e6-49d38a3e7c57.yml`
-- `jeff` `brand`
-  - `data/mn/retired/Jeff-Brand-6864cbde-4569-4710-90ef-a492a1d560db.yml`
-  - `data/mn/retired/Jeff-Brand-9bf2790e-2c31-4464-872f-869bc387312e.yml`
-- `kaohly` `her`
-  - `data/mn/municipalities/Kaohly-Her-79caa971-9111-4dd9-8eb5-cf896c56a0b7.yml`
-  - `data/mn/retired/Kaohly-Her-92da7ead-83b1-4d16-9acd-c403152fa0b0.yml`
-- `paul` `anderson`
-  - `data/mn/legislature/Paul-Anderson-ab35dde5-226a-4427-9344-c74d8291a75f.yml`
-  - `data/mn/retired/Paul-T-Anderson-86e4040d-cfb6-4345-b1e6-9816f33da8f2.yml`
-- `steve` `simon`
-  - `data/mn/executive/Steve-Simon-029aa632-cefd-431d-bba0-e2ed611b2151.yml`
-  - `data/mn/retired/Steve-Simon-622a885e-63a3-4d9f-853b-3c8598b81d39.yml`
-- `torrey` `westrom`
-  - `data/mn/legislature/Torrey-N-Westrom-1c19414e-994b-46d4-8971-432ed482ca39.yml`
-  - `data/mn/retired/Torrey-Westrom-af972763-4704-4ee9-95e8-fdca5ae58807.yml`
-
-## mo
-
-- `adam` `schwadron`
-  - `data/mo/retired/Adam-Schwadron-0035304c-e314-4d57-8fc8-addf19b16111.yml`
-  - `data/mo/retired/Adam-Schwadron-c9efc84d-7adb-462d-9e86-b545fe52f6ae.yml`
-- `bennie` `cook`
-  - `data/mo/legislature/Bennie-Cook-9c485ac1-4ad5-4466-9392-a9014827ef56.yml`
-  - `data/mo/retired/Bennie-Cook-5effdbcd-6045-436c-8f70-a67131c27ac4.yml`
-- `bill` `hardwick`
-  - `data/mo/legislature/Bill-Hardwick-6b7c5c9c-05ba-4a2e-8f23-117edbf2969b.yml`
-  - `data/mo/retired/Bill-Hardwick-b71be68e-7289-4744-bacf-0e98bf375f0d.yml`
-- `curtis` `trent`
-  - `data/mo/legislature/Curtis-Trent-c5e38dee-7f82-4795-a134-b984b6878458.yml`
-  - `data/mo/retired/Curtis-Trent-a4977829-21d4-4668-ae6e-16a3d0f444ec.yml`
-- `david` `smith`
-  - `data/mo/legislature/David-Tyson-Smith-c509449e-070c-462c-810e-f14315c9df42.yml`
-  - `data/mo/retired/David-T-Smith-c8f4ccf3-c7c4-4e71-8226-6ee92bdf501e.yml`
-- `deb` `lavender`
-  - `data/mo/retired/Deb-Lavender-3135abbd-6e12-4847-9b19-e2a57337724a.yml`
-  - `data/mo/retired/Deb-Lavender-c92b2810-9dcd-41e9-9d3b-7c65e1e36011.yml`
-- `josh` `hurlbert`
-  - `data/mo/legislature/Josh-Hurlbert-1da3a25b-64fa-48d4-8441-e1dca4526f7f.yml`
-  - `data/mo/retired/Josh-Hurlbert-08e6cc95-8f83-4e3f-a9d4-1b22d12d23b6.yml`
-- `ken` `mcclure`
-  - `data/mo/retired/Ken-McClure-081663c7-ed2f-4449-9dd1-a183b59b6d5a.yml`
-  - `data/mo/retired/Ken-McClure-13389263-ac97-486d-8b33-b9303dd00c1d.yml`
-- `mark` `matthiesen`
-  - `data/mo/legislature/Mark-Matthiesen-661f49f4-e075-491e-aad8-4dde65ecb6df.yml`
-  - `data/mo/retired/Mark-Matthiesen-f7a7b094-3b7f-470c-aed3-9e9bc60f68b5.yml`
-- `mary elizabeth` `coleman`
-  - `data/mo/legislature/Mary-Elizabeth-Coleman-f1d83642-4aa6-4fea-80f1-4c3f422c63ed.yml`
-  - `data/mo/retired/Mary-Elizabeth-Coleman-54d1ac92-5c3c-4f59-91c4-fbfd23d3eb0f.yml`
-- `mike` `parson`
-  - `data/mo/executive/Mike-Parson-49049354-68cd-45da-849f-b8ddbc629bab.yml`
-  - `data/mo/retired/Mike-Parson-843925dc-0356-4f50-a85a-ad14b48ff5f4.yml`
-- `nick` `schroer`
-  - `data/mo/legislature/Nick-Schroer-ecbee637-2b07-4028-acb3-b82df2edb42a.yml`
-  - `data/mo/retired/Nick-Schroer-7ec31266-6738-481f-aaf9-c89ff8a7965b.yml`
-- `rusty` `black`
-  - `data/mo/legislature/Rusty-Black-bb98b6a0-ba5f-45f8-ad14-b798515fa8a0.yml`
-  - `data/mo/retired/Rusty-Black-c46e8275-c962-4530-af84-563236b03e37.yml`
-- `stephen` `webber`
-  - `data/mo/legislature/Stephen-Webber-63dea1c8-8916-4ca8-8821-223a7fef95a9.yml`
-  - `data/mo/retired/Stephen-Webber-385fd852-bd78-4f3c-8a3d-9fb2233297e0.yml`
-- `tim` `pogue`
-  - `data/mo/retired/Tim-Pogue-5864121e-922b-4cb1-9cec-50c341f3932c.yml`
-  - `data/mo/retired/Tim-Pogue-833d2dfd-6861-411a-a199-37d65ed551e7.yml`
-- `tommie` `pierson`
-  - `data/mo/retired/Tommie-Pierson-Jr-0cecb203-76c8-4a17-b033-c9a5b8c6f2a4.yml`
-  - `data/mo/retired/Tommie-Pierson-a1282b7f-98d8-4a28-83f3-aedb24cae924.yml`
-- `tracy` `mccreery`
-  - `data/mo/legislature/Tracy-McCreery-802c155f-8979-418f-b13b-b75de93caf31.yml`
-  - `data/mo/retired/Tracy-McCreery-704c5c98-77bc-47e7-9df5-10b5c5ecb4ec.yml`
-- `travis` `fitzwater`
-  - `data/mo/legislature/Travis-Fitzwater-c9758b3c-066c-40b4-9d40-a93880fda67a.yml`
-  - `data/mo/retired/Travis-Fitzwater-0889a1d5-7416-4391-b235-6c7772dc5ce2.yml`
-
-## ms
-
-- `billy` `hewes`
-  - `data/ms/municipalities/Billy-Hewes-b11cb160-9e88-41de-87e4-fa5f294a664e.yml`
-  - `data/ms/retired/Billy-Hewes-d93e26a4-4b01-4a1b-93ec-cdd3b6b17f17.yml`
-- `kelvin` `butler`
-  - `data/ms/retired/Kelvin-Butler-02de97f6-5b78-4211-9d7d-92d5a4c7375e.yml`
-  - `data/ms/retired/Kelvin-E-Butler-20df1611-31cf-4300-9ffe-669f792434aa.yml`
-- `michael` `watson`
-  - `data/ms/executive/Michael-Watson-a9b2b93d-b993-4a20-af9e-3e9e2c9cd770.yml`
-  - `data/ms/retired/Michael-Watson-d7615aed-6496-4efd-91db-d25ca1c9d965.yml`
-- `toby` `barker`
-  - `data/ms/municipalities/Toby-Barker-87b6da5a-92a6-426a-9279-3589d2778fc3.yml`
-  - `data/ms/retired/Toby-Barker-d786f79d-2401-405d-af3c-fee4cb91af66.yml`
-- `walter` `michel`
-  - `data/ms/legislature/J-Walter-Michel-61c65e25-07c9-445c-8cef-1e6d53cbbfb3.yml`
-  - `data/ms/retired/Walter-Michel-f4aa52fd-c29d-4db0-90f6-3d2610fe19a3.yml`
-
-## mt
-
-- `daniel` `zolnikov`
-  - `data/mt/legislature/Daniel-Zolnikov-afffd4a2-fd6b-4cc5-8eff-8aa1f696db3a.yml`
-  - `data/mt/retired/Daniel-Zolnikov-8d10ea79-663e-4f1e-8d8d-019b8b8ec948.yml`
-- `forrest` `mandeville`
-  - `data/mt/legislature/Forrest-Mandeville-40c484e9-cba9-4fd5-8f99-7bcaf25fc4ac.yml`
-  - `data/mt/retired/Forrest-Mandeville-df07018c-c8d6-4b38-9856-bfbde4429409.yml`
-- `kelly` `mccarthy`
-  - `data/mt/retired/Kelly-McCarthy-2b168dc8-9282-4a66-8072-10705e299323.yml`
-  - `data/mt/retired/Kelly-Mccarthy-5b97f82c-ef27-40c6-8037-5cfe18534905.yml`
-
-## nc
-
-- `ben` `moss`
-  - `data/nc/legislature/Ben-T-Moss-Jr-fdc7d25a-085c-4100-b5f4-a8ae51979292.yml`
-  - `data/nc/retired/Ben-T-Moss-Jr-cd5c9c5e-fe42-4110-886a-8fc2b50e98ee.yml`
-- `gale` `adcock`
-  - `data/nc/legislature/Gale-Adcock-1ba9c7a6-3a28-47ec-9704-6f3437463845.yml`
-  - `data/nc/retired/Gale-Adcock-bf4bb2bf-abd4-4b0c-b3a1-721a98f82fbd.yml`
-- `graig` `meyer`
-  - `data/nc/retired/Graig-Meyer-dea063a9-3548-4ec7-b226-a126d2eea0b2.yml`
-  - `data/nc/retired/Graig-R-Meyer-730906aa-0f36-4d9e-a0bd-6c3c06b51645.yml`
-- `kandie` `smith`
-  - `data/nc/legislature/Kandie-D-Smith-5afbb4dc-a121-414a-b600-53af0936beb8.yml`
-  - `data/nc/retired/Kandie-D-Smith-84982a59-9454-4528-b0b1-cd5a01c09bf5.yml`
-- `tricia` `cotham`
-  - `data/nc/legislature/Tricia-Ann-Cotham-6045737f-cc7a-4cf5-b7e6-12419deed77b.yml`
-  - `data/nc/retired/Tricia-Ann-Cotham-ed627d49-21cf-49e8-871e-ae7052764eb9.yml`
-
-## nd
-
-- `george j.` `keiser`
-  - `data/nd/retired/George-J-Keiser-5db91a7e-928c-40f4-aa90-62ae2c45a23b.yml`
-  - `data/nd/retired/George-J-Keiser-9894fad1-e089-4e11-8863-6dd34361f49e.yml`
-- `jim` `roers`
-  - `data/nd/retired/Jim-P-Roers-22f8f645-3aeb-4918-b026-1182683144de.yml`
-  - `data/nd/retired/Jim-Roers-abe021f1-e5f4-4f5c-be00-56224a1ba203.yml`
-- `michael` `howe`
-  - `data/nd/executive/Michael-Howe-31c83885-ce7e-4b8f-ac6d-bf310c12acb8.yml`
-  - `data/nd/retired/Michael-Howe-7d98fdaa-e045-4953-8865-e7c812c0390a.yml`
-
-## ne
-
-- `merv` `riepe`
-  - `data/ne/legislature/Merv-Riepe-3c015cf9-e3de-42cf-a364-64607ecc70ce.yml`
-  - `data/ne/retired/Merv-Riepe-8a0290ef-475b-4394-994e-d5fcc08970e8.yml`
-
-## nh
-
-- `benjamin` `baroody`
-  - `data/nh/retired/Benjamin-C-Baroody-018987e5-d731-41ed-8cce-b3266df24b64.yml`
-  - `data/nh/retired/Benjamin-C-Baroody-7e50ab19-481f-4813-a748-27a4ab6de306.yml`
-- `chuck` `grassie`
-  - `data/nh/retired/Chuck-Grassie-8ee07d33-9189-4bfe-b1a1-e15c79fd1114.yml`
-  - `data/nh/retired/Chuck-W-Grassie-152fbcf7-564b-483f-b6b3-aa3f0cae47ee.yml`
-- `chuck` `morse`
-  - `data/nh/retired/Chuck-W-Morse-72b8f708-a22d-477d-9c55-e5d14b8308a6.yml`
-  - `data/nh/retired/Chuck-W-Morse-f1987686-85f9-4eb2-a3ab-25268676ce7e.yml`
-- `dan` `mcguire`
-  - `data/nh/legislature/Dan-McGuire-f67d5fcc-0dac-4bf0-b1ab-b63f73162d0b.yml`
-  - `data/nh/retired/Dan-McGuire-cf5aa19f-0023-4a3a-bd88-ec423bf19ea5.yml`
-- `daniel` `eaton`
-  - `data/nh/retired/Daniel-A-Eaton-566f423e-75f7-474c-b57f-7e53bffcd411.yml`
-  - `data/nh/retired/Daniel-A-Eaton-58818151-3b11-41f9-87ac-0fc7d51ffc6c.yml`
-- `david` `welch`
-  - `data/nh/retired/David-A-Welch-718467b7-182a-426d-a100-68a244184533.yml`
-  - `data/nh/retired/David-A-Welch-b8201b25-9bdd-45d3-819d-5bae4c670ad0.yml`
-- `donovan` `fenton`
-  - `data/nh/legislature/Donovan-Fenton-8e013e93-3dd2-4530-a42f-d9ba62ea5f04.yml`
-  - `data/nh/retired/Donovan-Fenton-34b5aacc-cc43-49c8-af70-c692639b2e4a.yml`
-- `fenton` `groen`
-  - `data/nh/retired/Fenton-Groen-1396a02f-8c77-4f09-b9c7-10f2070721bd.yml`
-  - `data/nh/retired/Fenton-L-Groen-9a5bfca1-f35f-4050-93d4-0abedb8ba436.yml`
-- `gary` `daniels`
-  - `data/nh/retired/Gary-L-Daniels-281c916b-4280-41ff-9ee1-ba183d838536.yml`
-  - `data/nh/retired/Gary-L-Daniels-4c8ac73e-dca4-48ca-b50c-25d0d41425bc.yml`
-- `john` `graham`
-  - `data/nh/retired/John-A-Graham-05a586d8-4c39-4578-95f6-7aaa30b3c67c.yml`
-  - `data/nh/retired/John-A-Graham-f8c301d4-e3bd-4839-8159-40bba675b68f.yml`
-- `john` `reagan`
-  - `data/nh/retired/John-M-Reagan-6fae3b68-faa2-4965-834d-94a8e28de553.yml`
-  - `data/nh/retired/John-Reagan-f516d40a-3676-4437-8285-a931d7c2885b.yml`
-- `keith` `murphy`
-  - `data/nh/legislature/Keith-R-Murphy-7ec573c3-d961-4d08-a71c-d239490b5c1a.yml`
-  - `data/nh/retired/Keith-Murphy-f5a60d8c-c900-4e53-9095-b9fdfeb7f506.yml`
-- `latha` `mangipudi`
-  - `data/nh/retired/Latha-D-Mangipudi-4f71f9e1-ce78-46d3-9665-00dd404a0f1b.yml`
-  - `data/nh/retired/Latha-Mangipudi-1a33f5ef-fe58-44dd-98dc-d496a1e76275.yml`
-- `linda` `harriott-gathright`
-  - `data/nh/legislature/Linda-C-Harriott-Gathright-1e2b57f6-dbb9-4069-a71b-d40828c80cfa.yml`
-  - `data/nh/retired/Linda-Harriott-Gathright-ed01f9a8-0365-4c84-89ca-fea490faf27b.yml`
-- `linda` `massimilla`
-  - `data/nh/retired/Linda-A-Massimilla-c018f667-a248-4b79-b8be-63740191e1ff.yml`
-  - `data/nh/retired/Linda-Massimilla-884bc06a-e0a0-488b-be42-162f6d763b8e.yml`
-- `lorrie` `carey`
-  - `data/nh/retired/Lorrie-J-Carey-2b100e9f-2721-4836-ae23-32a4172f1f87.yml`
-  - `data/nh/retired/Lorrie-J-Carey-c1f83f4d-e410-4642-b973-0ec4cd924ab4.yml`
-- `mark` `vallone`
-  - `data/nh/legislature/Mark-A-Vallone-248ddc70-c3e0-4ec2-94ff-1d1de0d0e9fc.yml`
-  - `data/nh/retired/Mark-Vallone-208012dd-f741-412c-9727-d7e8aa0fe8b0.yml`
-- `mary` `griffin`
-  - `data/nh/retired/Mary-E-Griffin-347fa364-852b-49c9-9610-99a813965a69.yml`
-  - `data/nh/retired/Mary-E-Griffin-9f1eb082-5364-4c35-8b9a-32eb4b355296.yml`
-- `norman` `silber`
-  - `data/nh/retired/Norman-J-Silber-2f3c984e-640c-49ec-aba9-4928db0e9edc.yml`
-  - `data/nh/retired/Norman-Silber-93ce2392-c7cf-46cc-97bd-2cc0a1bca111.yml`
-- `phyllis` `katsakiores`
-  - `data/nh/legislature/Phyllis-M-Katsakiores-19404ada-b556-4609-9814-f19db9c0a0ad.yml`
-  - `data/nh/retired/Phyllis-M-Katsakiores-a90280ce-b44d-4f0a-a496-bbb9b1cd5f29.yml`
-- `ralph` `boehm`
-  - `data/nh/legislature/Ralph-G-Boehm-ac6ce16b-a462-4727-8e4b-724c7c19e58c.yml`
-  - `data/nh/retired/Ralph-G-Boehm-094453b5-f953-4bed-b813-62359f625036.yml`
-- `robert` `cushing`
-  - `data/nh/retired/Robert-R-Cushing-ce5ff509-d3f5-46df-8cae-2310ac2b5aa2.yml`
-  - `data/nh/retired/Robert-Renny-Cushing-cdb3279c-243a-4ca0-8e83-fcb10a975736.yml`
-- `robert` `theberge`
-  - `data/nh/retired/Robert-L-Theberge-7127cb81-a4d0-46c2-a25e-e9f1e770cf31.yml`
-  - `data/nh/retired/Robert-L-Theberge-994345f8-cb25-4ff7-a6d3-ce88a0800ec1.yml`
-- `skip` `rollins`
-  - `data/nh/legislature/Skip-A-Rollins-31d4d765-be08-4393-8e9a-21444cf8b411.yml`
-  - `data/nh/retired/Skip-Rollins-bb0d8c96-c276-49a7-8ab4-02d45410f959.yml`
-- `steve` `shurtleff`
-  - `data/nh/retired/Stephen-J-Shurtleff-5faefb6a-67fa-47ea-907a-8f4f545862be.yml`
-  - `data/nh/retired/Steve-J-Shurtleff-8572ae91-584f-45b3-8882-b33fa9588de2.yml`
-- `susan` `almy`
-  - `data/nh/legislature/Susan-W-Almy-e13283b4-defe-4f4e-8e67-4d89b8e3790c.yml`
-  - `data/nh/retired/Susan-W-Almy-856da428-f5e9-4fa4-92c7-d08575cae4a2.yml`
-- `ted` `rokas`
-  - `data/nh/retired/Ted-Rokas-c148c301-5a02-4711-b27f-167fc111b832.yml`
-  - `data/nh/retired/Ted-V-Rokas-88ea3db4-12b1-4a76-97c7-f03528b2569c.yml`
-- `william` `gannon`
-  - `data/nh/retired/William-Gannon-4c202b3f-19f5-4e07-b034-653e361ee361.yml`
-  - `data/nh/retired/William-M-Gannon-54ccbeac-d705-44d1-856b-01a8b4efec83.yml`
-
-## nj
-
-- `jon` `bramnick`
-  - `data/nj/legislature/Jon-M-Bramnick-08a758f9-92fb-4e59-ac8f-edc75aaf3390.yml`
-  - `data/nj/retired/Jon-M-Bramnick-f201aae9-beef-450e-82c4-68e50aa241fa.yml`
-
-## nm
-
-- `rodolpho` `martinez`
-  - `data/nm/retired/Rodolpho-Rudy-S-Martinez-3cf00e3d-4d32-4813-9b28-6c06f477ecb6.yml`
-  - `data/nm/retired/Rodolpho-S-Martinez-437d0428-411e-4afa-b9b2-5a0d2b7ba511.yml`
-
-## nv
-
-- `ellen` `spiegel`
-  - `data/nv/retired/Ellen-B-Spiegel-c5ef702d-5e04-400d-9924-839b74608370.yml`
-  - `data/nv/retired/Ellen-B-Spiegel-de3a576a-63ed-4a42-a780-f633d5ca3cf0.yml`
-- `heidi` `gansert`
-  - `data/nv/retired/Heidi-S-Gansert-61ba1ce5-9bcd-462d-9c31-045106ae744e.yml`
-  - `data/nv/retired/Heidi-Seevers-Gansert-a9c5b02b-6b3c-42ab-9085-104a6f673f00.yml`
-- `keith` `pickard`
-  - `data/nv/retired/Keith-F-Pickard-08269c01-28ee-4862-ab45-9ea9bbd4f0a4.yml`
-  - `data/nv/retired/Keith-Pickard-1b3b55a8-ba25-408a-bae7-183e43cffa0e.yml`
-- `shea` `backus`
-  - `data/nv/legislature/Shea-Backus-1fa69460-c910-4cf1-acfb-1d44c342e658.yml`
-  - `data/nv/retired/Shea-Backus-9c694eea-ad2d-4678-99c4-1ebba457a857.yml`
-- `skip` `daly`
-  - `data/nv/legislature/Skip-Daly-a0553b6f-7142-4321-9e3a-c089447d3a78.yml`
-  - `data/nv/retired/Richard-Daly-7e1c5e59-cf07-416e-a1d7-a6fd34762671.yml`
-  - `data/nv/retired/Skip-Daly-3c8ae405-5bc3-4bf5-bb90-eca7fcd67ffd.yml`
 
 ## ny
 
-- `alec` `brook-krasny`
-  - `data/ny/legislature/Alec-Brook-Krasny-69640dce-9d99-45a3-83b5-cbdc1dc2f2e5.yml`
-  - `data/ny/retired/Alec-Brook-Krasny-9b2bff3a-c7ec-458e-94ad-a2ae4bfaeba5.yml`
-- `brian` `curran`
-  - `data/ny/retired/Brian-Curran-01f6baef-d2d4-41b0-af8b-fefcbd478bf1.yml`
-  - `data/ny/retired/Brian-Curran-5d0016e7-6394-4abc-81b9-226723acd5c7.yml`
-- `chad` `lupinacci`
-  - `data/ny/retired/Chad-Lupinacci-00ed036d-a539-4c31-8d7d-7c29c5c589cc.yml`
-  - `data/ny/retired/Chad-Lupinacci-921298e0-bb0e-4a02-bbd5-e7ae90d089c6.yml`
-  - `data/ny/retired/Chad-Lupinacci-c01c55f8-5b02-45c8-a585-fbce32ab13e9.yml`
-- `dan` `stec`
-  - `data/ny/legislature/Daniel-G-Stec-7bb8c8bc-0238-4fd2-8dff-e5f2b2aaa92a.yml`
-  - `data/ny/retired/Dan-Stec-eccc0711-76bd-4312-af2c-a2036f960333.yml`
-- `dean` `murray`
-  - `data/ny/legislature/Dean-Murray-8ff653e0-5aa6-4692-ac54-25ed36e32f97.yml`
-  - `data/ny/retired/Dean-Murray-869e7026-c395-43b4-a026-da6e834abdad.yml`
-- `eric` `adams`
-  - `data/ny/retired/Eric-Adams-0847e238-52cf-454b-87c5-864560de56f7.yml`
-  - `data/ny/retired/Eric-Adams-7346f0ad-6d6f-41da-b816-d1394bd4f555.yml`
-- `helene` `weinstein`
-  - `data/ny/retired/Helene-E-Weinstein-d796d2c5-66a3-44b6-9ef8-39beeebce9b7.yml`
-  - `data/ny/retired/Helene-Weinstein-06610649-ee0c-4c67-a1ea-b1fd5042f09b.yml`
-- `jack` `martins`
-  - `data/ny/legislature/Jack-M-Martins-7f031836-0a9e-46d2-bcab-7cc6a14848df.yml`
-  - `data/ny/retired/Jack-M-Martins-2a7dc723-92be-47d8-8462-e346b4394842.yml`
-- `jamaal` `bailey`
-  - `data/ny/legislature/Jamaal-T-Bailey-6872ad9e-fcba-426f-a9ef-b4495dba17f5.yml`
-  - `data/ny/retired/Jamaal-Bailey-5116a858-d504-4cfb-bfb1-a8881b0a9451.yml`
-- `luis` `sepúlveda`
-  - `data/ny/legislature/Luis-R-Seplveda-1e5af6bc-1643-4cfd-b4c1-8b2e86b02c2d.yml`
-  - `data/ny/retired/Luis-Sepulveda-55cd565f-8f75-4d4c-842a-c9fdf8597a6d.yml`
-- `mike` `spano`
-  - `data/ny/retired/Mike-Spano-211acd0f-ce3d-4bfd-a771-011000d0481a.yml`
-  - `data/ny/retired/Mike-Spano-4c279513-6979-4605-9f0f-d9a312e6a999.yml`
 - `sean` `ryan`
   - `data/ny/retired/Sean-M-Ryan-6913e7e0-3ad5-4593-a2b0-dc31e974cdf6.yml`
   - `data/ny/retired/Sean-Ryan-3bcad7b1-387d-42bf-8233-ce88bd671b50.yml`
-- `zohran` `mamdani`
-  - `data/ny/municipalities/Zohran-Mamdani-0986ce6e-b580-46ef-85c3-86c2d049857a.yml`
-  - `data/ny/retired/Zohran-Mamdani-7bf43536-ab00-4cce-84c2-e2cc1c418d9c.yml`
-
-## oh
-
-- `al` `landis`
-  - `data/oh/legislature/Al-Landis-debec71d-fcfb-4422-9c9e-c6a8709cbb3a.yml`
-  - `data/oh/retired/Al-Landis-2ddf0efa-75c0-45ea-a1ed-9cdf2a47a4bb.yml`
-- `andrew` `ginther`
-  - `data/oh/municipalities/Andrew-Ginther-531c8974-f317-44f6-9cd0-b0b0a0f73729.yml`
-  - `data/oh/retired/Andrew-Ginther-6f15b2b9-fc1f-4119-8827-66c75169ecc6.yml`
-- `frank` `larose`
-  - `data/oh/executive/Frank-LaRose-eaeed96a-2f5c-43f2-aef4-fa3432d33451.yml`
-  - `data/oh/retired/Frank-LaRose-56038e50-64a7-40b8-a748-a772003e6c24.yml`
-- `mark` `romanchuk`
-  - `data/oh/legislature/Mark-Romanchuk-2ae62dc8-e902-4a8e-99b7-182477c50bc3.yml`
-  - `data/oh/retired/Mark-J-Romanchuk-257a1a5f-8888-49e4-a652-69db47e75832.yml`
-- `niraj` `antani`
-  - `data/oh/retired/Niraj-Antani-5c7158e0-2f04-4021-8947-50d1d4cd5cae.yml`
-  - `data/oh/retired/Niraj-J-Antani-61a15c05-6623-49f8-a421-3d56a29eed23.yml`
-- `sandra` `williams`
-  - `data/oh/retired/Sandra-Williams-925ef313-4409-48dd-b1be-d37c6077b0af.yml`
-  - `data/oh/retired/Sandra-Williams-efe05fc4-5f09-42cf-80b9-51bca7c62f1b.yml`
-- `sean` `o'brien`
-  - `data/oh/retired/Sean-OBrien-49ef2e8f-c4fb-4113-ba9d-d645afc7a479.yml`
-  - `data/oh/retired/Sean-OBrien-a0a3005d-fb90-46cc-9c3b-59d40398a863.yml`
-- `steven` `arndt`
-  - `data/oh/retired/Steven-Arndt-965dc59e-80bf-41e4-9711-8999f45bdf0c.yml`
-  - `data/oh/retired/Steven-M-Arndt-193ef670-8329-47fc-bb7f-536ee4d5d09e.yml`
-- `tom` `patton`
-  - `data/oh/legislature/Thomas-F-Patton-a57f6c78-ac58-4f7d-870e-0d8052984cd9.yml`
-  - `data/oh/retired/Tom-Patton-1956dfd2-6203-4d3c-aecc-7c957dd5f114.yml`
-- `william` `coley`
-  - `data/oh/retired/Bill-Coley-a988a4a6-21b1-4051-ad70-356db84869a1.yml`
-  - `data/oh/retired/William-P-Coley-II-b7e9da77-eede-4662-bfc9-21651a275aa5.yml`
-
-## ok
-
-- `david` `holt`
-  - `data/ok/municipalities/David-Holt-4581d8a7-2800-4212-bed1-806b1118ec86.yml`
-  - `data/ok/retired/David-Holt-2182d996-9d2e-48ea-bd58-35c5befb7a9e.yml`
-  - `data/ok/retired/David-Holt-43cc0ab4-b8ad-4563-99d4-a69f9b616fb1.yml`
-- `john` `montgomery`
-  - `data/ok/retired/John-Michael-Montgomery-749f91d3-e8a4-466b-aa3a-2572ae91988f.yml`
-  - `data/ok/retired/John-Montgomery-bc5f44c1-951c-4dc1-b5cb-98b96b538b5d.yml`
-
-## or
-
-- `ted` `wheeler`
-  - `data/or/retired/Ted-Wheeler-5eb15e9d-6fe9-432c-82a0-257148be4f4d.yml`
-  - `data/or/retired/Ted-Wheeler-6bee340b-6271-41d0-b996-0a72aeb51415.yml`
-- `tina` `kotek`
-  - `data/or/executive/Tina-Kotek-c136922d-c34a-4b53-a56b-2201b139d469.yml`
-  - `data/or/retired/Tina-Kotek-818b4cd1-9ced-461e-9c59-8b5e6ed858cf.yml`
-
-## pa
-
-- `cherelle` `parker`
-  - `data/pa/municipalities/Cherelle-Parker-5aff4d4d-e7e2-4ac8-8ae0-8c03934fc62d.yml`
-  - `data/pa/retired/Cherelle-L-Parker-97b067bb-ba59-4a33-8a6e-d5cca0099ecb.yml`
-- `dianne` `herrin`
-  - `data/pa/retired/Dianne-Herrin-3f50fb6a-ea48-4ae9-92a6-1eb8f2d15b19.yml`
-  - `data/pa/retired/Dianne-Herrin-f8859e63-a26c-4fca-b4dd-51074c40f447.yml`
-- `josh` `shapiro`
-  - `data/pa/executive/Josh-Shapiro-ac7497c7-0a0d-495f-98ce-75dedbfeb0c7.yml`
-  - `data/pa/retired/Josh-Shapiro-0aa38ee7-e429-4d67-9dc6-0220117ef1b9.yml`
-- `ron` `strouse`
-  - `data/pa/retired/Ron--Strouse-95614a26-8466-4948-85d9-3e02b455d67b.yml`
-  - `data/pa/retired/Ron-Strouse-9039e317-cc46-4d15-b636-595ee7ba71a1.yml`
-- `roni` `green`
-  - `data/pa/legislature/G-Roni-Green-c3ad9b17-c8f5-450e-9aaa-f002e1414bd5.yml`
-  - `data/pa/retired/G-Roni-Green-895e8c64-08d3-4ae1-969a-351145256676.yml`
-
-## pr
-
-- `migdalia` `gonzález`
-  - `data/pr/retired/Migdalia-Gonzalez-a5036514-440a-4db9-a089-349caea8ca73.yml`
-  - `data/pr/retired/Migdalia-Gonzlez-8b62caa9-ef8b-44ff-872c-030c6e33096c.yml`
-
-## ri
-
-- `gregg` `amore`
-  - `data/ri/executive/Gregg-Amore-18b9f6aa-ba50-4c0a-953c-fba2720ef2a6.yml`
-  - `data/ri/retired/Gregg-Amore-2c07b2e1-9f17-4b9e-af12-ead475429999.yml`
-
-## sc
-
-- `guynn` `savage`
-  - `data/sc/municipalities/Guynn-Savage-aff1c4d2-ddc3-4f7f-bd84-f3fa3161126e.yml`
-  - `data/sc/municipalities/Guynn-Savage-b4e21b4c-ea16-4ca0-ae7b-7cc834c80bc0.yml`
-- `luke` `rankin`
-  - `data/sc/legislature/Luke-A-Rankin-27fb6caf-f757-44a3-8973-6ce72aacd7e2.yml`
-  - `data/sc/legislature/Luke-Rankin-94b1b04a-1be7-4128-b7ac-0c3b299b7d53.yml`
 
 ## sd
 
-- `bruce` `rampelberg`
-  - `data/sd/retired/Bruce-E-Rampelberg-bcfa1997-0219-47da-9ac2-7298faea5398.yml`
-  - `data/sd/retired/Rampelberg-Bruce-4ddf243d-8b56-4f21-b655-9f13297e465f.yml`
-- `burt` `tulson`
-  - `data/sd/retired/Burt-E-Tulson-76c34b23-57cf-4c62-8114-7bd89180e4ab.yml`
-  - `data/sd/retired/Burt-Tulson-923b72f8-13cb-4e4e-9b96-b33c457fca17.yml`
-- `craig` `tieszen`
-  - `data/sd/retired/Craig-Tieszen-5bf1fe4c-25a4-4a7a-b85b-54470c23fa88.yml`
-  - `data/sd/retired/Tieszen-Craig-38c95291-8e01-4e5b-96be-a2977894c36a.yml`
 - `dan` `ahlers`
   - `data/sd/retired/Dan-Ahlers-62f2fade-5ca5-461b-ad1f-e08d01af65d0.yml`
   - `data/sd/retired/Dan-P-Ahlers-ddba83be-9a8b-4d24-a1db-62c7301d1c71.yml`
-- `david` `johnson`
-  - `data/sd/retired/David-Johnson-5d7e12d0-3fe0-41ef-a32e-43767d99b97b.yml`
-  - `data/sd/retired/David-L-Johnson-19b6f18f-5afe-411f-a791-ed81213eafd0.yml`
-- `dean` `wink`
-  - `data/sd/retired/Dean-A-Wink-2de0c972-4ac8-48eb-8754-23f214079b40.yml`
-  - `data/sd/retired/Dean-Wink-1a428591-a0bf-4955-adb0-a8f118e76fc5.yml`
-- `fred` `romkema`
-  - `data/sd/retired/Fred-W-Romkema-4f653dcb-145c-4479-90ac-cb1016dc8581.yml`
-  - `data/sd/retired/Romkema-Fred-27d6c066-1871-4459-8c41-872791730f92.yml`
-- `jean` `hunhoff`
-  - `data/sd/retired/Hunhoff-Jean-dcd05ac1-1d62-47c2-8421-5a2da8b93536.yml`
-  - `data/sd/retired/Jean-M-Hunhoff-c80f69e1-70f3-4ee8-b74b-53f532db335b.yml`
-- `julie` `frye-mueller`
-  - `data/sd/retired/Julie-A-Frye-Mueller-ba5d7a37-c0f2-42fe-b262-685623f0be32.yml`
-  - `data/sd/retired/Julie-Frye-Mueller-014e29e7-d4db-4800-adf3-17d12a114454.yml`
-- `karen` `soli`
-  - `data/sd/retired/Karen-L-Soli-6f9c73d2-5873-44b6-b6f1-a7142a75adaf.yml`
-  - `data/sd/retired/Karen-Soli-947fb182-7242-4ece-b83e-61e89a88f8a0.yml`
-- `kristi` `noem`
-  - `data/sd/retired/Kristi-Noem-8e08e266-1113-4cce-9c78-a8ee68332a74.yml`
-  - `data/sd/retired/Kristi-Noem-e76e3662-0567-4615-9142-655989f08ff4.yml`
-- `kyle` `schoenfish`
-  - `data/sd/legislature/Kyle-R-Schoenfish-bd74c8bf-cc11-4bfc-a721-269a01a6ccb1.yml`
-  - `data/sd/retired/Kyle-Schoenfish-38a7ca91-fc3b-4ddf-94e4-eef20bc3bb79.yml`
-- `larry` `tidemann`
-  - `data/sd/retired/Larry-J-Tidemann-9c0c3e49-c7db-4ad1-8bb5-be861c3a7a7c.yml`
-  - `data/sd/retired/Larry-Tidemann-ecbedda7-00f6-41ad-8190-a6f09483b9f0.yml`
-- `mark` `willadsen`
-  - `data/sd/retired/Mark-K-Willadsen-04468e3c-2c34-4c42-a007-c551cee0b5a1.yml`
-  - `data/sd/retired/Mark-Willadsen-ce233e8e-a3dc-4c28-a5b5-e40d271a4156.yml`
-- `mary` `duvall`
-  - `data/sd/retired/Mary-Duvall-df0dfab0-9fb0-415d-a892-8929f4e0cf2c.yml`
-  - `data/sd/retired/Mary-K-Duvall-a804ddc2-54cd-411b-b536-ecda7cfabc26.yml`
-- `ried` `holien`
-  - `data/sd/retired/Holien-Ried-a5625668-7b2f-4c5c-a7cc-3fa941a78e44.yml`
-  - `data/sd/retired/Ried-S-Holien-3fcb0cab-1359-4fc4-b777-65f8ba3a357a.yml`
-- `tim` `goodwin`
-  - `data/sd/legislature/Tim-Goodwin-e12868fa-61b7-4ad5-9f68-bcfca817057d.yml`
-  - `data/sd/retired/Tim-Goodwin-4b767162-f103-449a-a19d-4e08304a10b6.yml`
-
-## tn
-
-- `andy` `berke`
-  - `data/tn/retired/Andy-Berke--67cedf87-0c2a-474e-80d7-b5e00b8bc7a0.yml`
-  - `data/tn/retired/Andy-Berke-6e5d5734-beb1-4381-809d-08c6859c3ce3.yml`
-- `kevin` `brooks`
-  - `data/tn/retired/Kevin-Brooks-a77f1dbe-8a0b-48c8-af73-c4b45a2ad865.yml`
-  - `data/tn/retired/Kevin-Brooks-eb0e4e6d-5f9c-40fb-b722-8a4a9a6a9f50.yml`
-- `lee` `harris`
-  - `data/tn/retired/Lee-Harris-56a9f86a-cd6a-4f03-8901-7b4b8a18b3e4.yml`
-  - `data/tn/retired/Lee-Harris-daa066d8-1712-44f9-a0db-2b60c0687b21.yml`
 
 ## tx
 
-- `dee` `margo`
-  - `data/tx/retired/Dee-Margo-9249daf1-eee3-42c9-803a-398f7152be16.yml`
-  - `data/tx/retired/Dee-Margo-9eb36b84-b390-4415-a2bb-3581016c00f7.yml`
-- `don` `mclaughlin`
-  - `data/tx/legislature/Don-McLaughlin-0941f4bf-2ac8-48d0-8675-191514e06850.yml`
-  - `data/tx/retired/Don-Mclaughlin-3a72c076-5393-4c45-bcba-4daba56e8ece.yml`
-- `eddie` `lucio`
-  - `data/tx/retired/Eddie-Lucio-III-2afa7f91-6f62-403c-b37b-d0ff135b6b58.yml`
-  - `data/tx/retired/Eduardo-A-Eddie-Lucio-Jr-cc490cb2-b29c-4989-8cc3-574ae04bf1d7.yml`
-- `eric` `johnson`
-  - `data/tx/municipalities/Eric-Johnson-9b26a8d9-1ccb-4c21-8b68-193aafb04c3f.yml`
-  - `data/tx/retired/Eric-Johnson-c6dc85d6-09ed-4aee-955f-a5c3a6a94435.yml`
-- `george` `fuller`
-  - `data/tx/municipalities/George-Fuller-550916c8-3f08-4638-a1d9-6df145d77502.yml`
-  - `data/tx/retired/George-Fuller-f036e155-ba93-4214-9990-acdd05d836c3.yml`
-- `ginger` `nelson`
-  - `data/tx/municipalities/Ginger-Nelson-67a2ab27-4a5c-48d5-8f1f-03c3f6c148a3.yml`
-  - `data/tx/retired/Ginger-Nelson-b239eaef-a67a-4877-b467-25229fc0a2ca.yml`
-- `jane` `nelson`
-  - `data/tx/executive/Jane-Nelson-ff63d52e-ec3f-4749-9b96-8e8323cd655f.yml`
-  - `data/tx/retired/Jane-Nelson-dd120c8b-e0c8-4907-b982-8653f4208c80.yml`
-- `jeff` `williams`
-  - `data/tx/retired/Jeff-Williams-7c8ab5a6-9a3b-4238-897c-5436f7d4d1c8.yml`
-  - `data/tx/retired/Jeff-Williams-8d83f049-20a7-4d56-942d-befcf943f95c.yml`
-- `jim` `jarratt`
-  - `data/tx/municipalities/Jim-Jarratt-30fd13ea-62bf-489a-a0f4-d3b01ced174c.yml`
-  - `data/tx/retired/Jim-Jarratt-ff8e668d-02eb-43ae-ad66-65274d9d3a5e.yml`
-- `john` `lujan`
-  - `data/tx/legislature/John-Lujan-fbd66d9f-2a93-4cbf-b75d-b51cb01e955e.yml`
-  - `data/tx/retired/Lujan-John-ed08c61f-905c-4887-b99b-368d7c398e75.yml`
-- `john` `whitmire`
-  - `data/tx/municipalities/John-Whitmire-92d60f74-2fed-11ef-9454-0242ac120002.yml`
-  - `data/tx/retired/John-Whitmire-54ac2dae-47ea-4f0b-8ce9-594c1c58b423.yml`
-- `kirk` `watson`
-  - `data/tx/municipalities/Kirk-Watson-603db6b7-89e7-488f-ac09-0da68b3dbce4.yml`
-  - `data/tx/municipalities/Kirk-Watson-b01406d8-8d24-4fc9-887f-d169b220a5dc.yml`
-- `paul` `voelker`
-  - `data/tx/retired/Paul-Voelker-3364d8d7-e44e-4f46-ae34-87ccf265a849.yml`
-  - `data/tx/retired/Paul-Voelker-bd4e8b87-ce6b-4ae4-aa36-e5f81bc207ff.yml`
-- `pete` `flores`
-  - `data/tx/legislature/Pete-Flores-682e8ef8-8fc1-4490-a04d-63a7c6d92185.yml`
-  - `data/tx/retired/Pete-Flores-7a497d46-5c50-4bf4-9be7-26fcf13aa659.yml`
 - `ron` `nirenberg`
   - `data/tx/municipalities/Ron-Nirenberg--1dedd1e4-bd05-4fde-b688-2145b7070bee.yml`
   - `data/tx/retired/Ron-Nirenberg-4ba1ad17-03f6-4b23-86b0-d270700b077b.yml`
-- `scott` `lemay`
-  - `data/tx/municipalities/Scott-LeMay-0db1d663-6487-47c6-97b9-a1a5a4bcccd6.yml`
-  - `data/tx/retired/Scott-LeMay-343fbe64-4ab7-4e6a-9e66-a94bbfd1e8c1.yml`
-- `sylvester` `turner`
-  - `data/tx/retired/Sylvester-Turner-163ed457-a95b-4671-ade7-1afe27eaf7d5.yml`
-  - `data/tx/retired/Sylvester-Turner-cd267f00-f049-46f6-99d0-f61498605663.yml`
 
-## us
+## Kept apart
 
-- `marlin` `stutzman`
-  - `data/us/legislature/Marlin-Stutzman-75da3666-5cb1-4849-a995-dedc76db6cf5.yml`
-  - `data/us/retired/Marlin-Stutzman-21f03982-e598-4407-a0c6-3451f62afcf9.yml`
-
-## ut
-
-- `derrin` `owens`
-  - `data/ut/legislature/Derrin-R-Owens-ef1c9af3-b4f9-4eeb-b63d-a22f01c84262.yml`
-  - `data/ut/retired/Derrin-Owens-003f2796-d3b3-411b-b55c-0ee1c29210e4.yml`
-- `don` `ipson`
-  - `data/ut/legislature/Don-L-Ipson-cbfab19e-80f2-4edc-ae55-08f9e03a6d2f.yml`
-  - `data/ut/retired/Don-L-Ipson-dc1f963b-a45d-418e-9005-48c9dea8fb93.yml`
-- `kim` `coleman`
-  - `data/ut/retired/Kim-Coleman-3adca5e3-7bac-4051-aab6-ed97de9508bd.yml`
-  - `data/ut/retired/Kim-F-Coleman-53895be7-c7bb-482d-b812-f710b41282ce.yml`
-- `spencer` `cox`
-  - `data/ut/executive/Spencer-Cox-52dd3ff2-e7a2-458e-b8f1-797fdab69e4a.yml`
-  - `data/ut/retired/Spencer-J-Cox-9902bd44-c106-401d-bf97-88719ab8dd50.yml`
-
-## va
-
-- `bill` `desteph`
-  - `data/va/legislature/Bill-R-DeSteph-Jr-ec14a514-ce1c-4fba-b053-fcf133793445.yml`
-  - `data/va/retired/Bill-R-DeSteph-Jr-1c1e24bb-4e9c-43f7-a51f-96bcefda35c8.yml`
-- `kelly` `burk`
-  - `data/va/municipalities/Kelly-Burk-a9ea71a8-57b1-41c8-b5a7-4ba4c74a1e8b.yml`
-  - `data/va/retired/Kelly-Burk-8e9dd82f-2935-4b29-8928-25fe6921935f.yml`
-- `lionell` `spruill`
-  - `data/va/retired/Lionell-Spruill-Sr-3321a69e-2055-4673-bf1b-47feec15f9cc.yml`
-  - `data/va/retired/Lionell-Spruill-Sr-bd1e992b-4c13-4e7f-bba5-120709c93810.yml`
-- `mary katherine` `greenlaw`
-  - `data/va/municipalities/Mary-Katherine-Greenlaw-9fd042ae-f16c-4f87-a3c5-3dd0d229a6ea.yml`
-  - `data/va/retired/Mary-Katherine-Greenlaw-e87774db-d5cf-4166-868c-9ef2b53efec4.yml`
-- `scott` `surovell`
-  - `data/va/legislature/Scott-A-Surovell-50a6c704-2ba7-4ecc-a24c-8f55b400709b.yml`
-  - `data/va/retired/Scott-A-Surovell-db0733fb-d920-4772-a20a-6da372b452d3.yml`
-
-## vt
-
-- `christopher` `pearson`
-  - `data/vt/retired/Christopher-A-Pearson-44656e87-18e9-4049-89f8-5dc26628ef6c.yml`
-  - `data/vt/retired/Christopher-A-Pearson-48d31a41-0a4a-4fd4-997c-220b93c28881.yml`
-- `david` `ainsworth`
-  - `data/vt/retired/David-Ainsworth-34b05847-9606-47cc-8939-bcdebd1e7791.yml`
-  - `data/vt/retired/David-M-Ainsworth-0062fcbd-f9a1-4f3d-b227-6a4269b99a01.yml`
-- `james` `carroll`
-  - `data/vt/retired/James-Carroll-439f6541-dcf9-4661-9088-fa7dd39734be.yml`
-  - `data/vt/retired/Jim-Carroll-e0dc51a6-8a81-4140-8693-15106fd1a000.yml`
-- `martine` `gulick`
-  - `data/vt/legislature/Martine-Gulick-a1812863-f6a9-4ce2-8131-d701923dd507.yml`
-  - `data/vt/retired/Martine-L-Gulick-ae0ecb9d-9899-484c-b634-2fd85a77eb9d.yml`
-- `phil` `scott`
-  - `data/vt/executive/Phil-Scott-f3e613ff-3cd6-4b2c-b268-f6460d029f05.yml`
-  - `data/vt/retired/Phil-B-Scott-575d9ad9-9340-407a-8824-e009f91061f9.yml`
-- `sarah` `copeland hanzas`
-  - `data/vt/executive/Sarah-L-Copeland-Hanzas-19d6cf01-f77c-4db7-8765-af838a00bc75.yml`
-  - `data/vt/retired/Sarah-Copeland-Hanzas-389f6327-715a-47b2-b833-9869bb69074f.yml`
-
-## wa
-
-- `greg` `wheeler`
-  - `data/wa/municipalities/Greg-Wheeler-ed4c031e-8156-4961-a5b6-3af89b8e26bd.yml`
-  - `data/wa/retired/Greg-Wheeler-70ac7a50-81d6-414e-be8b-83b4a7d0c703.yml`
-- `liam` `olsen`
-  - `data/wa/retired/Liam-Olsen-172915df-d82a-449f-b7b4-4c055074208c.yml`
-  - `data/wa/retired/Liam-Olsen-d2c6c36e-094e-4ff5-928c-faa4b2b20d9b.yml`
-- `lynne` `robinson`
-  - `data/wa/retired/Lynne-Robinson-47b556ec-3584-41d6-ab99-ea85018812e4.yml`
-  - `data/wa/retired/Lynne-Robinson-ffefec62-d4ed-4263-a0cc-c0c221c9bcc0.yml`
-- `monica` `stonier`
-  - `data/wa/legislature/Monica-Jurado-Stonier-fabb9834-0e6d-476b-ba0f-50d4ecf74a43.yml`
-  - `data/wa/retired/Monica-Stonier-9e740364-9ccf-4f3c-b2df-0ea498dd9118.yml`
-
-## wi
-
-- `cory` `mason`
-  - `data/wi/retired/Cory-Mason-b58e5901-e3b6-49e1-869c-2849757ff889.yml`
-  - `data/wi/retired/Cory-Mason-f05c5fab-a7f1-46df-9c9d-49c967704190.yml`
-- `eric` `genrich`
-  - `data/wi/retired/Eric-Genrich-14d120bb-5f9d-449b-a0f6-060ba5b6d232.yml`
-  - `data/wi/retired/Eric-Genrich-7faa8a79-f7a0-40cc-aa14-84a21867344f.yml`
-- `lori` `palmeri`
-  - `data/wi/legislature/Lori-Palmeri-aef40b88-72b7-4001-b336-9210a55a2bde.yml`
-  - `data/wi/retired/Lori-Palmeri-426da80f-c348-46fd-a601-819c3a3a37ea.yml`
-- `satya` `rhodes-conway`
-  - `data/wi/municipalities/Satya-Rhodes-Conway-0537e2fe-8e96-4d05-8023-e747c92e4ad1.yml`
-  - `data/wi/retired/Satya-Rhodes-Conway-74c20321-4989-488b-adac-ba3a6cf8ca52.yml`
-
-## wv
-
-- `jeff` `campbell`
-  - `data/wv/legislature/Jeff-Campbell-81cad520-b015-42c8-b533-64a9e4596197.yml`
-  - `data/wv/retired/Jeff-Campbell-3d8e0acc-c57d-450e-aacf-3b4a656e213d.yml`
-
-## wy
-
-- `chuck` `gray`
-  - `data/wy/executive/Chuck-Gray-fc4a66ba-5fc1-47e2-8e8a-4fec762c7af6.yml`
-  - `data/wy/retired/Chuck-Gray-11bc0b6a-d71c-4d2f-83e2-8209be24e2d9.yml`
-- `dan` `laursen`
-  - `data/wy/legislature/Dan-Laursen-982cdb50-2a81-47b4-97e8-cf80b92d1412.yml`
-  - `data/wy/retired/Dan-Laursen-f3ae6a07-a963-47fb-87af-c6dda696f6be.yml`
-- `david` `northrup`
-  - `data/wy/retired/David-Northrup-b6a82760-a924-4d26-bcce-1b8a8c0fccf2.yml`
-  - `data/wy/retired/David-Northrup-d7089cdb-4701-4777-82ea-b17217194aad.yml`
-- `edward` `buchanan`
-  - `data/wy/retired/Edward-Buchanan-30b24955-fd52-42da-878b-6a33873e9d1a.yml`
-  - `data/wy/retired/Edward-Buchanan-a00fbae0-ff30-4b08-a442-64a6f0d98581.yml`
-- `eric` `barlow`
-  - `data/wy/legislature/Eric-Barlow-afa67bb0-3191-4dce-94ab-ddb3a9e7475c.yml`
-  - `data/wy/retired/Eric-Barlow-d54d2b39-7361-46f7-b4be-b5f4cb11f7b3.yml`
+- `al` `jack` `williams`: Two members of the House at the same time: Jack D. Williams of Vestavia Hills and Jack W. Williams of Wilmer https://www.alreporter.com/2018/04/05/feds-may-be-least-of-bad-jacks-worries; Jack W. Williams: House 102 2014-2018, then Senate 34 https://en.wikipedia.org/wiki/Jack_W._Williams_(politician)
+- `il` `thaddeus` `jones`: The same person holds both offices: state representative for District 29 and, since 2021-05-01, mayor of Calumet City: https://capitolnewsillinois.com/news/state-lawmaker-faces-renewed-challenges-over-calumet-city-mayoral-election/
+- `in` `earl` `harris`: Father and son. Earl L. Harris (born 1941-11-08) held House district 2 until he died on 2015-03-23: https://en.wikipedia.org/wiki/Earl_Harris_(politician); Earl L. Harris Jr. is his son and took the seat on 2016-11-09, after his mother Donna Harris held it from 2015-04-18: https://en.wikipedia.org/wiki/Earl_Harris_Jr. and https://en.wikipedia.org/wiki/Donna_Harris_(politician)
+- `ks` `mike` `thompson`: The report on the House member's 2025 resignation says "not the state senator from Shawnee". https://sunflowerstatejournal.com/lawmaker-announces-resignation-from-house/; The 2023 directory lists both at once: Senate District 10 (spouse LeAnne) and House District 33 (spouse Deborah). https://www.sos.ks.gov/publications/legislative-directory/2023-Online-Legislative-Directory.pdf
+- `ks` `ron` `ryckman`: Father and son. The senator, born 1948, was the House member for District 115; his son, born 1971, was Speaker and held District 78. https://en.wikipedia.org/wiki/Ron_Ryckman_Sr. and https://en.wikipedia.org/wiki/Ron_Ryckman_Jr.; The 2015 directory lists Ron Ryckman Jr. (78) and Ronald W. Ryckman Sr. (115) at the same time. https://www.sos.ks.gov/elections/15elec/2015_Legislative_Directory.pdf
+- `la` `mike` `johnson`: The House membership list has Mike Johnson, District 8 (Feb. 3, 2015 to Jan. 3, 2017), who resigned on election to the U.S. Congress, and Michael T. "Mike" Johnson of Rapides Parish, District 27 (from March 7, 2019), a member while the first was in Congress: https://www.legis.la.gov/legisdocs/members/h1812-2028.pdf ; Wikipedia keeps them apart too: https://en.wikipedia.org/wiki/Michael_T._Johnson
+- `la` `troy` `hebert`: Troy Michael Hebert, House District 49 (1996-2008) and Senate District 22 (2008-2010), of Jeanerette, is not Troy Jude Hebert, House District 31 since 2024: https://en.wikipedia.org/wiki/Troy_Hebert (its hatnote says so) ; the House membership list has them in different districts and parties: https://www.legis.la.gov/legisdocs/members/h1812-2028.pdf
+- `ma` `john` `keenan`: Two people in the same General Court: John D. Keenan of Salem (House, 7th Essex, code JDK1, born 1965-04-04, later president of Salem State University) https://en.wikipedia.org/wiki/John_D._Keenan; John F. Keenan of Quincy (Senate, Norfolk and Plymouth since 2011, code JFK0, born 1964) https://en.wikipedia.org/wiki/John_F._Keenan_(politician)
+- `me` `david` `burns`: Maine Law Library's legislator database has two people: David C. Burns of Whiting (House 32 in the 124th-125th, Senate 29 in the 126th, Senate 6 in the 127th) and David R. Burns of Alfred (House 138 in the 125th, resigned 1/31/2012). Both sat in the 125th House. https://history.mainelegislature.org/Presto/content/Detail.aspx?ctID=ODgyNDUwY2YtMzg1Ny00OWNhLWJhOTItYzE5YTYxNzIwZjdh&rID=MTYyNA== and https://history.mainelegislature.org/Presto/content/Detail.aspx?ctID=ODgyNDUwY2YtMzg1Ny00OWNhLWJhOTItYzE5YTYxNzIwZjdh&rID=MTYyNQ==
+- `mn` `paul` `anderson`: Paul H. Anderson, born 6/15/1951, of Starbuck, House since 2009 https://www.lrl.mn.gov/legdb/fulldetail?ID=15301; Paul T. Anderson, born 9/18/1973, of Plymouth, Senate 44, 2017-2020 https://www.lrl.mn.gov/legdb/fulldetail?ID=15477
+- `mo` `tommie` `pierson`: Father and son. Tommie Pierson Jr. is the son of Tommie Pierson Sr. and followed him in district 66: https://en.wikipedia.org/wiki/Tommie_Pierson_Jr.; House archive has separate member ids: Sr. 497 (https://archive.house.mo.gov/MemberDetails.aspx?year=2015&code=R&district=066), Jr. 1922 (https://archive.house.mo.gov/MemberDetails.aspx?year=2017&code=R&district=066)
+- `sc` `luke` `rankin`: Two people. Senator Luke A. Rankin, attorney, born April 9, 1962 in Horry County, son of O. A. and Dorothy Rankin: https://www.scstatehouse.gov/member.php?code=1511363455; Representative Luke S. (Samuel) Rankin, born Aug. 16, 1997 in Greenville, son of Gregory Rankin and Kari Joy, Laurens County: https://www.scstatehouse.gov/member.php?code=1510227092
+- `tx` `eddie` `lucio`: Father and son. The Legislative Reference Library lists Eduardo A. "Eddie" Lucio, Jr. (Senate 27, 1991-2023) https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=49 and Eduardo "Eddie" Lucio III (House 38, 2007-2022) https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5628 separately, with overlapping terms.; Lucio III's biography names Eddie Lucio Jr. as his father. https://en.wikipedia.org/wiki/Eddie_Lucio_III
 
 ## Resolved
 
@@ -1425,3 +180,511 @@ Redistricting and chamber changes had left one record per seat; merged into the 
 - `hi` `josh` `green`: consolidated the retired Senate record (342ddd0b) into executive (c7e5e0d4), deleted retired file
 - `va` `ralph` `northam`: consolidated the retired Senate record (8214605b) into the retired governor record (dd95825c)
 - `wa` `steve` `hobbs`: consolidated the retired Senate record (14816361) into executive (4a203502), deleted retired file
+
+### AK merge, December 2026
+
+- `ak` `kevin` `meyer`: ef900e86 into d3a387fa (One biography covers the House, the Senate and lieutenant governor: https://en.wikipedia.org/wiki/Kevin_Meyer_(politician))
+
+### AR merge, December 2026
+
+- `ar` `ashley` `hudson`: 1099474b into 0e0e799b (The official member page uses the same photo number (597) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Hudson&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=Hudson&ddBienniumSession=2023%2F2023R; The kept file's image (566) is Andrew Collins's photo; her official page shows 597. House page: 93rd, 94th and 95th General Assemblies: https://www.arkansashouse.org/district/75)
+- `ar` `brian` `evans`: 844b8ab2 into a1614a7c (The official member page uses the same photo number (568) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Evans&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=Evans&ddBienniumSession=2023%2F2023R)
+- `ar` `carol` `dalby`: 495926c5 into 247b430e (The official member page uses the same photo number (525) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Dalby&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=Dalby&ddBienniumSession=2023%2F2023R)
+- `ar` `clint` `penzo`: 73f7d9f8 into 6c773215 (Senate biography: elected to the Senate in 2022, served in the Arkansas House from 2017 through 2022: https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2F2027%2FMember%20Profiles%2FSenator+Penzo+-+Senator+Bio.pdf)
+- `ar` `danny` `watson`: 4e317d99 into 6dbac93f (The official member page uses the same photo number (536) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Watson&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=Watson&ddBienniumSession=2023%2F2023R)
+- `ar` `dave` `wallace`: 01055e2b into f009d442 (The official member page uses the same photo number (518) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=D.+Wallace&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=D.+Wallace&ddBienniumSession=2023%2F2023R; The official page lists both offices: House 2015, Senate 2017, 2019, 2021, 2023, 2025: https://www.arkleg.state.ar.us/Legislators/Detail?member=D.+Wallace&ddBienniumSession=2025%2F2025R)
+- `ar` `gary` `stubblefield`: 616dd7e2 into b4087806 (The official member page uses the same photo number (406) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=G.+Stubblefield&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=G.+Stubblefield&ddBienniumSession=2023%2F2023R)
+- `ar` `george b.` `mcgill`: b9437b92 into 3e9324f3 (Mayor since January 2019 after three terms in the Arkansas House: https://talkbusiness.net/2026/03/fort-smith-mayor-mcgill-will-not-seek-a-third-term-notes-challenges-opportunities/)
+- `ar` `grant` `hodges`: 62260ac2 into fffc4c69 (One biography covers both seats, District 96 (2015-2020) and District 14 (2023-2025): https://en.wikipedia.org/wiki/Grant_Hodges)
+- `ar` `greg` `hines`: 913ca0fb into 4a61afcc (The city lists one Mayor Greg Hines since January 1, 2011, now through December 31, 2028: https://www.rogersar.gov/738/Mayors-Office)
+- `ar` `jay` `richardson`: 2e8688ce into 65961429 (The official member page uses the same photo number (562) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Richardson&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=J.+Richardson&ddBienniumSession=2023%2F2023R)
+- `ar` `jimmy` `hickey`: 58934086 into c083823a (The official member page uses the same photo number (409) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Hickey&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=Hickey&ddBienniumSession=2023%2F2023R)
+- `ar` `jon` `eubanks`: d6eb5613 into 3220c1b9 (The official member page uses the same photo number (357) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Eubanks&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=Eubanks&ddBienniumSession=2023%2F2023R)
+- `ar` `josh` `miller`: c3c73d2f into ad87b082 (The official member page uses the same photo number (432) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Miller&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=Miller&ddBienniumSession=2023%2F2023R)
+- `ar` `justin` `gonzales`: 71773db4 into 96dbbbb4 (The official member page uses the same photo number (481) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Gonzales&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=Gonzales&ddBienniumSession=2023%2F2023R)
+- `ar` `keith` `brooks`: 421c662e into d4c881c3 (The official member page uses the same photo number (588) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Brooks&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=Brooks&ddBienniumSession=2023%2F2023R)
+- `ar` `lane` `jean`: b68672f5 into e04b2e49 (The official member page uses the same photo number (364) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Jean&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=Jean&ddBienniumSession=2023%2F2023R)
+- `ar` `lee` `johnson`: 3e79119d into 4a794d08 (The official member page uses the same photo number (556) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=L.+Johnson&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=L.+Johnson&ddBienniumSession=2023%2F2023R)
+- `ar` `les` `eaves`: e0974602 into 7d85c10d (The official member page uses the same photo number (476) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Eaves&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=Eaves&ddBienniumSession=2023%2F2023R)
+- `ar` `rick` `mcclure`: bcd154e4 into 9b76655d (The official member page uses the same photo number (586) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=McClure&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=McClure&ddBienniumSession=2023%2F2023R)
+- `ar` `ricky` `hill`: 24a31239 into faf89935 (The official member page uses the same photo number (545) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Hill&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=Hill&ddBienniumSession=2023%2F2023R)
+- `ar` `ron` `mcnair`: dd44b7ab into c45493e9 (The official member page uses the same photo number (492) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=McNair&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=McNair&ddBienniumSession=2023%2F2023R)
+- `ar` `sonia` `barker`: ca6b1551 into bd3c22f6 (The official member page uses the same photo number (520) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Barker&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=Barker&ddBienniumSession=2023%2F2023R)
+- `ar` `stephanie` `flowers`: 8d8f904b into 536c6536 (The official member page uses the same photo number (339) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=S.+Flowers&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=S.+Flowers&ddBienniumSession=2023%2F2023R)
+- `ar` `tony` `furman`: 29f5644d into 55779b79 (The official member page uses the same photo number (587) for this person in the old and new districts: https://www.arkleg.state.ar.us/Legislators/Detail?member=Furman&ddBienniumSession=2021%2F2021R and https://www.arkleg.state.ar.us/Legislators/Detail?member=Furman&ddBienniumSession=2023%2F2023R)
+
+### CA merge, December 2026
+
+- `ca` `aja` `brown`: 7451e00b into 2bb63001 (Both files are the mayor of Compton with the same name and city hall address; the city had one mayor of that name. https://en.wikipedia.org/wiki/Aja_Brown)
+- `ca` `bill` `zimmerman`: bb6e1e33 into 3990341b (Both files are the mayor of Menifee with the same name and city hall address; the city had one mayor of that name. His farewell covers 2018 to 2024: https://menifee247news.blogspot.com/2024/12/mayor-zimmermans-farewell-message-to-menifee-residents.html)
+- `ca` `blanca` `pacheco`: 5af955d4 into f2ba8154 (Assembly biography says she was twice Mayor of Downey: https://a64.asmdc.org/biography)
+- `ca` `cameron` `smyth`: 882872bc, 0cc78336 into 16e1cf9c (One biography covers the Assembly and the Santa Clarita council and mayoralty: https://www.joincalifornia.com/candidate/6495 and https://scvhistory.com/scvhistory/sc0010.htm)
+- `ca` `carol` `dutra-vernaci`: 40737603 into 611c6cfe (Both files are the mayor of Union City with the same name and city hall address; the city had one mayor of that name. She was mayor from 2012 to 2024: https://tricityvoice.com/?p=39988)
+- `ca` `darrell` `steinberg`: 9a11af5e into b16c60c3 (One biography covers the Senate and the Sacramento mayoralty: https://www.joincalifornia.com/candidate/6057)
+- `ca` `ellen` `kamei`: 452427e0 into 6650db22 (The 2025 article says it was her second time as mayor after 2021: https://www.mv-voice.com/news/2025/01/15/kamei-picked-as-mountain-views-new-mayor-ramos-as-vice-mayor/)
+- `ca` `fred` `smith`: a84ec045 into bd739820 (Both files are the mayor of Buena Park with the same name and city hall address; the city had one mayor of that name. Same email and phone too. Listed as mayor in Nov 2020: https://cob.oc.gov/sites/cob/files/2020-11/11-12-20%20minutes.pdf)
+- `ca` `heidi` `harmon`: 3d7703c6 into 7b4b7067 (Both files are the mayor of San Luis Obispo with the same name and city hall address; the city had one mayor of that name. https://en.wikipedia.org/wiki/Heidi_Harmon)
+- `ca` `joe` `vinatieri`: 3ab695b7 into a21dba70 (Both files are the mayor of Whittier with the same name and city hall address; the city had one mayor of that name. He was mayor from 2016 to 2026: https://wavepublication.com/?p=26440)
+- `ca` `keith l.` `mashburn`: 620b158c into 30a05a33 (Both files are the mayor of Simi Valley with the same name and city hall address; the city had one mayor of that name. The city biography says he was elected in 2018 and 2020: https://simivalley.org/home/showdocument?id=21629)
+- `ca` `kevin` `mccarty`: 723bd312 into 8b3e796b (One biography covers the Assembly and the Sacramento mayoralty: https://www.joincalifornia.com/candidate/14030)
+- `ca` `l. dennis` `michael`: 41e4c4fa into f2d123d9 (Both files are the mayor of Rancho Cucamonga with the same name and city hall address; the city had one mayor of that name. Same email and phone; elected mayor in 2010, 2014, 2018 and 2022: https://www.cityofrc.us/directory/l-dennis-michael)
+- `ca` `larry` `klein`: 39f44874 into a1f5352b (Both files are the mayor of Sunnyvale with the same name and city hall address; the city had one mayor of that name. Same email and phone. Mayor since 2019: https://sirinc2.org/branch62/Photos/MayorKlein-SIR-2022-Apr.pdf)
+- `ca` `mary` `salas`: d9305e9b into eae08829 (One biography covers the Assembly and the Chula Vista mayoralty: https://www.joincalifornia.com/candidate/6423 and https://en.wikipedia.org/wiki/Mary_Salas)
+- `ca` `maryann` `edwards`: 08de737a into 0fed44d2 (Both files are the mayor of Temecula with the same name and city hall address; the city had one mayor of that name. Same email and phone. https://patch.com/california/temecula/temecula-says-goodbye-long-time-councilman-mike-naggar)
+- `ca` `roger` `niello`: 917e90ed into ee85bc79 (One biography covers the Assembly and the Senate: https://www.joincalifornia.com/candidate/6154)
+- `ca` `susan m.` `landry`: f7853ff4 into 1c4e63bd (Both files are the mayor of Campbell with the same name and city hall address; the city had one mayor of that name. Same email. https://campbellca.gov/AgendaCenter/ViewFile/Minutes/_12172024-3018)
+- `ca` `tim` `mcgallian`: 8838356e into cc2b6524 (Both files are the mayor of Concord with the same name and city hall address; the city had one mayor of that name. He was mayor for 2020 and kept for 2021: https://localnewsmatters.org/?p=44327)
+
+### CO merge, December 2026
+
+- `co` `dafna` `michaelson jenet`: a37712a4 into 3818c80e (One biography covers both offices: House District 32, then appointed to Senate District 21. https://www.senatedems.co/newsroom/president-fenberg-welcomes-michaelson-jenet-to-senate)
+- `co` `jeni` `arndt`: e058cefb into a5d3543a (Fort Collins news on her last meeting: before being elected mayor in 2021 she was the House District 53 representative. https://groups.google.com/a/co.larimer.co.us/g/commissioner_kefalas_public/c/F1Cf1USa-RE)
+- `co` `joseph` `salazar`: 2a7df723 into 47348619 (Same seat (House District 31), and one biography covers 2013 to 2019: elected in 2012, served until 2019. https://en.wikipedia.org/wiki/Joe_Salazar; The official roster lists one "SALAZAR, Joseph A", District 31, civil rights attorney. https://content.leg.colorado.gov/sites/default/files/2017-membership-of-the-senate-and-house-accessible.pdf)
+- `co` `leroy` `garcia`: ce857cd8 into 6aa0113f (One article covers both: one term in the House in the 2013-14 sessions, elected to the Senate in 2014, resigned February 2022. https://www.coloradopolitics.com/2022/02/22/colorado-senate-bids-farewell-to-leroy-garcia-elects-new-leader-unanimously-005c1228-940a-11ec-a26d-9f4092dcf45d)
+- `co` `perry` `will`: 221d86f6 into c4686ac9 (The report on his Senate oath says he was the House District 57 representative before. https://www.kiowacountypress.net/content/perry-will-sworn-colorado-senate-filling-former-sen-bob-rankins-seat)
+- `co` `tom` `sullivan`: 7a09a2fa into dc9056b8 (His Senate biography: elected to House District 37 in 2018, two terms, then to the Senate in 2022. https://www.senatedems.co/tom-sullivan)
+- `co` `tony` `exum`: a7c5f656 into 473bd095 (His Senate biography: House District 17, elected in 2012, 2016, 2018 and 2020, then to the Senate in 2022. https://www.senatedems.co/tony-exum)
+
+### CT merge, December 2026
+
+- `ct` `brenda l.` `kupchick`: d9f16dc8 into d799c3ad (CT Mirror, 22 Nov 2019: state representative resigned that day, takes office Monday (25 Nov) as Fairfield chief elected official https://ctmirror.org/2019/11/22/first-selectwoman-elect-kupchick-resigns-house-seat/; Secretary of the State: House resignation effective 1:00pm 22 Nov 2019 https://portal.ct.gov/sots/press-releases/previous-years/2019-press-releases/secretary-merrill-receives-the-resignation-of-state-representative-brenda-kupchick)
+- `ct` `james` `maroney`: 71aa6702 into f37ce303 (Wikipedia: one biography covers House 119 (2013-2015) and Senate 14 (since January 9, 2019) https://en.wikipedia.org/wiki/James_Maroney; Senate bio: first elected to the 14th District in 2018 https://senatedems.ct.gov/senator/james-maroney/bio)
+- `ct` `len` `suzio`: f07d1ea1 into dfa7d6da (Wikipedia: one biography covers Senate 13 in 2011-2013 and 2017-2019 https://en.wikipedia.org/wiki/Len_Suzio; CT Mirror, Monday 28 Feb 2011: Suzio sworn in that day; two other special-election winners took their oaths Friday https://ctmirror.org/2011/02/28/tom-scott-90s-tax-protester-notches-win-meriden/)
+- `ct` `marilyn` `moore`: 8d113751 into 41d83b98 (Both files put Marilyn Moore in Senate 22 from January 2015; one person held that seat 2015-2025 https://en.wikipedia.org/wiki/Marilyn_Moore_(politician))
+
+### DC merge, December 2026
+
+- `dc` `robert` `white`: 039d6153 into 07b9c384 (One Robert C. White Jr. has held the at-large seat since September 16, 2016, and both files link to the council page for Robert C. White, Jr.: https://en.wikipedia.org/wiki/Robert_White_(Washington,_D.C.,_politician))
+
+### DE merge, December 2026
+
+- `de` `earl g.` `jaques`: 5ed571c2 into 107bd04c (One Earl G. Jaques Jr. represented District 27 from 2008 to 2020. That page cites the same legis.delaware.gov record (ae7620e710b22100852569d800535e07) that the older file links to: https://en.wikipedia.org/wiki/Earl_Jaques_Jr.)
+
+### FL merge, December 2026
+
+- `fl` `bruce` `antone`: 46ab1d9a into 617888c1 (myfloridahouse.gov memberid=4269; one biography covers districts 39, 46 and 41: https://en.wikipedia.org/wiki/Bruce_Antone)
+- `fl` `bryan` `nelson`: 98d5c583 into c9b86ba5 (one biography covers the House and the mayoralty: https://en.wikipedia.org/wiki/Bryan_Nelson)
+- `fl` `cord` `byrd`: 52b678b9 into bf19e4db (one biography covers the House and Secretary of State: https://en.wikipedia.org/wiki/Cord_Byrd)
+- `fl` `heather` `fitzenhagen`: 86feda61 into 737bedf7 (both files link flhouse.gov member 4574; one biography covers 2012-2020: https://en.wikipedia.org/wiki/Heather_Fitzenhagen)
+- `fl` `holly` `raschein`: 5e7307f2 into 788fd221 (both files link flhouse.gov member 4562; one biography covers 2012-2020: https://en.wikipedia.org/wiki/Holly_Merrill_Raschein)
+- `fl` `jeff` `clemens`: 89b85b1c into a5324bcf (both photos carry Florida Senate member number 5097; the Senate lists his service 2012-2018 on one page: https://www.flsenate.gov/Senators/2014-2016/s27)
+- `fl` `joe` `negron`: 826d9906 into 401f6e59 (both photos carry Florida Senate member number 4688; the Senate lists his service 2008-2018 on one page: https://www.flsenate.gov/Senators/2016-2018/s25)
+- `fl` `john` `rees`: b72eb120 into 9425b1d1 (one John Rees has been mayor since 2008: https://www.orangeobserver.com/news/2026/nov/20/winter-garden-mayor-john-rees-will-seek-reelection/)
+- `fl` `kathleen` `passidomo`: d360a7bc into ae123d54 (one biography covers the House and Senate: https://en.wikipedia.org/wiki/Kathleen_Passidomo)
+- `fl` `rick` `kriseman`: 19812604 into 18a7fdec (one biography covers the House and the mayoralty: https://en.wikipedia.org/wiki/Rick_Kriseman)
+- `fl` `shelly` `petrolia`: a1f473a5 into b488f0f6 (one Shelly Petrolia was mayor 2018-2024: https://thecoastalstar.com/profiles/blogs/delray-beach-mayor-shelly-petrolia-farewell)
+- `fl` `tim` `pospichal`: 1eb9840d into b1f95762 (the commission elected the same Timothy J. Pospichal mayor every year from 2015 to 2020: city minutes, https://weblink.auburndalefl.com/WebLink/DocView.aspx?id=295859&dbid=0&repo=CityOfAuburndale)
+- `fl` `tracy` `upchurch`: 3cc073f5 into 6e94b96d (one Tracy Upchurch was mayor 1990-1992 and from 2019: https://gargoyle.flagler.edu/struck-by-lightning-twice-upchurch-returns-to-mayors-seat-27-years-later/)
+
+### GA merge, December 2026
+
+- `ga` `derrick` `jackson`: 9c6d1032 into 9046fcb2 (Both files carry georgia_id 4891 and the legis.ga.gov page members/house/4891; The Citizen: sworn in June 29, 2023, start of his fourth term https://thecitizen.com/2023/07/03/rep-derrick-jackson-sworn-in-for-2023-2024-legislative-term-2/)
+- `ga` `doug` `stoner`: 1bb829c7 into 52457c0b (Both files carry the General Assembly member number 45 (georgia_id 45; senate.ga.gov Member=45); Wikipedia: one biography covers House 34, Senate 6 and House 40 https://en.wikipedia.org/wiki/Doug_Stoner)
+- `ga` `hardie` `davis`: 37cb3792 into 659265e0 (His resume: Mayor 2015-, Senator 22nd 2010-2015, Representative 122nd 2007-2010 https://media.theaugustapress.com/uploads/2021/09/H.-Davis-Resume_Redacted.pdf; Wikipedia: Senate from February 8, 2010; mayor from January 1, 2015 https://en.wikipedia.org/wiki/Hardie_Davis)
+- `ga` `van` `johnson`: 7037800c into 31ddbce1 (One mayor for both terms: city minutes of the 2 Jan 2024 inauguration, Mayor Van R. Johnson II https://agenda.savannahga.gov/content/files/draft-minutes_january2-2024_special-called-meeting_inauguration_1.pdf; First oath at a New Year church event, ceremony 2 Jan 2020 https://www.connectsavannah.com/community-2/come-on-up-to-the-table-mayor-johnson-stresses-themes-of-inclusiveness-at-inauguration-13809636/)
+
+### HI merge, December 2026
+
+- `hi` `james kunane` `tokioka`: d9351eed into c2096cdc (One biography covers District 15 (2006-2022) and District 16 (2022-2023): https://en.wikipedia.org/wiki/James_Tokioka; the state election results use the same ballot name, James Kunane Tokioka, in both districts: https://files.hawaii.gov/elections/files/results/2020/general/histatewide.pdf https://files.hawaii.gov/elections/files/results/2022/general/histatewide.pdf)
+- `hi` `linda` `ichiyama`: f263427a into 546ef7bf (One biography covers District 31 (elected 2010), District 32 (from 2012) and the later terms: https://en.wikipedia.org/wiki/Linda_Ichiyama; the state results list Linda E. Ichiyama in 31 (2010) and 32 (2012, 2014): https://files.hawaii.gov/elections/files/results/2010/general/histatewide.pdf https://files.hawaii.gov/elections/files/results/2012/general/histatewide.pdf)
+- `hi` `mike` `gabbard`: 926b2548 into 9f87e7d6 (One biography covers Districts 19, 20 and 21: https://en.wikipedia.org/wiki/Mike_Gabbard; the state results list Mike Gabbard in 19 (2006, 2010), 20 (2012, 2020) and 21 (2022): https://files.hawaii.gov/elections/files/results/2012/general/histatewide.pdf https://files.hawaii.gov/elections/files/results/2022/general/histatewide.pdf)
+- `hi` `richard` `creagan`: 0e1a9a28 into b8877741 (Only one Richard P. Creagan held House District 5, from his January 2014 appointment to 2020: https://en.wikipedia.org/wiki/Richard_Creagan and https://www.hawaiitribune-herald.com/2014/01/11/hawaii-news/abercrombie-appoints-creagan/)
+- `hi` `sam` `kong`: ba497986 into cbf4fe33 (Sam Kong and Sam Satoru Kong are one candidate in House District 33: Kong, Sam in the 2014 results and Kong, Sam Satoru in 2020, with one biography: https://en.wikipedia.org/wiki/Sam_Satoru_Kong https://files.hawaii.gov/elections/files/results/2014/general/histatewide.pdf https://files.hawaii.gov/elections/files/results/2020/general/histatewide.pdf)
+
+### IA merge, December 2026
+
+- `ia` `amy` `nielsen`: 14aced68 into 0ed1d7f1 (legis.iowa.gov personid=18050; legis.iowa.gov pid=18050)
+- `ia` `anne` `osmundson`: f7c967d7 into 5afd80c1 (legis.iowa.gov personid=27029; legis.iowa.gov pid=27029)
+- `ia` `bob` `kressig`: 5f79b082 into bdd055a7 (legis.iowa.gov personid=781; legis.iowa.gov pid=781)
+- `ia` `bobby` `kaufmann`: 96b02859 into 657c7d2d (legis.iowa.gov id=10756; legis.iowa.gov personid=10756)
+- `ia` `brian` `lohse`: 076d9aaa into e0d66082 (legis.iowa.gov personid=27022; legis.iowa.gov pid=27022)
+- `ia` `cherielynn` `westrich`: 5ef366c0 into f4803b48 (legis.iowa.gov personid=30654; legis.iowa.gov pid=30654)
+- `ia` `cindy` `winckler`: 70a12248 into 84279bc7 (legis.iowa.gov personid=44; legis.iowa.gov pid=44)
+- `ia` `dave` `jacoby`: 4c535bc4 into 55c46119 (legis.iowa.gov personid=320; legis.iowa.gov pid=320)
+- `ia` `dawn` `driscoll`: 20af7fbf into fe90f2b2 (legis.iowa.gov personid=30548; legis.iowa.gov pid=30548)
+- `ia` `dennis` `guth`: 306bac58 into 1e11235a (legis.iowa.gov personid=10726; legis.iowa.gov pid=10726)
+- `ia` `eddie` `andrews`: 93b7c1cc into 258e0f31 (legis.iowa.gov personid=30650; legis.iowa.gov pid=30650)
+- `ia` `eric` `giddens`: 5d41736d into 83a23151 (legis.iowa.gov personid=28254; legis.iowa.gov pid=28254)
+- `ia` `eric` `gjerde`: bcc8455f into 8e424b53 (legis.iowa.gov personid=30659; legis.iowa.gov pid=30659)
+- `ia` `heather` `matson`: 79d03429 into ba713234 (legis.iowa.gov personid=27023; legis.iowa.gov pid=27023)
+- `ia` `herman` `quirmbach`: f1658c80 into d3b3bc8e (legis.iowa.gov personid=161; legis.iowa.gov pid=161)
+- `ia` `jennifer` `konfrst`: f8a5dfc0 into 522b14b8 (legis.iowa.gov personid=27026; legis.iowa.gov pid=27026)
+- `ia` `john` `forbes`: 2f46318a into 0695ec27 (legis.iowa.gov personid=10739; legis.iowa.gov pid=10739)
+- `ia` `jon` `dunwell`: 273104f3 into 7a97018b (legis.iowa.gov personid=32165; legis.iowa.gov pid=32165)
+- `ia` `lindsay` `james`: 5d24f3bc into 2f43be90 (legis.iowa.gov personid=27039; legis.iowa.gov pid=27039)
+- `ia` `ross` `wilburn`: 4c300623 into 068a7290 (legis.iowa.gov personid=28701; legis.iowa.gov pid=28701)
+- `ia` `shannon` `latham`: 15a5304e into 90ea16da (lathamforiowa.us7.list-manage.com id=80ffe32ef8; legis.iowa.gov personid=30651)
+
+### ID merge, December 2026
+
+- `id` `christy` `perry`: 7d210a5b into 4eb7f9b3 (Same birth date (6/4/1968) and Nampa address in the Blue Books for District 13 (2011-12) and District 11 (2013-14) https://archive.sos.idaho.gov/blue_book/bluebook-11-12.pdf https://archive.sos.idaho.gov/blue_book/bluebook-13-14.pdf; Blue Book 2017-18 roster: Perry, Christy, House 2010-2018 https://archive.sos.idaho.gov/blue_book/bluebook-17-18.pdf)
+- `id` `daniel` `johnson`: 50aa3753 into 97b7bc48 (City biography of the mayor: served District 6 in the Idaho Legislature from 2011 until he became mayor https://www.cityoflewiston.org/372/Daniel-Johnson)
+- `id` `jeff` `thompson`: 7e518268 into 06d76e92 (Same birth date (9/16/1963) and Idaho Falls address in the Blue Books for District 33 (2011-12) and District 30 (2013-14) https://archive.sos.idaho.gov/blue_book/bluebook-11-12.pdf https://archive.sos.idaho.gov/blue_book/bluebook-13-14.pdf; Blue Book 2017-18: Jeff Thompson, District 30, 5 terms, 2008-2018 https://archive.sos.idaho.gov/blue_book/bluebook-17-18.pdf)
+- `id` `jim` `patrick`: eee10503 into 54d254b5 (Blue Book 2021-22: Jim L. Patrick, Senate District 25, 2012-2022, served 3 terms in the House 2006-2012 https://archive.sos.idaho.gov/blue_book/bluebook-21-22.pdf)
+- `id` `lawerence` `denney`: 66ed85af into 5704ac44 (Secretary of State biography: elected to the House from District 13 in 1990, then represented District 9 from 1996 https://archive.sos.idaho.gov/blue_book/bluebook-17-18.pdf; Blue Book roster: Denney, Lawerence, House 1991-1992, 1997-2014; Secretary of State from 01/05/2015 https://archive.sos.idaho.gov/blue_book/bluebook-21-22.pdf)
+- `id` `mathew` `erpelding`: 6979490b into 1903ff33 (Blue Book 2017-18: Mathew W. "Mat" Erpelding (D), District 19, 3 terms, 2012-2018; one roster entry, 2012-2019, in https://archive.sos.idaho.gov/blue_book/bluebook-21-22.pdf)
+- `id` `phil` `hart`: 013a5528 into 202344ed (Senator Hart's legislature page: 3rd term, served 4 terms in the House 2004-2012 https://legislature.idaho.gov/legislators/membership/2027/id26/)
+
+### IL merge, December 2026
+
+- `il` `daniel` `biss`: 800445ad into c15bcf05 (The city biography of the mayor says he served in the Illinois House and Senate for eight years before becoming mayor: https://www.cityofevanston.org/government/city_council/mayor.php)
+- `il` `george` `van dusen`: 132f9cc6 into 7ef9fe40 (One man was mayor of Skokie without a break from 1999 to 2025, covering both old roles: https://nadignewspapers.com/skokie-changing-with-election-of-new-mayor-tennes/; Inferred dates: 2001-04-16 is the Monday before the April 19, 2001 report of the oath, 2009-05-04 the Monday before the May 7, 2009 report, and 2005-04-18 the third Monday in April. He was named mayor by January 7, 1999: https://skokienewspaperindex.com/tag/van-dusen-george/)
+- `il` `kevin` `burns`: d7d6036e into 5e9eff58 (One man has been mayor of Geneva since May 7, 2001; in May 2025 he began his 25th year in the office: https://www.dailyherald.com/2025/05/07/geneva-mayor-council-members-take-oaths-of-office/; Inferred dates: the ends in 2005, 2009, 2013 and 2017 are the first Monday in May, the day of the known oaths in 2001, 2019, 2021 and 2025)
+- `il` `mary` `alexander-basta`: 4220ba19 into c35566d3 (One woman has been mayor of Bolingbrook since August 1, 2020, and was elected in 2021 and 2025, covering both old roles: https://www.bolingbrook.gov/executive and https://www.cbsnews.com/chicago/news/bolingbrook-mayor-mary-alexander-basta-arab-american-heritage-month/; Inferred dates: 2021-05-11 and 2029-05-08 are the second Tuesday in May, the day of the May 13, 2025 oath and the May 14, 2019 one. No source found for the 2021 oath)
+- `il` `wayne` `rosenthal`: 002fb74d into 5a23473f (The official member page gives his service as January 2011-January 2015 and January 2023-Present, covering both files: https://www.ilga.gov/House/Members/Details/3434)
+
+### IN merge, December 2026
+
+- `in` `connie` `lawson`: 8382a68a into 81fd1ddd (Governor appointed "longtime District 24 state senator" Connie Lawson as secretary of state on 2012-03-16; she resigned from the Senate and was sworn in that day: https://www.bannergraphic.com/story/1826992.html; Her Senate web page, quoted at the appointment: elected to the Indiana State Senate in 1996: https://www.wbaa.org/post/state-senator-becomes-new-secretary-state)
+
+### KS merge, December 2026
+
+- `ks` `brandon` `whipple`: a3bc67f4 into 99d17def (He resigned from House District 96 on January 13, 2020 to become mayor of Wichita. https://news.ballotpedia.org/2020/01/15/whipple-resigns-from-kansas-house-of-representatives-to-become-mayor-of-wichita/)
+- `ks` `brandon` `woodard`: 7e82e21f into c56cf970 (The legislature uses one member page (rep_woodard_brandon_1) for District 30 and District 108; both files cite it. https://www.kslegislature.gov/li/b2025_26/members/rep_woodard_brandon_1/; One biography covers his House service since 2019. https://en.wikipedia.org/wiki/Brandon_Woodard)
+- `ks` `dan` `goddard`: 804bbf3c into 2d7cf122 (One biography covers both: Senate District 15 from 2017 to 2021, House District 7 from 2023 until his death on October 29, 2026. https://en.wikipedia.org/wiki/Dan_Goddard)
+- `ks` `laura` `kelly`: 2a1eea1d into 2654d836 (One biography covers both: state senator for the 18th District from 2005 until her 2019 inauguration as governor. https://en.wikipedia.org/wiki/Laura_Kelly)
+- `ks` `scott` `schwab`: 6a7ea31f into 5ef16835 (His official biography: elected to the Kansas House in 2002, later Speaker Pro Tempore, now Secretary of State. https://sos.ks.gov/about/schwab-biography.html)
+- `ks` `usha` `reddi`: 0db9f5c4 into 5f39e157 (The report on her Senate oath says she was mayor in 2016 and again in 2020. https://americanbazaaronline.com/2023/01/12/usha-reddi-sworn-in-as-kansas-state-senator-452094/)
+
+### LA merge, December 2026
+
+- `la` `cameron` `henry`: 7ab1d262 into 684d1cc7 (One biography covers House District 82 (2008-2020) and Senate District 9 (from 2020): https://en.wikipedia.org/wiki/Cameron_Henry)
+- `la` `john bel` `edwards`: 52134ed5 into 149f1e2a (One biography covers House District 72 and the governorship: https://en.wikipedia.org/wiki/John_Bel_Edwards; WBRZ reports the governor-elect resigning the House District 72 seat: https://www.wbrz.com/news/edwards-resigns-house-seat-during-governor-s-transition)
+- `la` `sharon weston` `broome`: 6ff6d27f into 1526d628 (One biography covers the House, the Senate and the mayor-president office: https://en.wikipedia.org/wiki/Sharon_Weston_Broome)
+
+### MA merge, December 2026
+
+- `ma` `aaron` `michlewitz`: 9d25e0a4 into 4183f327 (Both files link the same General Court member code, AMM1, whose profile is Aaron Michlewitz: https://malegislature.gov/Legislators/Profile/AMM1; Every election, all in 3rd Suffolk: https://electionstats.state.ma.us/candidates/view/Aaron-M-Michlewitz)
+- `ma` `adrian` `madaro`: cf3448cf into f8772f1e (Both files link the same General Court member code, ACM1, whose profile is Adrian C. Madaro: https://malegislature.gov/Legislators/Profile/ACM1; Every election, all in 1st Suffolk: https://electionstats.state.ma.us/candidates/view/Adrian-C-Madaro)
+- `ma` `angelo` `puppolo`: 53918ad0 into 8302648f (Both files link the same General Court member code, AJP1, whose profile is Angelo J. Puppolo, Jr.: https://malegislature.gov/Legislators/Profile/AJP1; Every election, all in 12th Hampden: https://electionstats.state.ma.us/candidates/view/Angelo-J-Puppolo-Jr)
+- `ma` `barbara` `l'italien`: 330d78ce into 44d678cb (Both files link the same General Court member code, BAL0, whose profile is Barbara A. L'Italien: https://malegislature.gov/Legislators/Profile/BAL0; One biography covers her House (2003-2011) and Senate (2015-2019) service: https://en.wikipedia.org/wiki/Barbara_L%27Italien)
+- `ma` `daniel` `cullinane`: 2247ed2c into 2c809d40 (Both files link the same General Court member code, D_C1, whose profile is Daniel R. Cullinane: https://malegislature.gov/Legislators/Profile/D_C1; Took the oath 2013-09-25: https://malegislature.gov/Journal/House/188/hj09252013.pdf)
+- `ma` `david j.` `narkewicz`: 3b9c87d8 into 1602c8e0 (Same name and same office (Mayor of Northampton); one person held it from 2011 to January 2022: https://gazettenet.com/?p=141525; Terms: elected November 2011 for two years, then to four-year terms in 2013 and 2017 (same article))
+- `ma` `harold` `naughton`: 9a42cd75 into 33017dde (Both files link the same General Court member code, HPN1, whose profile is Harold P. Naughton, Jr.: https://malegislature.gov/Legislators/Profile/HPN1; Every election from 1994 to 2018, all in 12th Worcester: https://electionstats.state.ma.us/candidates/view/Harold-P-Naughton-Jr)
+- `ma` `james` `lyons`: 0991e0b6 into c86cc627 (Both files link the same General Court member code, JJL1, whose profile is James J. Lyons, Jr.: https://malegislature.gov/Legislators/Profile/JJL1; Elections 2010-2018, all in 18th Essex: https://electionstats.state.ma.us/candidates/view/James-J-Lyons-Jr)
+- `ma` `john` `lawn`: 4d955a7b into 1ea6937d (Both files link the same General Court member code, JJL2, whose profile is John J. Lawn, Jr.: https://malegislature.gov/Legislators/Profile/JJL2; Every election, all in 10th Middlesex: https://electionstats.state.ma.us/candidates/view/John-J-Lawn-Jr)
+- `ma` `leonard` `mirra`: a7f48a11 into 06d8e7f7 (Both files link the same General Court member code, L_M1, whose profile is Leonard Mirra: https://malegislature.gov/Legislators/Profile/L_M1; Won in 2nd Essex 2012-2020, lost 2022: https://electionstats.state.ma.us/candidates/view/Leonard-Mirra)
+- `ma` `martin` `walsh`: c4aff440 into c5d2b098 (One biography covers the House seat (13th Suffolk) and the mayoralty: https://en.wikipedia.org/wiki/Marty_Walsh; Elections 1997 (special) to 2012, all in 13th Suffolk: https://electionstats.state.ma.us/candidates/view/Martin-J-Walsh)
+- `ma` `paul` `brodeur`: dc686187 into 771bc657 (Both files link the same General Court member code, P_B1, whose profile is Paul Brodeur: https://malegislature.gov/Legislators/Profile/P_B1; Elections 2010-2018, all in 32nd Middlesex: https://electionstats.state.ma.us/candidates/view/Paul-A-Brodeur)
+- `ma` `paul` `schmid`: 4029179a into 51c2533b (Both files link the same General Court member code, PAS1, whose profile is Paul A. Schmid, III: https://malegislature.gov/Legislators/Profile/PAS1; In 8th Bristol in every General Court from the 187th to the 193rd: https://malegislature.gov/api/GeneralCourts/187/LegislativeMembers/PAS1 to https://malegislature.gov/api/GeneralCourts/193/LegislativeMembers/PAS1)
+- `ma` `paul` `tucker`: 3bd33dbb into 4246ee2e (Both files link the same General Court member code, PFT1, whose profile is Paul F. Tucker: https://malegislature.gov/Legislators/Profile/PFT1; House elections 2014-2020, all in 7th Essex: https://electionstats.state.ma.us/candidates/view/Paul-F-Tucker)
+- `ma` `thomas` `golden`: bfc246c3 into c51da7d7 (Both files link the same General Court member code, TAG1, whose profile is Thomas A. Golden, Jr.: https://malegislature.gov/Legislators/Profile/TAG1; Elections: 17th Middlesex 1994-2000, 16th Middlesex 2002-2020: https://electionstats.state.ma.us/candidates/view/Thomas-A-Golden-Jr)
+
+### MD merge, December 2026
+
+- `md` `barbara` `robinson`: cf149010 into 0728c86e (The official Senate biography lists her House service, 2007-2016, then her appointment to the Senate: https://mgaleg.maryland.gov/mgawebsite/Members/Details/robinson01?ys=2018RS)
+- `md` `jill` `carter`: ec8f0c98 into d2a4d2c5 (The official Senate biography lists her House service, 2003-2017, and her birth date, June 18, 1964, matches the one on her House biography: https://mgaleg.maryland.gov/mgawebsite/Members/Details/carter01?ys=2024RS and https://mgaleg.maryland.gov/mgawebsite/Members/Details/carter?ys=2016RS)
+- `md` `jon` `cardin`: 7ffd25b4 into 13771198 (The official member page lists both spells in the House, 2003-2015 and since 2019, and its birth date, January 12, 1970, matches the older biography: https://mgaleg.maryland.gov/mgawebsite/Members/Details/cardin01?ys=2026RS and https://mgaleg.maryland.gov/mgawebsite/Members/Details/cardin?ys=2014RS)
+- `md` `joseph` `boteler`: cd091ba3 into 849b2ad5 (The official member page lists both spells in the House, 2003-2015 and since 2019, and its birth date, June 30, 1949, matches the older biography: https://mgaleg.maryland.gov/mgawebsite/Members/Details/boteler01?ys=2022RS and https://mgaleg.maryland.gov/mgawebsite/Members/Details/boteler?ys=2014RS)
+- `md` `melony` `griffith`: ab4ed24e into e79608fa (The official Senate biography lists her House service, 1999 to 2015, and its birth date, June 5, 1963, matches her House biography: https://mgaleg.maryland.gov/mgawebsite/Members/Details/griffith01?ys=2023RS and https://mgaleg.maryland.gov/mgawebsite/Members/Details/griffith?ys=2014RS)
+- `md` `veronica` `turner`: ce1f293b into b982cab0 (The official member page lists both spells in the House, 2003 to 2015 and since 2019, and its birth date, February 7, 1950, matches the older biography: https://mgaleg.maryland.gov/mgawebsite/Members/Details/turner01?ys=2026RS and https://mgaleg.maryland.gov/mgawebsite/Members/Details/turner%20v?ys=2014RS)
+
+### ME merge, December 2026
+
+- `me` `eric` `brakey`: ce76aa12 into d24ac656 (Maine Law Library's legislator database has one profile, Eric L. Brakey, for all these terms: Senate 20 in the 127th, 128th and 131st Legislatures; resigned 11/5/2024. https://history.mainelegislature.org/Presto/content/Detail.aspx?ctID=ODgyNDUwY2YtMzg1Ny00OWNhLWJhOTItYzE5YTYxNzIwZjdh&rID=MTE5Mw==)
+- `me` `larry` `dunphy`: 80e659b4 into 62fbaabc (Maine Law Library's legislator database has one profile, Larry C. Dunphy, for all these terms: House 88 (125th, 126th), 118 (127th, unenrolled) and 72 (131st, Republican). https://history.mainelegislature.org/Presto/content/Detail.aspx?ctID=ODgyNDUwY2YtMzg1Ny00OWNhLWJhOTItYzE5YTYxNzIwZjdh&rID=MzI2OA==; He left the Republican Party on 2015-07-22 (https://bangordailynews.com/2015/07/22/politics/maine-lawmaker-leaves-gop-citing-undue-influence-of-parties/) and sat as a Republican again in the 131st. The day he rejoined is not known: the end of Independent is the start of that term.)
+- `me` `linda` `sanborn`: 83638647 into ad8f214d (Maine Law Library's legislator database has one profile, Linda F. Sanborn, for all these terms: House 130 (124th-126th), House 26 (127th), Senate 30 (129th). https://history.mainelegislature.org/Presto/content/Detail.aspx?ctID=ODgyNDUwY2YtMzg1Ny00OWNhLWJhOTItYzE5YTYxNzIwZjdh&rID=MTAwMzE=)
+- `me` `lydia` `blume`: 7b64ca81 into 9fc89f91 (Maine Law Library's legislator database has one profile, Lydia C. Blume, for all these terms: House 3 in the 127th-130th. https://history.mainelegislature.org/Presto/content/Detail.aspx?ctID=ODgyNDUwY2YtMzg1Ny00OWNhLWJhOTItYzE5YTYxNzIwZjdh&rID=OTM4)
+- `me` `margaret` `craven`: f9f8dc08 into 0b6d7994 (Maine Law Library's legislator database has one profile, Margaret M. Craven, for all these terms: House 88 (121st), House 74 (122nd, 123rd), Senate 16 (124th-126th), House 59 (129th, 130th), House 93 (131st). https://history.mainelegislature.org/Presto/content/Detail.aspx?ctID=ODgyNDUwY2YtMzg1Ny00OWNhLWJhOTItYzE5YTYxNzIwZjdh&rID=MjY3OQ==)
+- `me` `michael` `willette`: 076750df into beb61c7f (Maine Law Library's legislator database has one profile, Michael J. Willette, for all these terms: House 5 (124th as a Democrat, 125th as a Republican), Senate 2 (127th). https://history.mainelegislature.org/Presto/content/Detail.aspx?ctID=ODgyNDUwY2YtMzg1Ny00OWNhLWJhOTItYzE5YTYxNzIwZjdh&rID=MTI3MTU=)
+- `me` `paul` `davis`: 0dd8bc2b into bd258c94 (Maine Law Library's legislator database has one profile, Paul T. Davis, Sr., for all these terms: Senate 8 (119th-121st), Senate 27 (122nd), House 26 (124th-126th), Senate 4 (127th-130th). https://history.mainelegislature.org/Presto/content/Detail.aspx?ctID=ODgyNDUwY2YtMzg1Ny00OWNhLWJhOTItYzE5YTYxNzIwZjdh&rID=MTMwMzE=)
+- `me` `shenna` `bellows`: 57f42a08 into a641743d (Maine Law Library's legislator database has one profile, Shenna L. Bellows, for all these terms: Senate 14 in the 128th and 129th, with the note "Secretary of State 2020-" and for the 130th "Declined to receive the oath of office. Elected Secretary of State on 12/2/2020". https://history.mainelegislature.org/Presto/content/Detail.aspx?ctID=ODgyNDUwY2YtMzg1Ny00OWNhLWJhOTItYzE5YTYxNzIwZjdh&rID=Njcy; Sworn in 2021-01-04 (mainepublic.org) and for a third term 2025-01-08 (maine.gov/sos release).)
+
+### MI merge, December 2026
+
+- `mi` `david` `anderson`: df15c153 into 29fb6f78 (Both files are the mayor of Kalamazoo with the same email and office. One David Anderson has been mayor since 2019: elected 2019 and won a second term 2021-11-02 https://www.wmuk.org/wmuk-news/2021-11-03/voters-pick-faces-that-are-new-and-familiar; Oath 2019-11-11 https://woodradio.iheart.com/content/2019-11-11-kalamazoo-swears-in-new-mayor-commissioners)
+- `mi` `david` `knezek`: 457cee8a into bc665a6c (Michigan Manual 2015-2016: Senator David Knezek, 5th District, elected to the House 2012 and the Senate 2014 https://www.legislature.mi.gov/documents/2015-2016/michiganmanual/2015-MM-P0154-p0154.pdf; House district 11, Senate 2015 to 2018 https://en.wikipedia.org/wiki/David_Knezek)
+- `mi` `gretchen` `whitmer`: 28c5d139 into 9b425a88 (Governor since 2019, state senator for the 23rd District to 2015: one biography https://en.wikipedia.org/wiki/Gretchen_Whitmer; Elected to the House 2000, 2002, 2004; Senate special election March 2006, then November 2006 and 2010 https://www.legislature.mi.gov/documents/2011-2012/michiganmanual/2011-MM-P0176-p0176.pdf)
+- `mi` `jim` `runestad`: 15eed21e into e0a8928d (Michigan Manual 2023-2024: Senator Jim Runestad, 23rd District, elected to the House 2014 and 2016 and the Senate 2018 and 2022 https://www.legislature.mi.gov/documents/2023-2024/michiganmanual/2023-MM-Chapter3.pdf; House district 44 https://www.legislature.mi.gov/documents/2017-2018/michiganmanual/2017-MM-P0218-p0218.pdf ; Senate district 15 in 2019 to 2022 https://www.legislature.mi.gov/documents/2021-2022/michiganmanual/2021-MM-Chapter3.pdf (page 172))
+- `mi` `john` `bizon`: 1278c5a5 into 3c1b73ef (Michigan Manual 2021-2022: Senator John Bizon, M.D., 19th District, elected to the House 2014 and 2016 and the Senate 2018 https://www.legislature.mi.gov/documents/2021-2022/michiganmanual/2021-MM-Chapter3.pdf; House district 62 https://www.legislature.mi.gov/documents/2017-2018/michiganmanual/2017-MM-P0179-p0179.pdf)
+- `mi` `mark s.` `meadows`: bf6037c3 into aad0fad7 (Michigan Manual 2011-2012: Rep. Mark S. Meadows, 69th District, East Lansing mayor 1997 to 2005, elected to the House in the November 2006 special election and to full terms 2006, 2008, 2010 https://www.legislature.mi.gov/documents/2011-2012/michiganmanual/2011-MM-P0251-p0251.pdf; House oath 2006-11-16 for the seat Whitmer left https://statenews.com/article/2006/12/meadows_transitions_in_new_job)
+- `mi` `michael` `webber`: 80e3da2e into be2c96ad (His Senate page: elected to the 9th Senate District in 2022, in the House for the 45th District from 2015 to 2020 https://www.senatormichaelwebber.com/meet-your-senator; Elected to the House 2014, 2016, 2018 and the Senate 2022 https://www.legislature.mi.gov/documents/2023-2024/michiganmanual/2023-MM-Chapter3.pdf)
+- `mi` `michele` `hoitenga`: a228a84e into 0c9a2c44 (Representative for the 102nd District from 2017 to 2022, senator for the 36th since 2023: one biography https://en.wikipedia.org/wiki/Michele_Hoitenga; Elected to the House 2016, 2018, 2020 https://www.legislature.mi.gov/documents/2021-2022/michiganmanual/2021-MM-Chapter3.pdf)
+- `mi` `mike` `harris`: 73f715f3 into a93eaebe (Michigan Manual 2023-2024: Rep. Mike Harris, 52nd District, elected May 2022 and November 2022 https://www.legislature.mi.gov/documents/2023-2024/michiganmanual/2023-MM-Chapter3.pdf; Oath 2022-05-09 for the 43rd District https://www.legislature.mi.gov/documents/2021-2022/Journal/House/pdf/2022-HJ-05-10-041.pdf)
+- `mi` `mike` `mueller`: 02fd81f5 into bdbada04 (Same biography (Linden, born 1974-09-30, sheriff deputy) for the 51st District in 2021 https://www.legislature.mi.gov/documents/2021-2022/michiganmanual/2021-MM-Chapter3.pdf and the 72nd in 2023 https://www.legislature.mi.gov/documents/2023-2024/michiganmanual/2023-MM-Chapter3.pdf; Elected 2018, 2020, 2022 https://www.legislature.mi.gov/documents/2023-2024/michiganmanual/2023-MM-Chapter3.pdf and 2024 https://en.wikipedia.org/wiki/Mike_Mueller)
+- `mi` `mike` `shirkey`: 422664f9 into e0135597 (Michigan Manual 2021-2022: Senator Mike Shirkey, 16th District, elected to the House November 2010 (special and general) and 2012 and the Senate 2014 and 2018 https://www.legislature.mi.gov/documents/2021-2022/michiganmanual/2021-MM-Chapter3.pdf; Oath 2010-11-30 for the partial term in the 65th District ending 2011-01-01 https://www.legislature.mi.gov/documents/2009-2010/Journal/House/pdf/2010-HJ-11-30-094.pdf)
+- `mi` `nate` `shannon`: 47409ebc into af52f259 (Same biography (Sterling Heights, born 1974-12-10, teacher) for the 25th District in 2021 https://www.legislature.mi.gov/documents/2021-2022/michiganmanual/2021-MM-Chapter3.pdf and the 58th in 2023 https://www.legislature.mi.gov/documents/2023-2024/michiganmanual/2023-MM-Chapter3.pdf; Elected 2018, 2020, 2022 https://www.legislature.mi.gov/documents/2023-2024/michiganmanual/2023-MM-Chapter3.pdf)
+- `mi` `pauline` `wendzel`: 262428ec into f749bf7e (Same biography (Watervliet, born 1989-12-18) for the 79th District in 2021 https://www.legislature.mi.gov/documents/2021-2022/michiganmanual/2021-MM-Chapter3.pdf and the 39th in 2023 https://www.legislature.mi.gov/documents/2023-2024/michiganmanual/2023-MM-Chapter3.pdf; Elected 2018, 2020, 2022 https://www.legislature.mi.gov/documents/2023-2024/michiganmanual/2023-MM-Chapter3.pdf)
+- `mi` `vicki` `barnett`: b96080c0 into 4f9a6234 (Michigan Manual 2013-2014: Rep. Vicki Barnett, 37th District, Farmington Hills mayor 2003 to 2007, elected to the House 2008, 2010, 2012 https://www.legislature.mi.gov/documents/2013-2014/michiganmanual/2013-MM-P0178-p0178.pdf; The same person was mayor from 2003 to 2007 and from 2019 to 2023 https://en.wikipedia.org/wiki/Vicki_Barnett)
+- `mi` `william e.` `hosler`: b5e7a6b4 into 1d022505 (Both files have the same work email at his law firm and the same street address, 45 E Long Lake Road, which is Bloomfield Hills city hall https://bloomfieldhillsmi.net/AgendaCenter; His firm biography: mayor, 2019 to 2020 https://wwrplaw.com/ourteam-William-Hosler.html)
+
+### MN merge, December 2026
+
+- `mn` `alice` `mann`: 00ac39dc into c5f2a744 (One library record: House 2019-2020 (56B), Senate 2023-2026 (50) https://www.lrl.mn.gov/legdb/fulldetail?ID=15525)
+- `mn` `brad` `tabke`: 769f1153 into 05f634e6 (One library record: House 2019-2020 (55A), 2023-present (54A) https://www.lrl.mn.gov/legdb/fulldetail?ID=15523)
+- `mn` `jeff` `brand`: 9bf2790e into 6864cbde (One library record: House 2019-2020 (19A), 2023-2024 (18A) https://www.lrl.mn.gov/legdb/fulldetail?ID=15501)
+- `mn` `kaohly` `her`: 92da7ead into 79caa971 (The mayor-elect of St. Paul resigned her House seat https://kstp.com/kstp-news/local-news/st-paul-mayor-elect-her-resigns-from-her-minnesota-house-seat/)
+- `mn` `steve` `simon`: 622a885e into 029aa632 (One biography covers the House 2005-2015 and Secretary of State since 2015 https://en.wikipedia.org/wiki/Steve_Simon)
+- `mn` `torrey` `westrom`: af972763 into 1c19414e (One library record: House 1997-2002 (13A), 2003-2012 (11A), Senate from 2013 (12) https://www.lrl.mn.gov/legdb/fulldetail?ID=10709)
+
+### MO merge, December 2026
+
+- `mo` `adam` `schwadron`: c9efc84d into 0035304c (house.mo.gov id=2226)
+- `mo` `bennie` `cook`: 5effdbcd into 9c485ac1 (house.mo.gov id=2235)
+- `mo` `bill` `hardwick`: b71be68e into 6b7c5c9c (house.mo.gov id=2253)
+- `mo` `curtis` `trent`: a4977829 into c5e38dee (Senate biography says he served six years in the House before the Senate: https://www.senate.mo.gov/Senators/Member?id=275)
+- `mo` `david` `smith`: c8f4ccf3 into c509449e (ballotpedia.org/david_t._smith_(missouri); house.mo.gov id=2290)
+- `mo` `deb` `lavender`: c92b2810 into 3135abbd (House archive uses the same member id 1786 on both district pages: https://archive.house.mo.gov/MemberDetails.aspx?year=2015&code=R&district=090 and https://archive.house.mo.gov/MemberDetails.aspx?year=2023&code=R&district=098; One biography covers both districts: https://en.wikipedia.org/wiki/Deb_Lavender)
+- `mo` `josh` `hurlbert`: 08e6cc95 into 1da3a25b (house.mo.gov id=2242)
+- `mo` `ken` `mcclure`: 13389263 into 081663c7 (Springfield had one mayor Ken McClure, 2017-2025, and both files have the same city email: https://en.wikipedia.org/wiki/List_of_mayors_of_Springfield,_Missouri)
+- `mo` `mark` `matthiesen`: f7a7b094 into 661f49f4 (House archive uses the same member id 1937 on both district pages: https://archive.house.mo.gov/MemberDetails.aspx?year=2017&code=R&district=070 and https://archive.house.mo.gov/MemberDetails.aspx?year=2025&code=R&district=107; House biography says first elected 2016 and again in 2022)
+- `mo` `mary elizabeth` `coleman`: 54d1ac92 into f1d83642 (One biography covers House district 97 and Senate district 22: https://en.wikipedia.org/wiki/Mary_Elizabeth_Coleman)
+- `mo` `rusty` `black`: c46e8275 into bb98b6a0 (Senate biography says he was first elected to the House in 2016 and to the Senate in 2022: https://www.senate.mo.gov/Senators/Member?id=270)
+- `mo` `stephen` `webber`: 385fd852 into 63dea1c8 (House archive uses the same member id 389 on both district pages: https://archive.house.mo.gov/MemberDetails.aspx?year=2009&code=R&district=023 and https://archive.house.mo.gov/MemberDetails.aspx?year=2013&code=R&district=046; One biography covers the House and Senate: https://en.wikipedia.org/wiki/Stephen_Webber)
+- `mo` `tim` `pogue`: 833d2dfd into 5864121e (Tim Pogue was elected mayor of Ballwin at every two-year election from 2009 to 2023 and both files have the same city email: https://extcontent.stlouisco.com/BOE/eResults/el090407/RESULTS.pdf to https://extcontent.stlouisco.com/BOE/eResults/el230404/RESULTS.pdf; Successor sworn in 28 April 2025: https://ballwin-mo.municodemeetings.com/sites/ballwin-mo.municodemeetings.com/files/fileattachments/board_of_aldermen/meeting/4567/board_meeting_minutes_4.28.25.pdf)
+- `mo` `tracy` `mccreery`: 704c5c98 into 802c155f (Senate biography lists prior House service in 2012 and 2015-2022: https://www.senate.mo.gov/Senators/Member?id=277; House archive uses the same member id 623 on both district pages: https://archive.house.mo.gov/MemberDetails.aspx?year=2012&code=R&district=083 and https://archive.house.mo.gov/MemberDetails.aspx?year=2015&code=R&district=088)
+
+### MS merge, December 2026
+
+- `ms` `billy` `hewes`: d93e26a4 into b11cb160 (One biography covers Senate District 49 (1992-2012) and Gulfport mayor (2013-2025): https://en.wikipedia.org/wiki/Billy_Hewes)
+- `ms` `kelvin` `butler`: 20df1611 into 02de97f6 (The Senate page of Kelvin E. Butler lists both spells, 2004-2016 and 2021 on: https://billstatus.ls.state.ms.us/members/senate/butler_(38th).xml)
+- `ms` `michael` `watson`: d7615aed into a9b2b93d (One biography covers Senate District 51 (2008-2020) and Secretary of State (from 2020): https://en.wikipedia.org/wiki/Michael_Watson_(Mississippi_politician))
+- `ms` `toby` `barker`: d786f79d into 87b6da5a (The city biography says the mayor was elected to the Mississippi House from District 102 at age 25: https://www.hattiesburgms.com/tobybarker/bio-press-photos/)
+- `ms` `walter` `michel`: f4aa52fd into 61c65e25 (His Senate page lists all the service: Senate 1999-2011 and 2016 on, House 1992: https://billstatus.ls.state.ms.us/members/senate/michel.xml ; one biography: https://en.wikipedia.org/wiki/J._Walter_Michel)
+
+### MT merge, December 2026
+
+- `mt` `daniel` `zolnikov`: 8d10ea79 into afffd4a2 (One legislature record: House 2013, 2015, 2017, 2019; Senate 2023 https://archive.legmt.gov/legislator-information/roster/individual/7652.html)
+- `mt` `kelly` `mccarthy`: 2b168dc8 into 5b97f82c (One legislature record: Kelly McCarthy (D), House 2013, 2015, 2017 https://archive.legmt.gov/legislator-information/roster/individual/4791.html)
+
+### NC merge, December 2026
+
+- `nc` `ben` `moss`: cd5c9c5e into fdc7d25a (Both files use NC House member number 784: https://www.ncleg.gov/Members/Biography/H/784; One biography covers both seats, 66th 2021-2023 and 52nd since 2023: https://en.wikipedia.org/wiki/Ben_Moss_(politician))
+- `nc` `gale` `adcock`: bf4bb2bf into 1ba9c7a6 (Senate page: 2 terms in Senate, 4 in House: https://www.ncleg.gov/Members/Biography/S/436; One biography covers House 41 (2015-2023) and Senate 16: https://en.wikipedia.org/wiki/Gale_Adcock)
+- `nc` `graig` `meyer`: 730906aa into dea063a9 (Senate page: 2 terms in Senate, 4+ in House: https://www.ncleg.gov/Members/Biography/S/437; One biography covers House 50 and Senate 23: https://en.wikipedia.org/wiki/Graig_R._Meyer)
+- `nc` `kandie` `smith`: 84982a59 into 5afbb4dc (Both files use NC Senate member number 447; page shows 2 terms in Senate, 2 in House: https://www.ncleg.gov/Members/Biography/S/447; One biography covers House 8 and Senate 5: https://en.wikipedia.org/wiki/Kandie_Smith)
+- `nc` `tricia` `cotham`: ed627d49 into 6045737f (One biography covers House 100 (2007-2017), 112 and 105, and her 2023 change of party: https://en.wikipedia.org/wiki/Tricia_Cotham; House page counts 6.5 House terms, which needs the 2007-2017 service: https://www.ncleg.gov/Members/Biography/H/817)
+
+### ND merge, December 2026
+
+- `nd` `george j.` `keiser`: 9894fad1 into 5db91a7e (One legislature biography covers both: George Keiser, House 1993-2021, District 47, died 2021-12-22 https://ndlegis.gov/node/260; The 2003 House journal lists Keiser, George (47), sessions 1993-95-97-99-01 https://www.ndlegis.gov/assembly/58-2003/regular/journals/HO01.pdf; odd districts had 4-year House terms from the 1998 election https://ndlegis.gov/assembly/55-1997/ranch/SL7STATG.pdf)
+- `nd` `jim` `roers`: abe021f1 into 22f8f645 (One legislature biography covers both: Jim P. Roers, Senate 2012, 2017-24, District 46 https://ndlegis.gov/biography/jim-p-roers)
+
+### NH merge, December 2026
+
+- `nh` `benjamin` `baroody`: 7e50ab19 into 018987e5 (Both files link the same General Court member page, member=374801: http://www.gencourt.state.nh.us/house/members/member.aspx?member=374801)
+- `nh` `chuck` `grassie`: 8ee07d33 into 152fbcf7 (One biography covers both seats (Strafford 11, then Strafford 8) and names Rep. Chuck Grassie of Rochester: https://en.wikipedia.org/wiki/Chuck_Grassie ; member number 408725 is in the image of both files)
+- `nh` `chuck` `morse`: f1987686 into 72b8f708 (One biography covers Senate district 22 from 2002 to 2006 and 2010 to 2022: https://en.wikipedia.org/wiki/Chuck_Morse)
+- `nh` `dan` `mcguire`: cf5aa19f into f67d5fcc (Both files link the same General Court member page, member=376984: http://www.gencourt.state.nh.us/house/members/member.aspx?member=376984)
+- `nh` `daniel` `eaton`: 58818151 into 566f423e (Both files link the same General Court member page, member=364729: http://www.gencourt.state.nh.us/house/members/member.aspx?member=364729)
+- `nh` `david` `welch`: 718467b7 into b8201b25 (Both files link the same General Court member page, member=330795: http://www.gencourt.state.nh.us/house/members/member.aspx?member=330795)
+- `nh` `donovan` `fenton`: 34b5aacc into 8e013e93 (One biography covers House Cheshire 8 (2016-2022) and Senate district 10 (since 2022): https://en.wikipedia.org/wiki/Donovan_Fenton)
+- `nh` `fenton` `groen`: 9a5bfca1 into 1396a02f (One biography covers Senate district 6 (2010-2012) and House Strafford 23 (2020-2022): https://en.wikipedia.org/wiki/Fenton_Groen)
+- `nh` `john` `graham`: f8c301d4 into 05a586d8 (Both files link the same General Court member page, member=376343: http://www.gencourt.state.nh.us/house/members/member.aspx?member=376343)
+- `nh` `john` `reagan`: 6fae3b68 into f516d40a (One biography covers House Rockingham 1 (2006-2012) and Senate district 17 (2012-2022): https://en.wikipedia.org/wiki/John_Reagan_(New_Hampshire_politician))
+- `nh` `keith` `murphy`: f5a60d8c into 7ec573c3 (One biography covers his House service for Bedford (2010-2018) and Senate district 16 (since 2022): https://en.wikipedia.org/wiki/Keith_Murphy)
+- `nh` `latha` `mangipudi`: 1a33f5ef into 4f71f9e1 (Both files link the same General Court member page, member=377200: http://www.gencourt.state.nh.us/house/members/member.aspx?member=377200)
+- `nh` `linda` `harriott-gathright`: ed01f9a8 into 1e2b57f6 (Both files link the same General Court member page, member=377113: http://www.gencourt.state.nh.us/house/members/member.aspx?member=377113)
+- `nh` `linda` `massimilla`: 884bc06a into c018f667 (Both files link the same General Court member page, member=377141: http://www.gencourt.state.nh.us/house/members/member.aspx?member=377141)
+- `nh` `lorrie` `carey`: 2b100e9f into c1f83f4d (One biography covers Merrimack 26 (2012-2014) and Merrimack 1 (2022-2024), Boscawen: https://en.wikipedia.org/wiki/Lorrie_Carey)
+- `nh` `mark` `vallone`: 208012dd into 248ddc70 (One biography covers Rockingham 9 (2018-2020) and Rockingham 5 (since 2022): https://en.wikipedia.org/wiki/Mark_Vallone)
+- `nh` `mary` `griffin`: 9f1eb082 into 347fa364 (Both files link the same General Court member page, member=376126: http://www.gencourt.state.nh.us/house/members/member.aspx?member=376126)
+- `nh` `norman` `silber`: 93ce2392 into 2f3c984e (Citizens Count lists one Norman Silber as Representative 2016-2018 and 2020-2022: https://citizenscount.org/candidate/norman-silber)
+- `nh` `phyllis` `katsakiores`: a90280ce into 19404ada (Both files link the same General Court member page, member=332247: http://www.gencourt.state.nh.us/house/members/member.aspx?member=332247)
+- `nh` `ralph` `boehm`: 094453b5 into ac6ce16b (Both files link the same General Court member page, member=376553: http://www.gencourt.state.nh.us/house/members/member.aspx?member=376553)
+- `nh` `robert` `cushing`: ce5ff509 into cdb3279c (Both files link the same General Court member page, member=376111: http://www.gencourt.state.nh.us/house/members/member.aspx?member=376111)
+- `nh` `robert` `theberge`: 994345f8 into 7127cb81 (Both files link the same General Court member page, member=376532: http://www.gencourt.state.nh.us/house/members/member.aspx?member=376532)
+- `nh` `skip` `rollins`: bb0d8c96 into 31d4d765 (Both files link the same General Court member page, member=377163: http://www.gencourt.state.nh.us/house/members/member.aspx?member=377163)
+- `nh` `steve` `shurtleff`: 5faefb6a into 8572ae91 (Both files link the same General Court member page, member=376628: http://www.gencourt.state.nh.us/house/members/member.aspx?member=376628)
+- `nh` `susan` `almy`: 856da428 into e13283b4 (Both files link the same General Court member page, member=376095: http://www.gencourt.state.nh.us/house/members/member.aspx?member=376095)
+- `nh` `ted` `rokas`: c148c301 into 88ea3db4 (Both files link the same General Court member page, member=376857: http://www.gencourt.state.nh.us/house/members/member.aspx?member=376857)
+- `nh` `william` `gannon`: 4c202b3f, 54ccbeac into d3c437bd (One biography covers House Rockingham 4 (2014-2016) and Senate district 23 (2016-2018 and since 2020): https://en.wikipedia.org/wiki/Bill_Gannon_(New_Hampshire_politician))
+
+### NJ merge, December 2026
+
+- `nj` `jon` `bramnick`: f201aae9 into 08a758f9 (His legislature biography covers both chambers: General Assembly 2003-2021, Senate 2022-present. https://www.njleg.state.nj.us/api/legislatorData/legislatorBio/433)
+
+### NM merge, December 2026
+
+- `nm` `rodolpho` `martinez`: 437d0428 into 3cf00e3d (Both files link to the same legislator code, HMARR: Rodolpho "Rudy" S. Martinez, District 39 https://www.nmlegis.gov/Members/Former_Legislator?SponCode=HMARR; One biography covers 2007-2015 and 2017-2021 https://en.wikipedia.org/wiki/Rodolpho_Martinez)
+
+### NV merge, December 2026
+
+- `nv` `ellen` `spiegel`: c5ef702d into de3a576a (One line in the Legislature's own list covers all the service: https://www.leg.state.nv.us/Division/Research/Documents/Nevada_Legislators_1861-2025.pdf; 2013 roster, District 20, says she served in the Assembly 2008-2010: https://www.leg.state.nv.us/App/Legislator/A/Assembly/77th2013)
+- `nv` `heidi` `gansert`: 61ba1ce5 into a9c5b02b (One line in the Legislature's own list covers all the service: https://www.leg.state.nv.us/Division/Research/Documents/Nevada_Legislators_1861-2025.pdf; One biography covers Assembly 25 and Senate 15: https://en.wikipedia.org/wiki/Heidi_Gansert)
+- `nv` `keith` `pickard`: 1b3b55a8 into 08269c01 (One line in the Legislature's own list covers all the service: https://www.leg.state.nv.us/Division/Research/Documents/Nevada_Legislators_1861-2025.pdf; Both files use Nevada legislator number 322)
+- `nv` `shea` `backus`: 9c694eea into 1fa69460 (One line in the Legislature's own list covers all the service: https://www.leg.state.nv.us/Division/Research/Documents/Nevada_Legislators_1861-2025.pdf; Senate page: Senate from 2026, Assembly 2019 and 2023-2027: https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/6)
+- `nv` `skip` `daly`: 3c8ae405, 7e1c5e59 into a0553b6f (One line in the Legislature's own list covers all the service: https://www.leg.state.nv.us/Division/Research/Documents/Nevada_Legislators_1861-2025.pdf; Listed as Richard C. (Skip) Daly. Senate page covers Senate 2022-present and Assembly 2011-2014, 2017-2019: https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/13)
+
+### NY merge, December 2026
+
+- `ny` `alec` `brook-krasny`: 9b2bff3a into 69640dce (His Assembly biography covers both periods: first elected to the Assembly in 2006, elected again on 2022-11-08. https://nyassembly.gov/mem/Alec-Brook-Krasny/bio; He resigned effective 2015-07-07 and came back as a Republican. https://en.wikipedia.org/wiki/Alec_Brook-Krasny)
+- `ny` `brian` `curran`: 01f6baef into 5d0016e7 (One biography covers both periods: elected in 2010, lost in 2018, won the seat back in 2022. https://en.wikipedia.org/wiki/Brian_F._Curran)
+- `ny` `chad` `lupinacci`: 00ed036d, 921298e0 into c01c55f8 (One biography covers both offices: Assembly District 10, then Town of Huntington supervisor from 2018-01-01. https://en.wikipedia.org/wiki/Chad_Lupinacci; The two mayor files have the same email address, phone number and street address (100 Main Street, Huntington Town Hall).)
+- `ny` `dan` `stec`: eccc0711 into 7bb8c8bc (One biography covers both offices: Assembly District 114 from 2013 to 2020, then Senate District 45. https://en.wikipedia.org/wiki/Dan_Stec)
+- `ny` `dean` `murray`: 869e7026 into 8ff653e0 (One biography covers both offices: Assembly District 3 in 2010-2012 and 2015-2018, then the Senate from 2023. https://en.wikipedia.org/wiki/L._Dean_Murray; Start of his first term: won the special election on 2010-02-09; a story of 2010-02-17 says he is to be sworn in on Monday (2010-02-22), and his first session was that day. https://www.foxnews.com/politics/tea-party-organizer-wins-new-york-state-assembly-race and https://assembly.state.ny.us/mem/Michael-J-Fitzpatrick/story/36262)
+- `ny` `eric` `adams`: 0847e238 into 7346f0ad (One biography covers both offices: Senate District 20 from 2007 to 2013, Brooklyn borough president, then mayor. https://en.wikipedia.org/wiki/Eric_Adams)
+- `ny` `helene` `weinstein`: 06610649 into d796d2c5 (One biography covers the whole period: Assembly District 41, first elected in 1980, served to the end of 2024. https://en.wikipedia.org/wiki/Helene_Weinstein; The 184th to 205th Legislatures (1981-2024) each list one Helene Weinstein, District 41. https://en.wikipedia.org/wiki/184th_New_York_State_Legislature)
+- `ny` `jack` `martins`: 2a7dc723 into 7f031836 (One biography covers both periods: Senate District 7 from 2011 to 2016 and again from 2023. https://en.wikipedia.org/wiki/Jack_Martins)
+- `ny` `jamaal` `bailey`: 5116a858 into 6872ad9e (Both files are for the nysenate.gov member Jamaal Bailey. One Jamaal Bailey has served in the Senate, for District 36 since 2017. https://en.wikipedia.org/wiki/Jamaal_Bailey)
+- `ny` `luis` `sepúlveda`: 55cd565f into 1e5af6bc (One biography covers both offices: Assembly District 87 from 2013, then Senate District 32 from 2018. https://en.wikipedia.org/wiki/Luis_R._Sep%C3%BAlveda; Sworn in to the Senate on 2018-04-30. https://www.bxtimes.com/luis-sepulveda-sworn-in-as-senator/)
+- `ny` `mike` `spano`: 211acd0f into 4c279513 (One biography covers both offices: the Assembly, last for District 93, then mayor of Yonkers from 2012. https://en.wikipedia.org/wiki/Mike_Spano; His first Assembly term came from a special election on 1992-02-18 (District 83). No source gives the day he took the oath. https://en.wikipedia.org/wiki/189th_New_York_State_Legislature)
+- `ny` `zohran` `mamdani`: 7bf43536 into 0986ce6e (One biography covers both offices: Assembly District 36 from 2021, then mayor of New York City from 2026-01-01. https://en.wikipedia.org/wiki/Zohran_Mamdani)
+
+### OH merge, December 2026
+
+- `oh` `al` `landis`: 2ddf0efa into debec71d (His Senate biography says he served 4 terms in the Ohio House, for district 96 and later 98: https://ohiosenate.gov/members/al-landis/biography)
+- `oh` `andrew` `ginther`: 6f15b2b9 into 531c8974 (One Andrew Ginther has been mayor of Columbus since 2016-01-01, elected in 2015, 2019 and 2023: https://en.wikipedia.org/wiki/Andrew_Ginther and https://en.wikipedia.org/wiki/List_of_mayors_of_Columbus,_Ohio; Ohio law starts a mayor's four-year term on January 1 after the election: https://codes.ohio.gov/ohio-revised-code/section-733.02 (the city charter could not be opened))
+- `oh` `frank` `larose`: 56038e50 into eaeed96a (One biography covers the Senate (district 27, 2011-2019) and secretary of state (sworn in January 2019): https://en.wikipedia.org/wiki/Frank_LaRose)
+- `oh` `mark` `romanchuk`: 257a1a5f into 2ae62dc8 (His Senate biography says he is in his second Senate term for district 22 and served four House terms: https://ohiosenate.gov/members/mark-romanchuk/biography)
+- `oh` `niraj` `antani`: 61a15c05 into 5c7158e0 (One biography covers House district 42 (2014-2020) and Senate district 6 (2021-2024): https://en.wikipedia.org/wiki/Niraj_Antani; House Journal 2014-12-02: Niraj J. Antani elected to fill the vacancy and sworn in: https://search-prod.lis.state.oh.us/api/v2/general_assembly_130/journals/journal_h_20140212/pdf/)
+- `oh` `sandra` `williams`: efe05fc4 into 925ef313 (One biography covers House district 11 (2007-2014) and Senate district 21 (2015-2022): https://en.wikipedia.org/wiki/Sandra_Williams_(American_politician))
+- `oh` `sean` `o'brien`: 49ef2e8f into a0a3005d (One biography covers the House (2011-2016) and Senate district 32 (2017-2020): https://en.wikipedia.org/wiki/Sean_O'Brien_(politician))
+- `oh` `steven` `arndt`: 965dc59e into 193ef670 (One Steven M. Arndt held House district 89 from 2015-09-30 to 2019-07-31: https://en.wikipedia.org/wiki/Steve_Arndt; House Journal 2015-09-30: Steven M. Arndt elected to fill the vacancy and sworn in: https://search-prod.lis.state.oh.us/api/v2/general_assembly_131/journals/journal_h_20153009/pdf/)
+- `oh` `tom` `patton`: 1956dfd2 into a57f6c78 (His Senate biography says he first served in the Senate in 2008 and has over two decades in the General Assembly: https://ohiosenate.gov/members/thomas-f-patton/biography; One biography lists all his House and Senate seats: https://en.wikipedia.org/wiki/Tom_Patton)
+- `oh` `william` `coley`: a988a4a6 into b7e9da77 (House Journal 2011-05-24: William P. Coley, II resigns House district 55 to take Senate district 4: https://search-prod.lis.state.oh.us/api/v2/general_assembly_129/journals/journal_h_20112405/pdf/; One biography covers both offices: https://en.wikipedia.org/wiki/Bill_Coley)
+
+### OK merge, December 2026
+
+- `ok` `david` `holt`: 43cc0ab4, 2182d996 into 4581d8a7 (He resigned the state Senate at 11:59 p.m. 2018-04-09 and was sworn in as mayor on 2018-04-10 https://freepressokc.com/holt-sworn-in-as-36th-mayor-of-oklahoma-city/; One biography covers Senate District 30 and mayor https://en.wikipedia.org/wiki/David_Holt_(politician))
+- `ok` `john` `montgomery`: bc5f44c1 into 749f91d3 (One biography covers House District 62 (elected 2014) and Senate District 32 (elected 2018, 2022) https://en.wikipedia.org/wiki/John_Montgomery_(Oklahoma_politician))
+
+### OR merge, December 2026
+
+- `or` `ted` `wheeler`: 6bee340b into 5eb15e9d (Both files are the mayor of Portland and cite his city page; one biography covers both terms, 2017-01-01 to 2025-01-01 https://en.wikipedia.org/wiki/Ted_Wheeler)
+- `or` `tina` `kotek`: 818b4cd1 into c136922d (One biography covers House District 44 and governor https://en.wikipedia.org/wiki/Tina_Kotek)
+
+### PA merge, December 2026
+
+- `pa` `cherelle` `parker`: 97b067bb into 5aff4d4d (House archives biography covers both: sworn in September 27, 2005, resigned January 3, 2016, mayor of Philadelphia 2024-present https://archives.house.state.pa.us/people/member-biography?ID=1043; Wikipedia: mayor since January 1, 2024 (the first Monday of January) https://en.wikipedia.org/wiki/Cherelle_Parker)
+- `pa` `dianne` `herrin`: f8859e63 into 3f50fb6a (House archives biography covers both: mayor, West Chester (2018-2021); House 156 for the 2021 term https://archives.house.state.pa.us/people/member-biography?ID=9394; The Quad: left the mayoral office Feb. 18, 2021, successor sworn in that day https://wcuquad.com/6017946/news/west-chester-mayor-herrin-steps-down-appointed-mayor-steps-up/)
+- `pa` `josh` `shapiro`: 0aa38ee7 into ac7497c7 (House archives biography covers both: House 153 from 2005, resigned January 3, 2012, Attorney General 2017-2023, Governor from January 17, 2023 https://archives.house.state.pa.us/people/member-biography?ID=1032; WHYY: sworn in for a second term as attorney general, January 2021 https://whyy.org/articles/pennsylvania-statewide-row-officers-sworn-for-4-year-terms)
+- `pa` `ron` `strouse`: 9039e317 into 95614a26 (One mayor for eight years, two terms; final report December 2021 https://www.yahoo.com/news/strouse-talks-covid-19-says-160049874.html; First elected November 2013 https://epgn.com/2013/11/07/23999989-pa-gets-first-gay-mayor)
+
+### PR merge, December 2026
+
+- `pr` `migdalia` `gonzález`: a5036514 into 8b62caa9 (Both files are the one Migdalia González who held Senate District 4 (Mayagüez) from 2021: https://en.wikipedia.org/wiki/Migdalia_Gonz%C3%A1lez)
+
+### SC merge, December 2026
+
+- `sc` `guynn` `savage`: aff1c4d2 into b4e21b4c (Mayor page: first sworn in January 11, 2016, current term January 2024 to January 2028. Same town email in both files: https://fortmillsc.gov/240/Mayors-Office; She won a third term as mayor in 2023, first elected 2015: https://ca.news.yahoo.com/york-county-election-night-results-005441863.html)
+
+### SD merge, December 2026
+
+- `sd` `bruce` `rampelberg`: bcfa1997 into 4ddf243d (The Legislature gives the sessions behind both files' source links the same MemberId (791) in its session rosters (https://sdlegislature.gov/api/SessionMembers/Session/<id>), and its historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3841 is one person, born 7-21-1942, serving 2011-2016 in Senate.)
+- `sd` `burt` `tulson`: 76c34b23 into 923b72f8 (The Legislature gives the sessions behind both files' source links the same MemberId (784) in its session rosters (https://sdlegislature.gov/api/SessionMembers/Session/<id>), and its historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3833 is one person, born 5-22-1947, serving 2011-2018 in House.)
+- `sd` `craig` `tieszen`: 5bf1fe4c into 38c95291 (The Legislature gives the sessions behind both files' source links the same MemberId (762) in its session rosters (https://sdlegislature.gov/api/SessionMembers/Session/<id>), and its historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3817 is one person, born 10-24-1949, serving 2009-2017 in Senate and House.)
+- `sd` `david` `johnson`: 5d7e12d0 into 19b6f18f (The Legislature gives the sessions behind both files' source links the same MemberId (903) in its session rosters (https://sdlegislature.gov/api/SessionMembers/Session/<id>), and its historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3919 is one person, born 11-11-1960, serving 2017-2024 in House and Senate.)
+- `sd` `dean` `wink`: 1a428591 into 2de0c972 (The Legislature gives the sessions behind both files' source links the same MemberId (776) in its session rosters (https://sdlegislature.gov/api/SessionMembers/Session/<id>), and its historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3812 is one person, born 9-25-1944, serving 2009-2024 in House and Senate.)
+- `sd` `fred` `romkema`: 4f653dcb into 27d6c066 (The Legislature gives the sessions behind both files' source links the same MemberId (779) in its session rosters (https://sdlegislature.gov/api/SessionMembers/Session/<id>), and its historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3803 is one person, born 7-3-1947, serving 2009-2016 in House.)
+- `sd` `jean` `hunhoff`: dcd05ac1 into c80f69e1 (The Legislature gives the sessions behind both files' source links the same MemberId (748) in its session rosters (https://sdlegislature.gov/api/SessionMembers/Session/<id>), and its historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3693 is one person, born 12-30-1953, serving 2001-2024 in Senate and House.)
+- `sd` `julie` `frye-mueller`: 014e29e7 into ba5d7a37 (The Legislature gives the sessions behind both files' source links the same MemberId (899) in its session rosters (https://sdlegislature.gov/api/SessionMembers/Session/<id>), and its historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3926 is one person, born 4-20-1963, serving 2017-2024 in House and Senate.)
+- `sd` `karen` `soli`: 6f9c73d2 into 947fb182 (The Legislature gives the sessions behind both files' source links the same MemberId (826) in its session rosters (https://sdlegislature.gov/api/SessionMembers/Session/<id>), and its historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3868 is one person, born 7-15-1948, serving 2013-2018 in House.)
+- `sd` `kristi` `noem`: 8e08e266 into e76e3662 (The Legislature's historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3775 is one person, born 11-30-1971 (the birth date in the governor file): House 2007-2010, U.S. Representative 2011-2018, Governor from 2019.)
+- `sd` `kyle` `schoenfish`: 38a7ca91 into bd74c8bf (The Legislature gives the sessions behind both files' source links the same MemberId (830) in its session rosters (https://sdlegislature.gov/api/SessionMembers/Session/<id>), and its historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3853 is one person, born 11-1-1987, serving 2013-2024 in House and Senate.)
+- `sd` `larry` `tidemann`: ecbedda7 into 9c0c3e49 (The Legislature gives the sessions behind both files' source links the same MemberId (742) in its session rosters (https://sdlegislature.gov/api/SessionMembers/Session/<id>), and its historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3755 is one person, born 4-13-1948, serving 2005-2022 in House and Senate.)
+- `sd` `mark` `willadsen`: 04468e3c into ce233e8e (The Legislature gives the sessions behind both files' source links the same MemberId (614) in its session rosters (https://sdlegislature.gov/api/SessionMembers/Session/<id>), and its historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3759 is one person, born 2-17-1955, serving 2005-2022 in House.)
+- `sd` `mary` `duvall`: df0dfab0 into a804ddc2 (The Legislature gives the sessions behind both files' source links the same MemberId (833) in its session rosters (https://sdlegislature.gov/api/SessionMembers/Session/<id>), and its historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3854 is one person, born 9-6-1962, serving 2013-2022 in Senate and House.)
+- `sd` `ried` `holien`: 3fcb0cab into a5625668 (The Legislature gives the sessions behind both files' source links the same MemberId (786) in its session rosters (https://sdlegislature.gov/api/SessionMembers/Session/<id>), and its historical profile https://sdlegislature.gov/Historical/Legislator/Profile/3838 is one person, born 8-18-1969, serving 2011-2016 in Senate.)
+
+### TN merge, December 2026
+
+- `tn` `andy` `berke`: 67cedf87 into 6e5d5734 (One biography covers Senate District 10 and mayor of Chattanooga https://en.wikipedia.org/wiki/Andy_Berke)
+- `tn` `kevin` `brooks`: eb0e4e6d into a77f1dbe (One biography covers House District 24 and mayor of Cleveland https://en.wikipedia.org/wiki/Kevin_Brooks_(politician); Sworn in for a third term as mayor 2026-09-14 https://mymix1041.com/blog/2026/09/15/cleveland-city-council-meeting-recap)
+- `tn` `lee` `harris`: 56a9f86a into daa066d8 (One biography covers Senate District 29 and mayor of Shelby County https://en.wikipedia.org/wiki/Lee_Harris_(politician))
+
+### TX merge, December 2026
+
+- `tx` `dee` `margo`: 9eb36b84 into 9249daf1 (One biography covers both offices: mayor of El Paso 2017-2021 and House District 78 2011-2013. https://en.wikipedia.org/wiki/Dee_Margo)
+- `tx` `don` `mclaughlin`: 3a72c076 into 0941f4bf (One biography covers both offices: mayor of Uvalde from 2014, then House District 80 from 2025. https://en.wikipedia.org/wiki/Don_McLaughlin and https://www.texastribune.org/2023/07/26/uvalde-don-mclaughlin-texas-house/; His son Donald McLaughlin III is on the Uvalde council now and is a different person. https://www.uvaldetx.gov/government/city_council/index.php)
+- `tx` `eric` `johnson`: c6dc85d6 into 9b26a8d9 (The library's page for the House District 100 member says he gave up the seat when sworn in as Mayor of Dallas on 2019-06-17. https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5677)
+- `tx` `ginger` `nelson`: b239eaef into 67a2ab27 (Same name, city, office and email in both files. The city lists one Ginger Nelson as mayor for 2017-2019, 2019-2021 and 2021-2023. https://www.amarillo.gov/city-secretary/history-of-amarillo-city-officials/)
+- `tx` `jeff` `williams`: 7c8ab5a6 into 8d83f049 (Same name, city and office in both files. One Jeff Williams was mayor of Arlington without a break from 2015-05-26 to 2021-06-29. https://en.wikipedia.org/wiki/Jeff_Williams_(politician))
+- `tx` `jim` `jarratt`: ff8e668d into 30fd13ea (Same name, city, office and email in both files. The city says Jim Jarratt was elected mayor in 2021 and reelected in 2022 and 2025. https://granbury.org/1080/Prior-Elections)
+- `tx` `john` `lujan`: ed08c61f into fbd66d9f (The library's list of all Texas legislators has one Lujan, John Lujan, who held House District 118 in 2016-2017 and since 2021. https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5794)
+- `tx` `john` `whitmire`: 54ac2dae into 92d60f74 (The library's page for the Senate District 15 member says he was sworn in as Mayor of Houston on 2024-01-01. https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=38 The city biography calls the mayor the former Dean of the Texas Senate. https://www.houstontx.gov/mayor/bio.html)
+- `tx` `kirk` `watson`: b01406d8 into 603db6b7 (The city biography of the mayor says he was mayor from 1997, then served more than 13 years in the Texas Senate, then returned as mayor in 2023. https://www.austintexas.gov/department/mayor-1)
+- `tx` `paul` `voelker`: bd4e8b87 into 3364d8d7 (Same name, city, office and email in both files. A House resolution says Paul Voelker became mayor in May 2015, was elected in 2017, 2019 and 2021, and left in May 2023. https://capitol.texas.gov/tlodocs/88R/billtext/html/HR00924F.htm)
+- `tx` `pete` `flores`: 7a497d46 into 682e8ef8 (The library lists one Peter "Pete" Flores: Senate District 19 in 2018-2021 and District 24 since 2023. https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5822)
+- `tx` `scott` `lemay`: 343fbe64 into 0db1d663 (Same name, city, office and email in both files. A House resolution says Scott LeMay was elected mayor on 2019-05-04 and retired as mayor on 2025-06-17. https://capitol.texas.gov/tlodocs/892/billtext/html/HR00123F.htm)
+- `tx` `sylvester` `turner`: cd267f00 into 163ed457 (The library's page for the House District 139 member says he resigned on being elected mayor of Houston. https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=247)
+
+### UT merge, December 2026
+
+- `ut` `derrin` `owens`: 003f2796 into ef1c9af3 (Both files use the legislature's code OWENSD https://le.utah.gov/asp/roster/complist.asp?letter=O; One biography covers House District 58, then Senate Districts 24 and 27 https://en.wikipedia.org/wiki/Derrin_Owens)
+- `ut` `don` `ipson`: dc1f963b into cbfab19e (Both files use the legislature's code IPSONDL https://le.utah.gov/asp/roster/complist.asp?letter=I; One biography covers House District 75 and Senate District 29 https://en.wikipedia.org/wiki/Don_Ipson)
+- `ut` `kim` `coleman`: 3adca5e3 into 53895be7 (Both files use the legislature's code COLEMK; the only Kim Coleman listed is Kim F. Coleman, District 42, 2015-2020 https://le.utah.gov/asp/roster/complist.asp?letter=C)
+
+### VA merge, December 2026
+
+- `va` `bill` `desteph`: 1c1e24bb into ec14a514 (House history page: House 2014-2015, then Virginia Senate from January 13, 2016: https://history.house.virginia.gov/members/8742)
+- `va` `kelly` `burk`: 8e9dd82f into a9ea71a8 (Sworn in December 2024 for her fifth two-year term as mayor, so all terms since 2017 are hers: https://blueridgeleader.com/leesburg-mayor-and-town-council-members-sworn-in/; Town bio, read as a search result because the site blocks scripts: first elected mayor November 2016: https://leesburgva.gov/government/mayor-council/council-bios. Same town email in both files)
+- `va` `lionell` `spruill`: bd1e992b into 3321a69e (House history page: House 1994 to November 21, 2016, then Senate of Virginia: https://history.house.virginia.gov/members/8735)
+- `va` `mary katherine` `greenlaw`: e87774db into 9fd042ae (One mayor since 2012: elected 2012 and 2016, ran for a third term in 2020: https://patch.com/virginia/fredericksburg/fredericksburg-mayor-announces-run-third-term; Left at the end of 2023 after eleven years as mayor: https://www.potomaclocal.com/2023/12/29/fredericksburg-mayor-bids-farewell/)
+- `va` `scott` `surovell`: db0733fb into 50a6c704 (One biography covers House 44 (2010-2016) and Senate 36 and 34: https://en.wikipedia.org/wiki/Scott_Surovell)
+
+### VT merge, December 2026
+
+- `vt` `christopher` `pearson`: 44656e87 into 48d31a41 (His Senate page's biography covers both offices: appointed to the House in 2006; House 2006-2008, 2011-2016; Senate 2017-present. https://legislature.vermont.gov/people/single/2022/27150; Governor chose him 2006-04-11 for the seat of Bob Kiss (https://ballot-access.org/2006/04/12/new-progressive-party-state-legislator-in-vermont/); elected in Chittenden 3-4 in Nov 2006 (https://electionarchive.vermont.gov/contest/76444).)
+- `vt` `david` `ainsworth`: 0062fcbd into 34b05847 (His 2018 page says: Member of the House 2007-2008, 2009-2010, 2017-2018. https://legislature.vermont.gov/people/single/2018/27203)
+- `vt` `james` `carroll`: 439f6541 into e0dc51a6 (His 2024 page says: Member of the House 2019-2020, 2023-present; both pages say Bennington Selectboard since 2012. https://legislature.vermont.gov/people/single/2024/37399 https://legislature.vermont.gov/people/single/2020/30943)
+- `vt` `martine` `gulick`: ae0ecb9d into a1812863 (Both files link to the same legislature page, person 37408. https://legislature.vermont.gov/people/single/2026/37408 says: Member of the Senate 2023-present.)
+
+### WA merge, December 2026
+
+- `wa` `greg` `wheeler`: 70ac7a50 into ed4c031e (One mayor: city directory says he is serving his third term https://bremertonwa.gov/directory.aspx?EID=113; First days in office, January 2018 https://www.kitsapdailynews.com/2018/01/14/mayor-wheelers-first-days-in-office/)
+- `wa` `liam` `olsen`: d2c6c36e into 172915df (Council chose Olsen as mayor January 7, 2020 for two years https://www.bothell-reporter.com/2020/01/14/olsen-zornes-now-bothell-mayor-deputy-mayor-councilmembers-sworn-in/; Agenda of January 4, 2022: council elects the next mayor that day https://bothellwa.gov/AgendaCenter/ViewFile/Agenda/_01042022-796)
+- `wa` `lynne` `robinson`: ffefec62 into 47b556ec (City page: Mayor 1/6/20-12/31/25, chosen by the council in January 2020, 2022 and 2024 https://bellevuewa.gov/city-government/city-council/councilmembers/lynne-robinson; Reelected mayor January 3, 2022 https://www.theurbanist.org/divided-between-progressives-and-conservatives-bellevue-mayoral-vote-may-decide-citys-direction/)
+- `wa` `monica` `stonier`: 9e740364 into fabb9834 (Members of the Legislature 1889-2025: index entry Stonier, Monica Jurado, H-49, H-17; District 17 in 2013, District 49 in 2017 to 2025 https://leg.wa.gov/media/2f5orsfq/members-of-the-legislature-1889-2025.pdf; Her caucus page: first person of color to serve in the 17th and the 49th districts https://housedemocrats.wa.gov/stonier/)
+
+### WI merge, December 2026
+
+- `wi` `cory` `mason`: b58e5901 into f05c5fab (One biography covers the Assembly and mayor of Racine https://en.wikipedia.org/wiki/Cory_Mason; Sworn in as mayor again 2023-04-18 for four years https://racinecountyeye.com/2023/04/19/mayor-mason-8-aldermen-sworn-in/)
+- `wi` `eric` `genrich`: 7faa8a79 into 14d120bb (One biography covers Assembly District 90 and mayor of Green Bay https://en.wikipedia.org/wiki/Eric_Genrich)
+- `wi` `lori` `palmeri`: 426da80f into aef40b88 (The legislature's biography says: Elected Mayor of Oshkosh 2019-23, elected to Assembly since 2022 https://docs.legis.wisconsin.gov/2025/legislators/assembly/2767)
+- `wi` `satya` `rhodes-conway`: 74c20321 into 0537e2fe (The city's biography: one mayor by this name, elected in 2019 and again in 2023 https://www.cityofmadison.com/mayor/about)
+
+### WV merge, December 2026
+
+- `wv` `jeff` `campbell`: 3d8e0acc into 81cad520 (The Legislature says the delegate sworn in for district 46 on 2023-09-15 served in the House before, 2017-2020: https://home.wvlegislature.gov/jeff-campbell-takes-oath-of-office/; He was a Democrat from Lewisburg for district 42, appointed 2017-11-09: https://blog.wvlegislature.gov/swearing-in-ceremony/2018/12/19/delegate-jeff-campbell-sworn-into-office/)
+
+### WY merge, December 2026
+
+- `wy` `chuck` `gray`: 11bc0b6a into fc4a66ba (candidate profile for secretary of state covers his service as House member and later statewide run https://cowboystatedaily.com/2022/08/15/candidate-profile-secretary-of-state-candidate-chuck-gray/; one biography covers House District 57 and secretary of state https://en.wikipedia.org/wiki/Chuck_Gray_(Wyoming_politician))
+- `wy` `dan` `laursen`: f3ae6a07 into 982cdb50 (birth_date 1960-03-09)
+- `wy` `david` `northrup`: b6a82760 into d7089cdb (birth_date 1961-03-06)
+- `wy` `edward` `buchanan`: a00fbae0 into 30b24955 (secretary of state Edward Buchanan "is the former Speaker of the Wyoming House" https://nass.org/node/1344; House District 4 member Edward Buchanan was Speaker 2011-2012 https://web.wyoleg.gov/LsoService/api/legislator/887)
+- `wy` `eric` `barlow`: d54d2b39 into afa67bb0 (birth_date 1966-05-08)
+
+### No longer duplicates, December 2026
+
+Fixed by earlier commits:
+
+- `ak` `mike` `dunleavy`
+- `al` `mack` `butler`
+- `al` `steve` `marshall`
+- `ar` `leslie` `rutledge`
+- `ar` `tim` `griffin`
+- `co` `janice` `rich`
+- `co` `julie` `mccluskie`
+- `fl` `anne` `gerwig`
+- `fl` `kaylee` `tuck`
+- `fl` `lawrence` `mcclure`
+- `fl` `linda` `chaney`
+- `fl` `mike` `giallombardo`
+- `fl` `rosalind` `osgood`
+- `fl` `wyman` `duggan`
+- `ga` `scott` `hilton`
+- `hi` `carol` `fukunaga`
+- `ia` `charlie` `mcclintock`
+- `il` `kimberly` `du buclet`
+- `il` `mary` `edly-allen`
+- `la` `regina` `barrow`
+- `ma` `andrea` `campbell`
+- `md` `mary-dulany` `james`
+- `mo` `mike` `parson`
+- `mo` `nick` `schroer`
+- `mo` `travis` `fitzwater`
+- `mt` `forrest` `mandeville`
+- `nd` `michael` `howe`
+- `ne` `merv` `riepe`
+- `nh` `gary` `daniels`
+- `pa` `roni` `green`
+- `ri` `gregg` `amore`
+- `sd` `tim` `goodwin`
+- `tx` `george` `fuller`
+- `tx` `jane` `nelson`
+- `us` `marlin` `stutzman`
+- `ut` `spencer` `cox`
+- `vt` `phil` `scott`
+- `vt` `sarah` `copeland hanzas`

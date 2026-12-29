@@ -2,17 +2,32 @@ id: ocd-person/dfa7d6da-abfd-48b2-b6fc-ea76a31cd616
 name: Len Suzio Jr.
 given_name: Len
 family_name: Suzio
+image: http://ctsenaterepublicans.com/wp-content/uploads/2012/06/suzio-splash.jpg
 party:
 - name: Republican
 roles:
-- end_date: '2018-12-31'
+- start_date: 2017-01-04
+  end_date: 2019-01-09
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ct/government
   district: '13'
+- start_date: 2011-02-28
+  end_date: 2013-01-09
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ct/government
+  district: '13'
+other_names:
+- name: Len Suzio
 other_identifiers:
 - scheme: legacy_openstates
   identifier: CTL000348
 - scheme: legacy_openstates
   identifier: CTL000355
+- scheme: openstates
+  identifier: ocd-person/f07d1ea1-34a5-4a50-ab43-c77a7843eabe
+- scheme: legacy_openstates
+  identifier: CTL000013
 sources:
 - url: ftp://ftp.cga.ct.gov/pub/data/LegislatorDatabase.csv
+- url: https://en.wikipedia.org/wiki/Len_Suzio
+- url: https://ctmirror.org/2011/02/28/tom-scott-90s-tax-protester-notches-win-meriden/

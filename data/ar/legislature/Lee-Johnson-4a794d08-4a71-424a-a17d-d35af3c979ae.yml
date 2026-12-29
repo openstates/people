@@ -8,18 +8,28 @@ image: https://www.arkleg.state.ar.us/Content/photos/2023/House/556_sm.jpg
 party:
 - name: Republican
 roles:
+- start_date: 2025-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '47'
 - start_date: 2023-01-09
+  end_date: 2025-01-13
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
   district: '47'
+- start_date: 2021-01-11
+  end_date: 2023-01-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '75'
 - start_date: 2019-01-14
-  end_date: 2023-01-08
+  end_date: 2021-01-11
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
-  district: '47'
+  district: '75'
 offices:
 - classification: capitol
-  address: State Capitol Arkansas  500 Woodlane St., Suite 350, Little Rock, AR 72201
+  address: State Capitol Arkansas 500 Woodlane St., Suite 350, Little Rock, AR 72201
   voice: 501-682-6211
 - classification: district
   address: 3101 Ashebury Point, Greenwood, AR 72936
@@ -28,10 +38,21 @@ links:
 - url: https://arkleg.state.ar.us/Legislators/Detail?member=L.+Johnson
 - url: https://www.arkansashouse.org/district/47
 - url: https://www.arkleg.state.ar.us/Legislators/Detail?member=L.+Johnson
+- url: http://www.arkleg.state.ar.us/Legislators/Detail?member=L.+Johnson&ddBienniumSession=2019%2F2020F
+- url: https://www.arkleg.state.ar.us/Legislators/Detail?member=L.+Johnson&ddBienniumSession=2021%2F2021R
 other_names:
 - name: Johnson, L.
 - name: L. Johnson
 - name: L.M. Johnson
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/3e79119d-2d88-484c-b20e-0f47213a42f0
+- scheme: followthemoney
+  identifier: '44492133'
+- scheme: votesmart
+  identifier: '178576'
+- scheme: ballotpedia
+  identifier: Lee_Johnson_(Arkansas)
 sources:
 - url: https://arkleg.state.ar.us/Legislators/Detail?member=L.+Johnson
 - url: https://ballotpedia.org/Lee_Johnson_(Arkansas)
@@ -41,6 +62,16 @@ sources:
 - url: https://www.arkleg.state.ar.us/Legislators/Detail?member=L.+Johnson
 - url: https://www.arkleg.state.ar.us/Legislators/Detail?member=L.+Johnson&ddBienniumSession=2023%2F2023R
 - url: https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults
+- url: http://www.arkleg.state.ar.us/Legislators/Detail?member=L.+Johnson&ddBienniumSession=2019%2F2020F
+- url: https://www.arkleg.state.ar.us/Legislators/Detail?member=L.+Johnson&ddBienniumSession=2021%2F2021R
+- url: https://www.arkleg.state.ar.us/Legislators/Detail?member=L.+Johnson&ddBienniumSession=2021%2F2021S1
+- url: https://www.arkleg.state.ar.us/Legislators/List
+- url: https://www.arkleg.state.ar.us/Legislators/Detail?member=L.+Johnson&ddBienniumSession=2021%2F2022F
+- url: https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2021%2F2021S1#SearchResults
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2019%2F2019R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2021%2F2021R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2023%2F2023R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2025%2F2025R
 extras:
   seniority: '51'
   occupation: Physician

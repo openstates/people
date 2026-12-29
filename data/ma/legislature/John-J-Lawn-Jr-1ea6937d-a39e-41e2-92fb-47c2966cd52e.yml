@@ -2,13 +2,49 @@ id: ocd-person/1ea6937d-a39e-41e2-92fb-47c2966cd52e
 name: John Lawn
 given_name: John
 family_name: Lawn
+middle_name: J.
 gender: Male
 email: john.lawn@mahouse.gov
 image: https://malegislature.gov/Legislators/Profile/170/JJL2.jpg
 party:
 - name: Democratic
 roles:
-- start_date: 2011-05-11
+- start_date: 2025-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 10th Middlesex
+- start_date: 2023-01-04
+  end_date: 2025-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 10th Middlesex
+- start_date: 2021-01-06
+  end_date: 2023-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 10th Middlesex
+- start_date: 2019-01-02
+  end_date: 2021-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 10th Middlesex
+- start_date: 2017-01-04
+  end_date: 2019-01-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 10th Middlesex
+- start_date: 2015-01-07
+  end_date: 2017-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 10th Middlesex
+- start_date: 2013-01-02
+  end_date: 2015-01-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 10th Middlesex
+- start_date: 2011-05-25
+  end_date: 2013-01-02
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ma/government
   district: 10th Middlesex
@@ -28,6 +64,12 @@ other_names:
 other_identifiers:
 - scheme: legacy_openstates
   identifier: MAL000403
+- scheme: openstates
+  identifier: ocd-person/4d955a7b-082e-46d3-9687-1f3634cd28d0
+- scheme: legacy_openstates
+  identifier: MAL000127
+- scheme: legacy_openstates
+  identifier: MAL000296
 sources:
 - url: https://ballotpedia.org/John_Lawn
 - url: https://en.wikipedia.org/wiki/John_J._Lawn
@@ -40,5 +82,8 @@ sources:
 - url: https://malegislature.gov/api/GeneralCourts/193/LegislativeMembers/JJL2
 - url: https://malegislature.gov/Legislators/Profile/JJL2
 - url: https://www.linkedin.com/in/john-lawn-7951869
+- url: http://www.malegislature.gov/People/Profile/JJL2
+- url: https://electionstats.state.ma.us/candidates/view/John-J-Lawn-Jr
+- url: https://malegislature.gov/Journal/House/187/hj05252011.pdf
 extras:
   member code: JJL2

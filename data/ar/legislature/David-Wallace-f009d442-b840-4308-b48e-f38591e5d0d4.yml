@@ -2,26 +2,37 @@ id: ocd-person/f009d442-b840-4308-b48e-f38591e5d0d4
 name: Dave Wallace
 given_name: Dave
 family_name: Wallace
-birth_date: 1948-11-24
 gender: Male
 email: dave.wallace@senate.ar.gov
+birth_date: 1948-11-24
 image: https://www.arkleg.state.ar.us/Content/photos/2023/Senate/518_sm.jpg
 party:
 - name: Republican
 roles:
+- start_date: 2025-01-13
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '19'
 - start_date: 2023-01-09
+  end_date: 2025-01-13
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
   district: '19'
-- start_date: 2017-01-09
-  end_date: 2023-01-08
-  type: upper
-  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
-  district: '19'
-- end_date: 2023-01-09
+- start_date: 2021-01-11
+  end_date: 2023-01-09
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
   district: '22'
+- start_date: 2017-01-09
+  end_date: 2021-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '22'
+- start_date: 2015-01-12
+  end_date: 2017-01-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '54'
 offices:
 - classification: capitol
   address: State Capitol Building 500 Woodlane St., Suite 320, Little Rock, AR 72201
@@ -43,6 +54,7 @@ links:
 - url: https://www.arkleg.state.ar.us/Legislators/Document?id=&filename=Senator+Wallace+-+Senate+Bio.pdf&source=Member+Profiles&ddBienniumSession=2021
 - url: https://www.daveforarkansas.com/
   note: Campaign Website
+- url: http://www.arkleg.state.ar.us/assembly/2017/2017R/Pages/MemberProfile.aspx?member=Wallace
 other_names:
 - name: D. Wallace
 - name: D.R. Wallace
@@ -61,6 +73,10 @@ other_identifiers:
   identifier: ARL000368
 - scheme: votesmart
   identifier: '150294'
+- scheme: openstates
+  identifier: ocd-person/01055e2b-ca1d-48a0-9351-ca596bf812de
+- scheme: legacy_openstates
+  identifier: ARL000347
 sources:
 - url: https://arkleg.state.ar.us/Legislators/Detail?member=D.+Wallace
 - url: https://ballotpedia.org/Dave_Wallace_(Arkansas)
@@ -75,6 +91,16 @@ sources:
 - url: https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2021%2F2021S1#SearchResults
 - url: https://www.arkleg.state.ar.us/Legislators/List?sort=Type&by=desc&ddBienniumSession=2023%2F2023R#SearchResults
 - url: https://www.linkedin.com/in/dave-wallace-b8788527
+- url: http://www.arkleg.state.ar.us/assembly/2017/2017R/Pages/MemberProfile.aspx?member=Wallace
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2015%2F2015R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2017%2F2017R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2019%2F2019R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2021%2F2021R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2023%2F2023R
+- url: https://www.arkleg.state.ar.us/Legislators/List?ddBienniumSession=2025%2F2025R
+- url: https://en.wikipedia.org/wiki/2018_Arkansas_Senate_election
+- url: https://en.wikipedia.org/wiki/2020_Arkansas_Senate_election
+- url: https://en.wikipedia.org/wiki/2024_Arkansas_Senate_election
 extras:
   seniority: '13'
   occupation: Disaster Recovery, Wallace Resource Systems

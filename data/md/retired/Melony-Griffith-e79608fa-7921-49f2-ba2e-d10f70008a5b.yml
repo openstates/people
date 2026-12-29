@@ -2,21 +2,67 @@ id: ocd-person/e79608fa-7921-49f2-ba2e-d10f70008a5b
 name: Melony G. Griffith
 given_name: Melony
 family_name: Griffith
+middle_name: G
 gender: Female
 email: melony.griffith@senate.state.md.us
 image: http://mgaleg.maryland.gov/2023RS/images/griffith01.jpg
 party:
 - name: Democratic
 roles:
-- end_date: '2023-10-31'
+- start_date: 2023-01-11
+  end_date: 2023-10-31
   type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '25'
+  end_reason: Resigned
+- start_date: 2019-01-09
+  end_date: 2023-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '25'
+- start_date: 2011-01-12
+  end_date: 2015-01-14
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '25'
+- start_date: 2007-01-10
+  end_date: 2011-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '25'
+- start_date: 2003-01-08
+  end_date: 2007-01-10
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '25'
+- start_date: 1999-01-13
+  end_date: 2003-01-08
+  type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:md/government
   district: '25'
 links:
 - url: http://mgaleg.maryland.gov/webmga/frmMain.aspx?pid=sponpage&tab=subject6&id=griffith01&stab=01
 - url: http://mgaleg.maryland.gov/mgawebsite/Members/Details/griffith01
+- url: http://mgaleg.maryland.gov/webmga/frmMain.aspx?pid=sponpage&tab=subject6&id=griffith&stab=01
 other_names:
 - name: Melony Griffith
+- name: Melony G Griffith
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/ab4ed24e-32f8-4f09-8f58-890ce6946504
+- scheme: legacy_openstates
+  identifier: MDL000283
+- scheme: legacy_openstates
+  identifier: MDL000517
 sources:
 - url: http://mgaleg.maryland.gov/webmga/frmMain.aspx?pid=sponpage&tab=subject6&id=griffith01&stab=01
 - url: http://mgaleg.maryland.gov/mgawebsite/Members/Details/griffith01
+- url: http://mgaleg.maryland.gov/webmga/frmMain.aspx?pid=sponpage&tab=subject6&id=griffith&stab=01
+- url: https://mgaleg.maryland.gov/mgawebsite/Members/Details/griffith01?ys=2023RS
+- url: https://msa.maryland.gov/msa/mdmanual/05sen/html/senapp.html
+- url: https://en.wikipedia.org/wiki/2002_Maryland_House_of_Delegates_election
+- url: https://en.wikipedia.org/wiki/2006_Maryland_House_of_Delegates_election
+- url: https://en.wikipedia.org/wiki/2010_Maryland_House_of_Delegates_election
+- url: https://en.wikipedia.org/wiki/Melony_G._Griffith
+extras:
+  previous image: http://mgaleg.maryland.gov/2014RS/images/griffith.jpg

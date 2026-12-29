@@ -6,9 +6,24 @@ email: msheehan@ohiosecretaryofstate.gov
 party:
 - name: Republican
 roles:
-- end_date: '2027-01-11'
+- start_date: 2023-01-09
+  end_date: 2027-01-11
   type: secretary of state
   jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+- start_date: 2019-01-14
+  end_date: 2023-01-09
+  type: secretary of state
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+- start_date: 2015-01-01
+  end_date: 2019-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '27'
+- start_date: 2011-01-01
+  end_date: 2015-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '27'
 offices:
 - classification: capitol
   address: 22 North 4th Street; 16th Floor; Columbus, OH 43215-
@@ -16,5 +31,13 @@ offices:
   fax: 614-644-8820
 ids:
   twitter: FrankLaRose
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/56038e50-64a7-40b8-a748-a772003e6c24
+- scheme: legacy_openstates
+  identifier: OHL000027
 sources:
 - url: https://www.sos.state.oh.us
+- url: http://www.ohiosenate.gov/senators
+- url: https://en.wikipedia.org/wiki/Frank_LaRose
+- url: https://en.wikipedia.org/wiki/129th_Ohio_General_Assembly

@@ -2,18 +2,54 @@ id: ocd-person/0728c86e-8fca-4d87-bdfb-f735ed99e88c
 name: Barbara Robinson
 given_name: Barbara
 family_name: Robinson
+middle_name: A
 image: http://mgaleg.maryland.gov/2018RS/images/robinson01.jpg
 party:
 - name: Democratic
 roles:
-- end_date: '2019-01-08'
+- start_date: 2016-12-21
+  end_date: 2019-01-09
   type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '40'
+- start_date: 2015-01-14
+  end_date: 2016-12-21
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '40'
+  end_reason: Resigned
+- start_date: 2011-01-12
+  end_date: 2015-01-14
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '40'
+- start_date: 2007-01-10
+  end_date: 2011-01-12
+  type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:md/government
   district: '40'
 links:
 - url: http://mgaleg.maryland.gov/webmga/frmMain.aspx?pid=sponpage&tab=subject6&id=robinson01&stab=01
+- url: http://mgaleg.maryland.gov/webmga/frmMain.aspx?pid=sponpage&tab=subject6&id=robinson&stab=01
+other_names:
+- name: Barbara A Robinson
 other_identifiers:
 - scheme: legacy_openstates
   identifier: MDL000729
+- scheme: openstates
+  identifier: ocd-person/cf149010-43b2-487a-9d40-07d5d4354969
+- scheme: legacy_openstates
+  identifier: MDL000348
+- scheme: legacy_openstates
+  identifier: MDL000579
 sources:
 - url: http://mgaleg.maryland.gov/webmga/frmMain.aspx?pid=sponpage&tab=subject6&id=robinson01&stab=01
+- url: http://mgaleg.maryland.gov/webmga/frmMain.aspx?pid=sponpage&tab=subject6&id=robinson&stab=01
+- url: https://mgaleg.maryland.gov/mgawebsite/Members/Details/robinson01?ys=2018RS
+- url: https://msa.maryland.gov/msa/mdmanual/05sen/html/senapp.html
+- url: https://msa.maryland.gov/msa/mdmanual/06hse/html/hseapp.html
+- url: https://en.wikipedia.org/wiki/2006_Maryland_House_of_Delegates_election
+- url: https://en.wikipedia.org/wiki/2010_Maryland_House_of_Delegates_election
+- url: https://en.wikipedia.org/wiki/2014_Maryland_House_of_Delegates_election
+extras:
+  previous image: http://mgaleg.maryland.gov/2016RS/images/robinson.jpg

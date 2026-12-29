@@ -2,17 +2,38 @@ id: ocd-person/4ddf243d-8b56-4f21-b655-9f13297e465f
 name: Bruce Rampelberg
 given_name: Bruce
 family_name: Rampelberg
+middle_name: E
 party:
 - name: Republican
 roles:
-- start_date: '2015-01-01'
-  end_date: '2016-12-31'
+- start_date: 2015-01-05
+  end_date: 2017-01-02
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:sd/government
   district: '30'
+- start_date: 2013-01-07
+  end_date: 2015-01-05
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '30'
+- start_date: 2011-01-03
+  end_date: 2013-01-07
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '30'
+other_names:
+- name: Bruce E Rampelberg
 other_identifiers:
 - scheme: legacy_openstates
   identifier: SDL000236
+- scheme: openstates
+  identifier: ocd-person/bcfa1997-0219-47da-9ac2-7298faea5398
+- scheme: legacy_openstates
+  identifier: SDL000119
 sources:
 - url: http://legis.sd.gov/Legislators/Legislators/MemberDetail.aspx?Member=1001&Session=2016
 - url: http://legis.sd.gov/Legislators/Legislators/MemberCommittees.aspx?Member=1001&Session=2016
+- url: http://legis.sd.gov/Legislators/Legislators/MemberDetail.aspx?Member=475
+- url: http://legis.sd.gov/Legislators/Legislators/MemberCommittees.aspx?Member=475
+- url: https://sdlegislature.gov/Historical/Legislator/Profile/3841
+- url: https://sdlegislature.gov/api/SessionMembers/Session/10

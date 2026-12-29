@@ -8,12 +8,32 @@ image: https://storage.googleapis.com/enview-dev-public-general/legislative-peop
 party:
 - name: Democratic
 roles:
-- start_date: 2022-12-07
+- start_date: 2026-12-02
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nh/government
   district: Hillsborough 10
+- start_date: 2024-12-04
+  end_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 10
+- start_date: 2022-12-07
+  end_date: 2024-12-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 10
+- start_date: 2020-12-02
+  end_date: 2022-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 36
 - start_date: 2018-12-05
-  end_date: 2022-12-06
+  end_date: 2020-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 36
+- start_date: 2012-12-05
+  end_date: 2014-12-03
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nh/government
   district: Hillsborough 36
@@ -32,6 +52,11 @@ other_names:
 - name: Harriott-Gathright, L.
 - name: L. Harriott-Gathright
 - name: Linda C. Harriott-Gathright
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/ed01f9a8-0365-4c84-89ca-fea490faf27b
+- scheme: legacy_openstates
+  identifier: NHL000569
 sources:
 - url: https://ballotpedia.org/Linda_Harriott-Gathright
 - url: https://en.wikipedia.org/wiki/Linda_Harriott-Gathright
@@ -43,6 +68,13 @@ sources:
 - url: https://www.gencourt.state.nh.us/downloads/Members.txt
 - url: https://www.gencourt.state.nh.us/house/members/member.aspx?member=377113
 - url: https://www.gencourt.state.nh.us/house/members/member.aspx?pid=720
+- url: http://gencourt.state.nh.us/downloads/Members.txt
+- url: https://gc.nh.gov/house/calendars_journals/journals/2013/No%2006%20December%2005%202012.pdf
+- url: https://gc.nh.gov/house/calendars_journals/journals/2019/No%2001%20December%2005%202018.pdf
+- url: https://gc.nh.gov/house/calendars_journals/journals/2021/No%2001%20December%2002%202020.pdf
+- url: https://gc.nh.gov/house/calendars_journals/journals/2023/HJ%2001%20December%207%2C%202022.pdf
+- url: https://gc.nh.gov/house/calendars_journals/journals/2025/HJ%2001%20December%204%2C%202024.pdf
+- url: https://en.wikipedia.org/wiki/New_Hampshire_House_of_Representatives
 extras:
   county: Hillsborough
   elected status: Incumbent
